@@ -21,7 +21,8 @@ for k,ch in SC.items():
         if lu: C.add(lu)
 K=(ix["Quinshon Judkins"],tuple(sorted(ix[n] for n in ["Deshaun Watson","Ashton Jeanty","Harold Fannin Jr.","KC Concepcion","Tylan Wallace"])))
 K2=(ix["KC Concepcion"],tuple(sorted(ix[n] for n in ["Deshaun Watson","Ashton Jeanty","Harold Fannin Jr.","Quinshon Judkins","Tylan Wallace"])))
-C=sorted(C|{K,K2}); print(len(C),"candidates",f"{time.time()-t0:.0f}s",flush=True)
+K3=(ix["KC Concepcion"],tuple(sorted(ix[n] for n in ["Deshaun Watson","Ashton Jeanty","Harold Fannin Jr.","Fernando Mendoza","Carter Runyon"])))
+C=sorted(C|{K,K2,K3}); print(len(C),"candidates",f"{time.time()-t0:.0f}s",flush=True)
 p1=np.zeros(len(C)); pt=np.zeros(len(C)); dup=np.zeros(len(C))
 for U,cnt,F in fields:
     for k,S in sims.items():
@@ -33,5 +34,5 @@ pd.set_option("display.width",260); pd.set_option("display.max_colwidth",110)
 print("\nBEST LINEUP PER CAPTAIN (wins per 10k, 3 fields averaged, 4 scenarios):")
 print(D.sort_values("p1",ascending=False).groupby("cpt").head(1).drop(columns="j").round(2).to_string(index=False))
 print("\nTOP 8 overall:"); print(D.sort_values("p1",ascending=False).head(8).drop(columns="j").round(2).to_string(index=False))
-print("\nKendall's 6 with CPT Judkins / CPT Concepcion:"); print(D[D.j.isin([C.index(K),C.index(K2)])].drop(columns="j").round(2).to_string(index=False))
+print("\nKendall's 6 with CPT Judkins / CPT Concepcion:"); print(D[D.j.isin([C.index(K),C.index(K2),C.index(K3)])].drop(columns="j").round(2).to_string(index=False))
 D.to_csv("captain_table.csv",index=False); print(f"done {time.time()-t0:.0f}s")
