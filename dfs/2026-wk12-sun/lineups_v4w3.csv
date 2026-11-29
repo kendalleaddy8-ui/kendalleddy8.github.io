@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Joe Burrow,Great,CIN,NO,QB,26.8,7700,-9.5,48.5,,1:00,,26.8,38.86,29.0,22.0,QB,1
+Cam Skattebo,Great,NYG,IND,RB,18.5,6100,-5.5,41.5,47.5,1:00,,18.67,28.01,23.5,40.0,RB,1
+Omarion Hampton,Great,LAC,NE,RB,14.5,5600,3.5,35.5,,1:00,,14.5,21.75,16.0,12.8,RB,1
+Ja'Marr Chase,Great,CIN,NO,WR,26.5,8900,-9.5,48.5,,1:00,,25.44,43.25,29.0,30.0,WR,1
+Justin Jefferson,Great,MIN,ATL,WR,21.3,7800,-6.5,41.5,43.5,1:00,,21.3,36.21,24.0,30.0,WR,1
+Mack Hollins,Average,NE,LAC,WR,8.6,3900,-3.5,35.5,,1:00,,8.6,14.19,19.5,4.0,WR,1
+Eli Raridon,Good,NE,LAC,TE,7.1,3000,-3.5,35.5,,1:00,,7.1,11.36,19.5,3.7,TE,1
+Kyle Pitts Sr.,Good,ATL,MIN,TE,8.4,3800,6.5,41.5,43.5,1:00,,8.4,13.44,17.5,4.2,FLEX,1
+Commanders,Great,WAS,ARI,DST,8.4,3200,-6.5,41.5,47.5,4:25,,8.4,16.8,24.0,13.4,DST,1
+Geno Smith,Average,NYJ,MIA,QB,16.8,5200,-5.5,39.5,41.5,1:00,,16.8,24.36,22.5,2.8,QB,2
+Ollie Gordon II,Great,MIA,NYJ,RB,14.8,5800,5.5,39.5,41.5,1:00,,14.8,22.2,17.0,13.1,RB,2
+Jordan Mason,Good,MIN,ATL,RB,12.2,5000,-6.5,41.5,43.5,1:00,,12.57,18.85,24.0,7.8,RB,2
+Ja'Marr Chase,Great,CIN,NO,WR,26.5,8900,-9.5,48.5,,1:00,,25.44,43.25,29.0,30.0,WR,2
+Garrett Wilson,Average,NYJ,MIA,WR,14.7,6400,-5.5,39.5,41.5,1:00,,14.7,24.25,22.5,12.7,WR,2
+Adonai Mitchell,Average,NYJ,MIA,WR,10.6,4900,-5.5,39.5,41.5,1:00,,10.6,17.49,22.5,5.2,WR,2
+T.J. Hockenson,Great,MIN,ATL,TE,11.1,4300,-6.5,41.5,43.5,1:00,,11.1,17.76,24.0,19.8,TE,2
+Drake London,Good,ATL,MIN,WR,14.9,6300,6.5,41.5,43.5,1:00,,14.9,24.59,17.5,14.6,FLEX,2
+Patriots,Good,NE,LAC,DST,6.7,2700,-3.5,35.5,,1:00,,6.7,13.4,19.5,7.2,DST,2

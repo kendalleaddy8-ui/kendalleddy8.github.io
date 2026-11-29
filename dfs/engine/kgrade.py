@@ -5,8 +5,9 @@ from portfolio import Port, FS; from sim import simulate; from fieldprep import 
 W, npz = sys.argv[1:3]; files = sys.argv[3:]; P = Port(W, npz); Z = np.load(npz)
 EXTRA = {"Jalen Cameron": ("JAC", "TEN", "WR", 3400, 5.0, "1:00"), "Elijah Higgins": ("ARI", "WAS", "TE", 2600, 3.5, "4:25"), "Zavion Thomas": ("CHI", "DET", "WR", 3200, 3.0, "1:00"), "James Mitchell": ("DAL", "PHI", "TE", 2700, 2.5, "4:30")}
 pool = P.pool.copy()
+need = {n for f in files for n in pd.read_csv(f).Name}
 for n, (t, o, p, s, pr, k) in EXTRA.items():
-    if n not in set(pool.Name): pool = pd.concat([pool, pd.DataFrame([{"Name": n, "Team": t, "Opponent": o, "Pos": p, "Salary": s, "Proj": pr, "Kick": k}])], ignore_index=True)
+    if n in need and n not in set(pool.Name): pool = pd.concat([pool, pd.DataFrame([{"Name": n, "Team": t, "Opponent": o, "Pos": p, "Salary": s, "Proj": pr, "Kick": k}])], ignore_index=True)
 ix = {n: i for i, n in enumerate(pool.Name)}; rng = np.random.default_rng(int(os.environ.get('KG_SEED', 4242))); worlds = []
 for j in range(int(os.environ.get('KG_WORLDS', 4))):
     Pn = pool.copy(); Pn["Proj"] = Pn.Proj * np.exp(rng.normal(0, 0.12, len(Pn))); S = simulate(Pn, 40000, seed=7000 + j).astype(np.float32)

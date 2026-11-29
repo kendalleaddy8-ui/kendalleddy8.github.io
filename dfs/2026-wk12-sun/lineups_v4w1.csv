@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Joe Burrow,Great,CIN,NO,QB,26.8,7700,-9.5,48.5,,1:00,,26.8,38.86,29.0,22.0,QB,1
+Cam Skattebo,Great,NYG,IND,RB,18.5,6100,-5.5,41.5,47.5,1:00,,18.67,28.01,23.5,40.0,RB,1
+Omarion Hampton,Great,LAC,NE,RB,14.5,5600,3.5,35.5,,1:00,,14.5,21.75,16.0,12.8,RB,1
+Ja'Marr Chase,Great,CIN,NO,WR,26.5,8900,-9.5,48.5,,1:00,,25.44,43.25,29.0,30.0,WR,1
+Jaxon Smith-Njigba,Great,SEA,SF,WR,23.0,9100,-1.5,41.5,46.5,4:25,,22.54,38.32,21.5,30.0,WR,1
+Simi Fehoko,Good,ARI,WAS,WR,8.2,3300,6.5,41.5,47.5,4:25,,8.04,13.26,17.5,5.2,WR,1
+Mike Gesicki,Average,CIN,NO,TE,7.7,3600,-9.5,48.5,,1:00,,7.7,12.32,29.0,2.9,TE,1
+AJ Barner,Good,SEA,SF,TE,7.8,3400,-1.5,41.5,46.5,4:25,,7.64,12.23,21.5,3.5,FLEX,1
+Cardinals,Good,ARI,WAS,DST,5.1,2200,6.5,41.5,47.5,4:25,,5.1,10.2,17.5,3.9,DST,1
+Kirk Cousins,Good,MIN,ATL,QB,19.3,5800,-6.5,41.5,43.5,1:00,,19.3,27.98,24.0,5.1,QB,2
+Cam Skattebo,Great,NYG,IND,RB,18.5,6100,-5.5,41.5,47.5,1:00,,18.67,28.01,23.5,40.0,RB,2
+Omarion Hampton,Great,LAC,NE,RB,14.5,5600,3.5,35.5,,1:00,,14.5,21.75,16.0,12.8,RB,2
+Justin Jefferson,Great,MIN,ATL,WR,21.3,7800,-6.5,41.5,43.5,1:00,,21.3,36.21,24.0,30.0,WR,2
+Drake London,Good,ATL,MIN,WR,14.9,6300,6.5,41.5,43.5,1:00,,14.9,24.59,17.5,14.6,WR,2
+Jauan Jennings,Good,MIN,ATL,WR,8.6,3800,-6.5,41.5,43.5,1:00,,8.6,14.19,24.0,4.4,WR,2
+Kyle Pitts Sr.,Good,ATL,MIN,TE,8.4,3800,6.5,41.5,43.5,1:00,,8.4,13.44,17.5,4.2,TE,2
+Malik Nabers,Good,NYG,IND,WR,17.4,7400,-5.5,41.5,47.5,1:00,,17.05,28.14,23.5,18.9,FLEX,2
+Giants,Average,NYG,IND,DST,7.2,3400,-5.5,41.5,47.5,1:00,,7.2,14.4,23.5,6.4,DST,2

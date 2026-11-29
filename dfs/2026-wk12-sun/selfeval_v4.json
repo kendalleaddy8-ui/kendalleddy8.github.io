@@ -1,22 +1,30 @@
 {
- "lineups": 1,
+ "lineups": 2,
  "checks": {
   "validator": "PASS",
   "injury_flags": "none"
  },
- "warnings": [],
- "exposure": {},
+ "warnings": [
+  "L1: two TEs: ['Mike Gesicki', 'AJ Barner'] (needs a target/red-zone reason)"
+ ],
+ "exposure": {
+  "Cam Skattebo": 2,
+  "Omarion Hampton": 2
+ },
  "qbs": [
-  "Joe Burrow"
+  "Joe Burrow",
+  "Kirk Cousins"
  ],
  "dsts": [
-  "Commanders"
+  "Cardinals",
+  "Giants"
  ],
  "cash": {
   "per_lineup_pct": [
-   37.9
+   51.4,
+   34.0
   ],
-  "any_pct": 37.9,
+  "any_pct": 69.4,
   "cash_line": 147.8,
   "note": "synthetic field is softer than a real one: discount ~5-15 points"
  },
@@ -24,57 +32,76 @@
   {
    "lineup": 1,
    "salary": 49900,
-   "proj": 135.3,
-   "own_sum": 138.0,
-   "top3_per10k": 0.73,
-   "top15_per1k": 0.57,
-   "top150_pct": 0.54,
+   "proj": 136.4,
+   "own_sum": 150.0,
+   "top3_per10k": 6.4,
+   "top15_per1k": 2.16,
+   "top150_pct": 1.31,
    "field_dups": [
     0,
     0,
     0
    ],
    "swappable_after_first_window": [
-    "Commanders"
+    "Jaxon Smith-Njigba",
+    "Simi Fehoko",
+    "AJ Barner",
+    "Cardinals"
    ],
-   "cash_pct": 37.9
+   "cash_pct": 51.4
+  },
+  {
+   "lineup": 2,
+   "salary": 50000,
+   "proj": 129.9,
+   "own_sum": 136.0,
+   "top3_per10k": 2.33,
+   "top15_per1k": 0.89,
+   "top150_pct": 0.59,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [],
+   "cash_pct": 34.0
   }
  ],
  "portfolio_grade": {
-  "A": 27.3,
-  "B": 18.1,
-  "C": 14.0
+  "A": 43.8,
+  "B": 35.0,
+  "C": 84.4
  },
  "regrade": [
   [
-   "finalist5",
-   20.7,
-   4.2
+   "finalist1",
+   35.1,
+   12.8
   ],
   [
    "PICK",
-   19.7,
-   3.9
+   34.3,
+   13.5
   ],
   [
-   "finalist1",
-   19.7,
-   3.9
-  ],
-  [
-   "finalist2",
-   15.3,
-   2.4
+   "TEST Joe Burrow+Ja'Marr Chase",
+   29.1,
+   11.2
   ],
   [
    "finalist3",
-   14.8,
-   7.7
+   29.0,
+   11.6
+  ],
+  [
+   "finalist2",
+   27.8,
+   11.9
   ],
   [
    "finalist4",
-   14.8,
-   7.7
+   24.8,
+   6.5
   ]
  ]
 }

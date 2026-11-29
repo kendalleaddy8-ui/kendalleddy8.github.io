@@ -77,3 +77,37 @@ mean over 10 projection-noise worlds (± s.e.), worst:
 | 1 | 49,900 | 135.3 | 0.73 | 0.57 | 0.54 | 37.9 | [0, 0, 0] |
 
 **Warnings:** none
+world N0 ready
+world N1 ready
+world N2 ready
+world N3 ready
+world N4 ready
+world N5 ready
+world N6 ready
+world N7 ready
+
+mean over 10 projection-noise worlds (± s.e.), worst:
+  finalist1                                          35.1 ±  7.5 · worst  12.8 · Joe Burrow / Kirk Cousins
+  PICK                                               34.3 ±  5.7 · worst  13.5 · Joe Burrow / Tommy DeVito
+  TEST Joe Burrow+Ja'Marr Chase                      29.1 ±  6.0 · worst  11.2 · Geno Smith / Joe Burrow
+  finalist3                                          29.0 ±  5.4 · worst  11.6 · Joe Burrow / Trevor Lawrence
+  finalist2                                          27.8 ±  5.3 · worst  11.9 · Jayden Daniels / Joe Burrow
+  finalist4                                          24.8 ±  5.2 · worst   6.5 · Joe Burrow / Kyle McCord
+  finalist5                                          24.8 ±  3.7 · worst   5.5 · Kyle McCord / Joe Burrow
+# Self-evaluation — lineups_FINAL.csv
+
+| Check | Result |
+|---|---|
+| validator | PASS |
+| injury_flags | none |
+| QBs | Joe Burrow / Kirk Cousins |
+| DSTs | Cardinals / Giants |
+| exposure 2+ | {'Cam Skattebo': 2, 'Omarion Hampton': 2} |
+| P(>=1 cashes) | 69.4% (cash line 147.8) |
+
+| L | $ | proj | top-3/10k | top-15/1k | top-150 % | cash % | dups |
+|---|---|---|---|---|---|---|---|
+| 1 | 49,900 | 136.4 | 6.4 | 2.16 | 1.31 | 51.4 | [0, 0, 0] |
+| 2 | 50,000 | 129.9 | 2.33 | 0.89 | 0.59 | 34.0 | [0, 0, 0] |
+
+**Warnings:** L1: two TEs: ['Mike Gesicki', 'AJ Barner'] (needs a target/red-zone reason)

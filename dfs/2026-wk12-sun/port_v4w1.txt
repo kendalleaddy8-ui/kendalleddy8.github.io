@@ -1,0 +1,32 @@
+[v4w1] 133 players · 1149 candidates · places [3, 15, 150] weights [np.float64(40.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 5: A 36.4 · B 10.6 · C 8.9 · mean(B,C) 9.7
+start 6: A 37.0 · B 44.5 · C 37.7 · mean(B,C) 41.1
+start 7: A 43.8 · B 35.0 · C 84.4 · mean(B,C) 59.7
+start 8: A 38.6 · B 6.9 · C 24.1 · mean(B,C) 15.5
+start 9: A 35.2 · B 6.3 · C 17.0 · mean(B,C) 11.6
+
+PICK (best mean B,C): A 43.8 B 35.0 C 84.4
+
+L1 $49,900 proj 136.4 own 150% · top-3 6.40/10k · top-15 2.16/1k · top-150 1.31% · field dups [0, 0, 0]
+   QB   Joe Burrow             CIN $7,700  26.8 own 22.0% 1:00
+   RB   Cam Skattebo           NYG $6,100  18.7 own 40.0% 1:00
+   RB   Omarion Hampton        LAC $5,600  14.5 own 12.8% 1:00
+   WR   Ja'Marr Chase          CIN $8,900  25.4 own 30.0% 1:00
+   WR   Jaxon Smith-Njigba     SEA $9,100  22.5 own 30.0% 4:25
+   WR   Simi Fehoko            ARI $3,300   8.0 own  5.2% 4:25
+   TE   Mike Gesicki           CIN $3,600   7.7 own  2.9% 1:00
+   FLEX AJ Barner              SEA $3,400   7.6 own  3.5% 4:25
+   DST  Cardinals              ARI $2,200   5.1 own  3.9% 4:25
+
+L2 $50,000 proj 129.9 own 136% · top-3 2.33/10k · top-15 0.89/1k · top-150 0.59% · field dups [0, 0, 0]
+   QB   Kirk Cousins           MIN $5,800  19.3 own  5.1% 1:00
+   RB   Cam Skattebo           NYG $6,100  18.7 own 40.0% 1:00
+   RB   Omarion Hampton        LAC $5,600  14.5 own 12.8% 1:00
+   WR   Justin Jefferson       MIN $7,800  21.3 own 30.0% 1:00
+   WR   Drake London           ATL $6,300  14.9 own 14.6% 1:00
+   WR   Jauan Jennings         MIN $3,800   8.6 own  4.4% 1:00
+   TE   Kyle Pitts Sr.         ATL $3,800   8.4 own  4.2% 1:00
+   FLEX Malik Nabers           NYG $7,400  17.1 own 18.9% 1:00
+   DST  Giants                 NYG $3,400   7.2 own  6.4% 1:00
+exposure: Cam Skattebo 2/2, Omarion Hampton 2/2
+VALIDATOR: PASS

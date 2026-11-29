@@ -1,0 +1,30 @@
+[v4w3] 133 players · 1149 candidates · places [3, 15, 150] weights [np.float64(40.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 15: A 41.8 · B 34.4 · C 45.8 · mean(B,C) 40.1
+start 16: A 38.6 · B 5.2 · C 7.9 · mean(B,C) 6.5
+
+PICK (best mean B,C): A 41.8 B 34.4 C 45.8
+TEST Joe Burrow+Ja'Marr Chase: A 47.3 B 34.4 C 81.2 · mean(B,C) 57.8 vs pick 40.1
+
+L1 $50,000 proj 139.2 own 160% · top-3 2.27/10k · top-15 0.89/1k · top-150 0.69% · field dups [0, 0, 0]
+   QB   Joe Burrow             CIN $7,700  26.8 own 22.0% 1:00
+   RB   Cam Skattebo           NYG $6,100  18.7 own 40.0% 1:00
+   RB   Omarion Hampton        LAC $5,600  14.5 own 12.8% 1:00
+   WR   Ja'Marr Chase          CIN $8,900  25.4 own 30.0% 1:00
+   WR   Justin Jefferson       MIN $7,800  21.3 own 30.0% 1:00
+   WR   Mack Hollins           NE $3,900   8.6 own  4.0% 1:00
+   TE   Eli Raridon            NE $3,000   7.1 own  3.7% 1:00
+   FLEX Kyle Pitts Sr.         ATL $3,800   8.4 own  4.2% 1:00
+   DST  Commanders             WAS $3,200   8.4 own 13.4% 4:25
+
+L2 $49,500 proj 127.6 own 113% · top-3 2.20/10k · top-15 0.79/1k · top-150 0.42% · field dups [0, 0, 0]
+   QB   Geno Smith             NYJ $5,200  16.8 own  2.8% 1:00
+   RB   Ollie Gordon II        MIA $5,800  14.8 own 13.1% 1:00
+   RB   Jordan Mason           MIN $5,000  12.6 own  7.8% 1:00
+   WR   Ja'Marr Chase          CIN $8,900  25.4 own 30.0% 1:00
+   WR   Garrett Wilson         NYJ $6,400  14.7 own 12.7% 1:00
+   WR   Adonai Mitchell        NYJ $4,900  10.6 own  5.2% 1:00
+   TE   T.J. Hockenson         MIN $4,300  11.1 own 19.8% 1:00
+   FLEX Drake London           ATL $6,300  14.9 own 14.6% 1:00
+   DST  Patriots               NE $2,700   6.7 own  7.2% 1:00
+exposure: Ja'Marr Chase 2/2
+VALIDATOR: PASS
