@@ -1,0 +1,26 @@
+[v4] 28 players · 136 candidates · places [3, 15, 150] weights [np.float64(120.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 203.8 · B 132.9 · C 25.7 · mean(B,C) 79.3
+start 1: A 105.5 · B 44.1 · C 119.9 · mean(B,C) 82.0
+start 2: A 203.8 · B 132.9 · C 25.7 · mean(B,C) 79.3
+start 3: A 203.8 · B 132.9 · C 25.7 · mean(B,C) 79.3
+start 4: A 203.8 · B 132.9 · C 25.7 · mean(B,C) 79.3
+start 5: A 203.8 · B 132.9 · C 25.7 · mean(B,C) 79.3
+start 6: A 203.8 · B 132.9 · C 25.7 · mean(B,C) 79.3
+start 7: A 203.8 · B 132.9 · C 25.7 · mean(B,C) 79.3
+start 8: A 203.8 · B 132.9 · C 25.7 · mean(B,C) 79.3
+start 9: A 184.8 · B 89.8 · C 102.1 · mean(B,C) 96.0
+
+PICK (best mean B,C): A 184.8 B 89.8 C 102.1
+
+L1 $47,500 proj 119.7 own 300% · top-3 6.00/10k · top-15 1.96/1k · top-150 1.06% · field dups [0, 0, 0]
+   QB   Jayden Daniels         WAS $6,000  23.9 own 55.0% 4:25
+   RB   Christian McCaffrey    SF $8,600  18.2 own 55.0% 4:25
+   RB   Jacory Croskey-Merritt WAS $5,100  11.8 own 40.0% 4:25
+   WR   Harrison Wallace III   ARI $3,100   7.4 own 10.0% 4:25
+   WR   Mike Evans             SF $6,000  14.2 own 30.0% 4:25
+   WR   Stefon Diggs           WAS $5,800  12.9 own 30.0% 4:25
+   TE   Trey McBride           ARI $6,600  14.9 own 40.0% 4:25
+   FLEX Simi Fehoko            ARI $3,300   7.8 own 15.0% 4:25
+   DST  49ers                  SF $3,000   8.7 own 25.0% 4:25
+exposure: 
+VALIDATOR: PASS

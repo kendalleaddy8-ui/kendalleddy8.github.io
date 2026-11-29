@@ -1,0 +1,10 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,PROE,Pace,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Lineup
+Christian McCaffrey,Average,SF,SEA,RB,18.5,8600,1.5,41.5,46.5,4:25,,,0.95,1.02,1.04,,18.22,27.32,20.0,6.7,1
+Trey McBride,Average,ARI,WAS,TE,15.1,6600,6.5,41.5,47.5,4:25,,,,,,,14.86,23.78,17.5,4.3,1
+Jayden Daniels,Great,WAS,ARI,QB,23.4,6000,-6.5,41.5,47.5,4:25,,,,,,,23.92,34.68,24.0,3.6,1
+Mike Evans,Great,SF,SEA,WR,15.7,6000,1.5,41.5,46.5,4:25,,,0.95,1.02,1.04,QUESTIONABLE,14.18,23.39,20.0,3.6,1
+Stefon Diggs,Average,WAS,ARI,WR,13.0,5800,-6.5,41.5,47.5,4:25,,,,,,,12.9,21.28,24.0,3.4,1
+Tyler Allgeier,Average,ARI,WAS,RB,8.7,4700,6.5,41.5,47.5,4:25,,,,,,,8.18,12.28,17.5,2.0,1
+Antonio Williams,Great,WAS,ARI,WR,11.9,4300,-6.5,41.5,47.5,4:25,,,,,,,11.81,19.48,24.0,1.6,1
+Simi Fehoko,Good,ARI,WAS,WR,8.2,3300,6.5,41.5,47.5,4:25,,,,,,,7.84,12.93,17.5,1.5,1
+49ers,Good,SF,SEA,DST,7.8,3000,1.5,41.5,46.5,4:25,,,0.95,1.02,1.04,,8.65,17.29,20.0,1.5,1

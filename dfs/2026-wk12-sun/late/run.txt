@@ -1,0 +1,16 @@
+28 players · 136 candidates · target 150.0 · P(>=1 hits) 12.93%
+
+LINEUP 1: $48,300 · med 115.0 · p99 202.0 · P>=150 12.93% · own~28%
+   RB  Christian McCaffrey    SF  vs SEA $8,600 proj  18.2 4:25 
+   TE  Trey McBride           ARI vs WAS $6,600 proj  14.9 4:25 
+   QB  Jayden Daniels         WAS vs ARI $6,000 proj  23.9 4:25 
+   WR  Mike Evans             SF  vs SEA $6,000 proj  14.2 4:25 QUESTIONABLE
+   WR  Stefon Diggs           WAS vs ARI $5,800 proj  12.9 4:25 
+   RB  Tyler Allgeier         ARI vs WAS $4,700 proj   8.2 4:25 
+   WR  Antonio Williams       WAS vs ARI $4,300 proj  11.8 4:25 
+   WR  Simi Fehoko            ARI vs WAS $3,300 proj   7.8 4:25 
+   DST 49ers                  SF  vs SEA $3,000 proj   8.7 4:25 
+
+Angle table (best P>=target per QB): Jayden Daniels 12.93% · Sam Darnold 8.62%
+VALIDATOR: PASS
+Questionable in pool (have a pivot): Mike Evans
