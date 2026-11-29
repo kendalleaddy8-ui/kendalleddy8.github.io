@@ -3,7 +3,7 @@ import os, sys, numpy as np, pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from portfolio import Port, FS; from sim import simulate; from fieldprep import thresholds
 W, npz = sys.argv[1:3]; files = sys.argv[3:]; P = Port(W, npz); Z = np.load(npz)
-EXTRA = {"Zavion Thomas": ("CHI", "DET", "WR", 3200, 3.0, "1:00"), "James Mitchell": ("DAL", "PHI", "TE", 2700, 2.5, "4:30")}
+EXTRA = {"Jalen Cameron": ("JAC", "TEN", "WR", 3400, 5.0, "1:00"), "Elijah Higgins": ("ARI", "WAS", "TE", 2600, 3.5, "4:25"), "Zavion Thomas": ("CHI", "DET", "WR", 3200, 3.0, "1:00"), "James Mitchell": ("DAL", "PHI", "TE", 2700, 2.5, "4:30")}
 pool = P.pool.copy()
 for n, (t, o, p, s, pr, k) in EXTRA.items():
     if n not in set(pool.Name): pool = pd.concat([pool, pd.DataFrame([{"Name": n, "Team": t, "Opponent": o, "Pos": p, "Salary": s, "Proj": pr, "Kick": k}])], ignore_index=True)

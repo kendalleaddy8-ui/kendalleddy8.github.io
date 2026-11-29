@@ -1,0 +1,16 @@
+133 players · 990 candidates · target 200.0 · P(>=1 hits) 4.64%
+
+LINEUP 1: $49,400 · med 136.3 · p99 231.3 · P>=200 4.64% · own~30%
+   WR  Ja'Marr Chase          CIN vs NO  $8,900 proj  25.4 1:00 
+   WR  Justin Jefferson       MIN vs ATL $7,800 proj  21.3 1:00 
+   RB  Chase Brown            CIN vs NO  $6,400 proj  17.7 1:00 
+   RB  Cam Skattebo           NYG vs IND $6,100 proj  18.7 1:00 
+   QB  Jayden Daniels         WAS vs ARI $6,000 proj  22.9 4:25 
+   WR  Antonio Williams       WAS vs ARI $4,300 proj  11.7 4:25 
+   TE  Chig Okonkwo           WAS vs ARI $3,900 proj   9.4 4:25 
+   WR  Harrison Wallace III   ARI vs WAS $3,100 proj   7.5 4:25 
+   DST Chargers               LAC vs NE  $2,900 proj   7.7 1:00 
+
+Angle table (best P>=target per QB): Jayden Daniels 4.64% · Trevor Lawrence 4.21% · Joe Burrow 4.17% · Kirk Cousins 4.15% · C.J. Stroud 2.85% · Geno Smith 2.25% · Tommy DeVito 2.24% · Kyle McCord 2.12% · Michael Penix Jr. 2.05% · J.J. McCarthy 1.74% · Anthony Richardson 1.53% · Sam Darnold 1.49%
+VALIDATOR: PASS
+Questionable in pool (have a pivot): Tee Higgins, Mike Evans, David Njoku
