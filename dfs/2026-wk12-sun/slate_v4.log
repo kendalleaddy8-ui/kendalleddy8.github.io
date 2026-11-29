@@ -14,3 +14,66 @@ LINEUP 1: $49,400 · med 136.3 · p99 231.3 · P>=200 4.64% · own~30%
 Angle table (best P>=target per QB): Jayden Daniels 4.64% · Trevor Lawrence 4.21% · Joe Burrow 4.17% · Kirk Cousins 4.15% · C.J. Stroud 2.85% · Geno Smith 2.25% · Tommy DeVito 2.24% · Kyle McCord 2.12% · Michael Penix Jr. 2.05% · J.J. McCarthy 1.74% · Anthony Richardson 1.53% · Sam Darnold 1.49%
 VALIDATOR: PASS
 Questionable in pool (have a pivot): Tee Higgins, Mike Evans, David Njoku
+990 -> 1149 candidates
+f1 131s median top-3/15/150: [223.7 214.9 200.4]
+f2 261s median top-3/15/150: [223.7 215.  200.4]
+f3 391s median top-3/15/150: [223.7 215.  200.4]
+saved /tmp/claude-0/-home-user-kendalleddy8-github-io/e52ada3d-e7c1-5e4c-a107-74cef7dd16c9/scratchpad/2026-wk12-sun_v4.npz
+[v4] 133 players · 1149 candidates · places [3, 15, 150] weights [np.float64(40.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 28.1 · B 15.9 · C 60.3 · mean(B,C) 38.1
+start 1: A 19.8 · B 20.8 · C 19.2 · mean(B,C) 20.0
+start 2: A 20.2 · B 1.9 · C 5.2 · mean(B,C) 3.6
+start 3: A 27.3 · B 18.1 · C 14.0 · mean(B,C) 16.1
+start 4: A 19.8 · B 20.8 · C 19.2 · mean(B,C) 20.0
+start 5: A 17.1 · B 13.8 · C 12.9 · mean(B,C) 13.3
+start 6: A 19.3 · B 31.1 · C 19.7 · mean(B,C) 25.4
+start 7: A 28.1 · B 15.9 · C 60.3 · mean(B,C) 38.1
+start 8: A 20.5 · B 3.5 · C 18.4 · mean(B,C) 11.0
+start 9: A 22.4 · B 9.8 · C 13.3 · mean(B,C) 11.5
+
+PICK (best mean B,C): A 28.1 B 15.9 C 60.3
+
+L1 $49,900 proj 136.4 own 150% · top-3 6.40/10k · top-15 2.16/1k · top-150 1.31% · field dups [0, 0, 0]
+   QB   Joe Burrow             CIN $7,700  26.8 own 22.0% 1:00
+   RB   Cam Skattebo           NYG $6,100  18.7 own 40.0% 1:00
+   RB   Omarion Hampton        LAC $5,600  14.5 own 12.8% 1:00
+   WR   Ja'Marr Chase          CIN $8,900  25.4 own 30.0% 1:00
+   WR   Jaxon Smith-Njigba     SEA $9,100  22.5 own 30.0% 4:25
+   WR   Simi Fehoko            ARI $3,300   8.0 own  5.2% 4:25
+   TE   Mike Gesicki           CIN $3,600   7.7 own  2.9% 1:00
+   FLEX AJ Barner              SEA $3,400   7.6 own  3.5% 4:25
+   DST  Cardinals              ARI $2,200   5.1 own  3.9% 4:25
+exposure: 
+VALIDATOR: PASS
+world N0 ready
+world N1 ready
+world N2 ready
+world N3 ready
+world N4 ready
+world N5 ready
+world N6 ready
+world N7 ready
+
+mean over 10 projection-noise worlds (± s.e.), worst:
+  finalist5                                          20.7 ±  6.3 · worst   4.2 · Joe Burrow
+  PICK                                               19.7 ±  5.1 · worst   3.9 · Joe Burrow
+  finalist1                                          19.7 ±  5.1 · worst   3.9 · Joe Burrow
+  finalist2                                          15.3 ±  2.6 · worst   2.4 · Kyle McCord
+  finalist3                                          14.8 ±  1.5 · worst   7.7 · Joe Burrow
+  finalist4                                          14.8 ±  1.5 · worst   7.7 · Joe Burrow
+# Self-evaluation — lineups_FINAL.csv
+
+| Check | Result |
+|---|---|
+| validator | PASS |
+| injury_flags | none |
+| QBs | Joe Burrow |
+| DSTs | Commanders |
+| exposure 2+ | {} |
+| P(>=1 cashes) | 37.9% (cash line 147.8) |
+
+| L | $ | proj | top-3/10k | top-15/1k | top-150 % | cash % | dups |
+|---|---|---|---|---|---|---|---|
+| 1 | 49,900 | 135.3 | 0.73 | 0.57 | 0.54 | 37.9 | [0, 0, 0] |
+
+**Warnings:** none

@@ -1,0 +1,80 @@
+{
+ "lineups": 1,
+ "checks": {
+  "validator": "PASS",
+  "injury_flags": "none"
+ },
+ "warnings": [],
+ "exposure": {},
+ "qbs": [
+  "Joe Burrow"
+ ],
+ "dsts": [
+  "Commanders"
+ ],
+ "cash": {
+  "per_lineup_pct": [
+   37.9
+  ],
+  "any_pct": 37.9,
+  "cash_line": 147.8,
+  "note": "synthetic field is softer than a real one: discount ~5-15 points"
+ },
+ "per_lineup": [
+  {
+   "lineup": 1,
+   "salary": 49900,
+   "proj": 135.3,
+   "own_sum": 138.0,
+   "top3_per10k": 0.73,
+   "top15_per1k": 0.57,
+   "top150_pct": 0.54,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Commanders"
+   ],
+   "cash_pct": 37.9
+  }
+ ],
+ "portfolio_grade": {
+  "A": 27.3,
+  "B": 18.1,
+  "C": 14.0
+ },
+ "regrade": [
+  [
+   "finalist5",
+   20.7,
+   4.2
+  ],
+  [
+   "PICK",
+   19.7,
+   3.9
+  ],
+  [
+   "finalist1",
+   19.7,
+   3.9
+  ],
+  [
+   "finalist2",
+   15.3,
+   2.4
+  ],
+  [
+   "finalist3",
+   14.8,
+   7.7
+  ],
+  [
+   "finalist4",
+   14.8,
+   7.7
+  ]
+ ]
+}

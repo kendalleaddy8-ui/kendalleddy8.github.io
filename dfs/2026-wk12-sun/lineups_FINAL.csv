@@ -1,0 +1,10 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Joe Burrow,Great,CIN,NO,QB,26.8,7700,-9.5,48.5,,1:00,,26.8,38.86,29.0,22.0,QB,1
+Chase Brown,Great,CIN,NO,RB,16.7,6400,-9.5,48.5,,1:00,,17.7,26.55,29.0,31.3,RB,1
+Rhamondre Stevenson,Average,NE,LAC,RB,13.5,5900,-3.5,35.5,,1:00,,13.91,20.86,19.5,8.6,RB,1
+Ladd McConkey,Good,LAC,NE,WR,12.6,5100,3.5,35.5,,1:00,,12.6,20.79,16.0,11.7,WR,1
+Ja'Marr Chase,Great,CIN,NO,WR,26.5,8900,-9.5,48.5,,1:00,,25.44,43.25,29.0,30.0,WR,1
+Mack Hollins,Average,NE,LAC,WR,8.6,3900,-3.5,35.5,,1:00,,8.6,14.19,19.5,4.0,WR,1
+Eli Raridon,Good,NE,LAC,TE,7.1,3000,-3.5,35.5,,1:00,,7.1,11.36,19.5,3.7,TE,1
+Ollie Gordon II,Great,MIA,NYJ,RB,14.8,5800,5.5,39.5,41.5,1:00,,14.8,22.2,17.0,13.1,FLEX,1
+Commanders,Great,WAS,ARI,DST,8.4,3200,-6.5,41.5,47.5,4:25,,8.4,16.8,24.0,13.4,DST,1
