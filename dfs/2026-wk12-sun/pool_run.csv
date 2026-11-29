@@ -1,0 +1,134 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Status,Proj,Adj,Implied,Own
+Joe Burrow,Great,CIN,NO,QB,26.8,7700,-9.5,48.5,,1:00,,26.8,38.86,29.0,5.6
+Trevor Lawrence,Great,JAC,TEN,QB,25.3,6700,-14.0,48.5,45.5,1:00,,26.06,37.79,31.25,4.4
+C.J. Stroud,Good,HOU,BAL,QB,23.1,6500,-6.5,47.5,45.5,1:00,,23.1,33.5,27.0,4.2
+Jayden Daniels,Great,WAS,ARI,QB,23.4,6000,-6.5,41.5,47.5,4:25,,22.93,33.25,24.0,3.6
+Kirk Cousins,Good,MIN,ATL,QB,19.3,5800,-6.5,41.5,43.5,1:00,,19.3,27.98,24.0,3.4
+Tyler Shough,Shaky,NO,CIN,QB,16.2,5700,9.5,48.5,,1:00,,16.2,23.49,19.5,3.2
+Cam Ward,Poor,TEN,JAC,QB,13.4,5600,14.0,48.5,45.5,1:00,,13.8,20.01,17.25,3.1
+Sam Darnold,Poor,SEA,SF,QB,14.3,5500,-1.5,41.5,46.5,4:25,,14.01,20.32,21.5,3.0
+J.J. McCarthy,Good,NYG,IND,QB,18.4,5400,-5.5,41.5,47.5,1:00,,18.03,26.15,23.5,2.9
+Geno Smith,Average,NYJ,MIA,QB,16.8,5200,-5.5,39.5,41.5,1:00,,16.8,24.36,22.5,2.6
+Jacoby Brissett,Poor,BAL,HOU,QB,13.3,5100,6.5,47.5,45.5,1:00,,13.3,19.29,20.5,2.5
+Michael Penix Jr.,Shaky,ATL,MIN,QB,12.9,4900,6.5,41.5,43.5,1:00,,12.9,18.7,17.5,2.3
+Anthony Richardson,Average,IND,NYG,QB,15.1,4800,5.5,41.5,47.5,1:00,,14.8,21.46,18.0,2.2
+Tommy DeVito,Average,NE,LAC,QB,15.7,4600,-3.5,35.5,,1:00,,15.7,22.76,19.5,1.9
+Kyle McCord,Average,MIA,NYJ,QB,15.1,4400,5.5,39.5,41.5,1:00,,15.1,21.89,17.0,1.7
+Christian McCaffrey,Average,SF,SEA,RB,18.5,8600,1.5,41.5,46.5,4:25,,18.13,27.2,20.0,6.7
+Bijan Robinson,Good,ATL,MIN,RB,19.1,7700,6.5,41.5,43.5,1:00,,19.1,28.65,17.5,5.6
+Jonathan Taylor,Average,IND,NYG,RB,15.0,6900,5.5,41.5,47.5,1:00,,14.7,22.05,18.0,4.7
+Derrick Henry,Average,BAL,HOU,RB,15.2,6700,6.5,47.5,45.5,1:00,,15.2,22.8,20.5,4.4
+Tony Pollard,Good,TEN,JAC,RB,15.1,6500,14.0,48.5,45.5,1:00,,14.31,21.46,17.25,4.2
+Chase Brown,Great,CIN,NO,RB,16.7,6400,-9.5,48.5,,1:00,,17.7,26.55,29.0,4.1
+Cam Skattebo,Great,NYG,IND,RB,18.5,6100,-5.5,41.5,47.5,1:00,,18.67,28.01,23.5,3.7
+Breece Hall,Good,NYJ,MIA,RB,14.3,6000,-5.5,39.5,41.5,1:00,,14.73,22.09,22.5,3.6
+Rhamondre Stevenson,Average,NE,LAC,RB,13.5,5900,-3.5,35.5,,1:00,,13.91,20.86,19.5,3.5
+Ollie Gordon II,Great,MIA,NYJ,RB,14.8,5800,5.5,39.5,41.5,1:00,,14.8,22.2,17.0,3.4
+David Montgomery,Average,HOU,BAL,RB,11.7,5700,-6.5,47.5,45.5,1:00,,12.05,18.08,27.0,3.2
+Omarion Hampton,Great,LAC,NE,RB,14.5,5600,3.5,35.5,,1:00,,14.5,21.75,16.0,3.1
+Zach Charbonnet,Average,SEA,SF,RB,12.1,5500,-1.5,41.5,46.5,4:25,,11.86,17.79,21.5,3.0
+Aaron Jones Sr.,Average,MIN,ATL,RB,10.7,5400,-6.5,41.5,43.5,1:00,,10.7,16.05,24.0,2.9
+Woody Marks,Shaky,HOU,BAL,RB,8.6,5400,-6.5,47.5,45.5,1:00,,8.6,12.9,27.0,2.9
+Travis Etienne Jr.,Good,NO,CIN,RB,12.6,5300,9.5,48.5,,1:00,,11.59,17.39,19.5,2.8
+Chris Rodriguez Jr.,Poor,JAC,TEN,RB,6.8,5300,-14.0,48.5,45.5,1:00,,7.42,11.14,31.25,2.8
+Jadarian Price,Shaky,SEA,SF,RB,8.2,5200,-1.5,41.5,46.5,4:25,,8.04,12.05,21.5,2.6
+Justice Hill,Average,BAL,HOU,RB,9.7,5200,6.5,47.5,45.5,1:00,,9.7,14.55,20.5,2.6
+Jacory Croskey-Merritt,Good,WAS,ARI,RB,12.0,5100,-6.5,41.5,47.5,4:25,,12.11,18.17,24.0,2.5
+Braelon Allen,Average,NYJ,MIA,RB,8.6,5000,-5.5,39.5,41.5,1:00,,8.6,12.9,22.5,2.4
+Jordan Mason,Good,MIN,ATL,RB,12.2,5000,-6.5,41.5,43.5,1:00,,12.57,18.85,24.0,2.4
+Corey Kiner,Poor,NE,LAC,RB,6.4,4900,-3.5,35.5,,1:00,,6.4,9.6,19.5,2.3
+Kaelon Black,Shaky,SF,SEA,RB,6.4,4800,1.5,41.5,46.5,4:25,,6.27,9.41,20.0,2.2
+Alvin Kamara,Poor,NO,CIN,RB,4.9,4800,9.5,48.5,,1:00,,4.9,7.35,19.5,2.2
+Tyler Allgeier,Average,ARI,WAS,RB,8.7,4700,6.5,41.5,47.5,4:25,,8.53,12.79,17.5,2.0
+Austin Ekeler,Average,WAS,ARI,RB,9.3,4600,-6.5,41.5,47.5,4:25,,9.11,13.67,24.0,1.9
+Kimani Vidal,Shaky,LAC,NE,RB,7.3,4600,3.5,35.5,,1:00,,7.3,10.95,16.0,1.9
+Bam Knight,Average,ARI,WAS,RB,8.6,4500,6.5,41.5,47.5,4:25,,8.43,12.64,17.5,1.8
+Devin Singletary,Poor,NYG,IND,RB,3.6,4500,-5.5,41.5,47.5,1:00,,3.53,5.29,23.5,1.8
+Samaje Perine,Average,CIN,NO,RB,8.7,4400,-9.5,48.5,,1:00,,8.7,13.05,29.0,1.7
+Jaylen Wright,Shaky,MIA,NYJ,RB,6.1,4300,5.5,39.5,41.5,1:00,,6.1,9.15,17.0,1.6
+CJ Donaldson,Shaky,NO,CIN,RB,5.5,4000,9.5,48.5,,1:00,,5.5,8.25,19.5,1.5
+Jaxon Smith-Njigba,Great,SEA,SF,WR,23.0,9100,-1.5,41.5,46.5,4:25,,22.54,38.32,21.5,7.3
+Ja'Marr Chase,Great,CIN,NO,WR,26.5,8900,-9.5,48.5,,1:00,,25.44,43.25,29.0,7.1
+Justin Jefferson,Great,MIN,ATL,WR,21.3,7800,-6.5,41.5,43.5,1:00,,21.3,36.21,24.0,5.8
+Tee Higgins,Average,CIN,NO,WR,16.6,7600,-9.5,48.5,,1:00,QUESTIONABLE,15.94,26.29,29.0,5.5
+Malik Nabers,Good,NYG,IND,WR,17.4,7400,-5.5,41.5,47.5,1:00,,17.05,28.14,23.5,5.3
+Zay Flowers,Average,BAL,HOU,WR,15.5,7200,6.5,47.5,45.5,1:00,,15.5,25.57,20.5,5.0
+Nico Collins,Average,HOU,BAL,WR,15.8,7100,-6.5,47.5,45.5,1:00,,15.8,26.07,27.0,4.9
+Chris Olave,Average,NO,CIN,WR,15.3,6900,9.5,48.5,,1:00,,14.38,23.73,19.5,4.7
+Garrett Wilson,Average,NYJ,MIA,WR,14.7,6400,-5.5,39.5,41.5,1:00,,14.7,24.25,22.5,4.1
+Drake London,Good,ATL,MIN,WR,14.9,6300,6.5,41.5,43.5,1:00,,14.9,24.59,17.5,4.0
+Mike Evans,Great,SF,SEA,WR,15.7,6000,1.5,41.5,46.5,4:25,QUESTIONABLE,15.39,25.39,20.0,3.6
+Stefon Diggs,Average,WAS,ARI,WR,13.0,5800,-6.5,41.5,47.5,4:25,,12.74,21.02,24.0,3.4
+Carnell Tate,Average,TEN,JAC,WR,12.3,5700,14.0,48.5,45.5,1:00,,11.91,19.65,17.25,3.2
+Deebo Samuel Sr.,Shaky,SF,SEA,WR,11.1,5500,1.5,41.5,46.5,4:25,,10.88,17.95,20.0,3.0
+Jordyn Tyson,Average,NO,CIN,WR,10.7,5200,9.5,48.5,,1:00,,10.06,16.6,19.5,2.6
+Ladd McConkey,Good,LAC,NE,WR,12.6,5100,3.5,35.5,,1:00,,12.6,20.79,16.0,2.5
+Adonai Mitchell,Average,NYJ,MIA,WR,10.6,4900,-5.5,39.5,41.5,1:00,,10.6,17.49,22.5,2.3
+DeMario Douglas,Shaky,NE,LAC,WR,9.2,4800,-3.5,35.5,,1:00,,9.2,15.18,19.5,2.2
+Devaughn Vele,Poor,NO,CIN,WR,8.4,4700,9.5,48.5,,1:00,,7.9,13.03,19.5,2.0
+Caleb Douglas,Good,MIA,NYJ,WR,10.9,4500,5.5,39.5,41.5,1:00,,10.9,17.98,17.0,1.8
+Jakobi Meyers,Great,JAC,TEN,WR,12.7,4500,-14.0,48.5,45.5,1:00,,12.56,20.72,31.25,1.8
+Tank Dell,Average,HOU,BAL,WR,9.1,4400,-6.5,47.5,45.5,1:00,,9.1,15.01,27.0,1.7
+Malik Washington,Average,MIA,NYJ,WR,8.7,4400,5.5,39.5,41.5,1:00,,8.7,14.35,17.0,1.7
+Antonio Williams,Great,WAS,ARI,WR,11.9,4300,-6.5,41.5,47.5,4:25,,11.66,19.24,24.0,1.6
+Marvin Harrison Jr.,Poor,HOU,BAL,WR,7.0,4200,-6.5,47.5,45.5,1:00,,7.0,11.55,27.0,1.5
+Elic Ayomanor,Poor,TEN,JAC,WR,6.9,4200,14.0,48.5,45.5,1:00,,6.68,11.02,17.25,1.5
+Keenan Allen,Poor,SF,SEA,WR,7.0,4100,1.5,41.5,46.5,4:25,,6.86,11.32,20.0,1.5
+Xavier Hutchinson,Average,HOU,BAL,WR,9.0,4100,-6.5,47.5,45.5,1:00,,9.0,14.85,27.0,1.5
+Quentin Johnston,Poor,LAC,NE,WR,6.2,4000,3.5,35.5,,1:00,,6.2,10.23,16.0,1.5
+Tre Harris,Shaky,LAC,NE,WR,6.9,3900,3.5,35.5,,1:00,,6.9,11.38,16.0,1.5
+Mack Hollins,Average,NE,LAC,WR,8.6,3900,-3.5,35.5,,1:00,,8.6,14.19,19.5,1.5
+Jauan Jennings,Good,MIN,ATL,WR,8.6,3800,-6.5,41.5,43.5,1:00,,8.6,14.19,24.0,1.5
+Malachi Fields,Shaky,NYG,IND,WR,7.0,3800,-5.5,41.5,47.5,1:00,,6.86,11.32,23.5,1.5
+Chimere Dike,Average,TEN,JAC,WR,7.5,3700,14.0,48.5,45.5,1:00,,7.26,11.98,17.25,1.5
+Brian Thomas Jr.,Poor,JAC,TEN,WR,6.1,3700,-14.0,48.5,45.5,1:00,,6.03,9.95,31.25,1.5
+Rashid Shaheed,Shaky,SEA,SF,WR,6.4,3600,-1.5,41.5,46.5,4:25,,6.27,10.35,21.5,1.5
+Laquon Treadwell,Shaky,IND,NYG,WR,6.3,3500,5.5,41.5,47.5,1:00,,6.17,10.19,18.0,1.5
+Treylon Burks,Average,WAS,ARI,WR,7.6,3500,-6.5,41.5,47.5,4:25,,7.45,12.29,24.0,1.5
+Rashod Bateman,Shaky,BAL,HOU,WR,5.8,3400,6.5,47.5,45.5,1:00,,5.8,9.57,20.5,1.5
+Josh Cameron,Shaky,JAC,TEN,WR,6.0,3400,-14.0,48.5,45.5,1:00,,5.93,9.79,31.25,1.5
+Tai Felton,Good,MIN,ATL,WR,7.4,3300,-6.5,41.5,43.5,1:00,,7.4,12.21,24.0,1.5
+Ashton Dulin,Average,IND,NYG,WR,5.9,3300,5.5,41.5,47.5,1:00,,5.78,9.54,18.0,1.5
+Simi Fehoko,Good,ARI,WAS,WR,8.2,3300,6.5,41.5,47.5,4:25,,8.04,13.26,17.5,1.5
+Deion Burks,Average,IND,NYG,WR,5.8,3200,5.5,41.5,47.5,1:00,,5.68,9.38,18.0,1.5
+Darnell Mooney,Average,NYG,IND,WR,6.3,3200,-5.5,41.5,47.5,1:00,,6.17,10.19,23.5,1.5
+Harrison Wallace III,Good,ARI,WAS,WR,7.7,3100,6.5,41.5,47.5,4:25,,7.55,12.45,17.5,1.5
+Anthony Gould,Average,IND,NYG,WR,5.7,3100,5.5,41.5,47.5,1:00,,5.59,9.22,18.0,1.5
+Trey McBride,Average,ARI,WAS,TE,15.1,6600,6.5,41.5,47.5,4:25,,14.8,23.68,17.5,4.3
+George Kittle,Shaky,SF,SEA,TE,13.4,6500,1.5,41.5,46.5,4:25,,13.13,21.01,20.0,4.2
+Isaiah Likely,Average,NYG,IND,TE,12.7,5900,-5.5,41.5,47.5,1:00,,12.45,19.91,23.5,3.5
+Tyler Warren,Poor,IND,NYG,TE,7.6,4700,5.5,41.5,47.5,1:00,,7.45,11.92,18.0,2.0
+T.J. Hockenson,Great,MIN,ATL,TE,11.1,4300,-6.5,41.5,43.5,1:00,,11.1,17.76,24.0,1.6
+Mark Andrews,Poor,BAL,HOU,TE,6.9,4200,6.5,47.5,45.5,1:00,,6.9,11.04,20.5,1.5
+Brenton Strange,Average,JAC,TEN,TE,8.7,4100,-14.0,48.5,45.5,1:00,,8.96,14.34,31.25,1.5
+Hunter Henry,Shaky,NE,LAC,TE,7.3,4000,-3.5,35.5,,1:00,,7.3,11.68,19.5,1.5
+Chig Okonkwo,Great,WAS,ARI,TE,9.6,3900,-6.5,41.5,47.5,4:25,,9.41,15.05,24.0,1.5
+Kyle Pitts Sr.,Good,ATL,MIN,TE,8.4,3800,6.5,41.5,43.5,1:00,,8.4,13.44,17.5,1.5
+Mike Gesicki,Average,CIN,NO,TE,7.7,3600,-9.5,48.5,,1:00,,7.7,12.32,29.0,1.5
+Dalton Schultz,Good,HOU,BAL,TE,7.8,3500,-6.5,47.5,45.5,1:00,,7.8,12.48,27.0,1.5
+AJ Barner,Good,SEA,SF,TE,7.8,3400,-1.5,41.5,46.5,4:25,,7.64,12.23,21.5,1.5
+Gunnar Helm,Shaky,TEN,JAC,TE,5.5,3300,14.0,48.5,45.5,1:00,,5.33,8.52,17.25,1.5
+Eli Raridon,Good,NE,LAC,TE,7.1,3000,-3.5,35.5,,1:00,,7.1,11.36,19.5,1.5
+Mason Taylor,Average,NYJ,MIA,TE,6.1,3000,-5.5,39.5,41.5,1:00,,6.1,9.76,22.5,1.5
+Greg Dulcich,Great,MIA,NYJ,TE,7.6,2900,5.5,39.5,41.5,1:00,,7.6,12.16,17.0,1.5
+David Njoku,Average,LAC,NE,TE,6.3,2900,3.5,35.5,,1:00,QUESTIONABLE,6.3,10.08,16.0,1.5
+Kenyon Sadiq,Average,NYJ,MIA,TE,5.1,2800,-5.5,39.5,41.5,1:00,,5.1,8.16,22.5,1.5
+Jack Endries,Average,CIN,NO,TE,4.4,2500,-9.5,48.5,,1:00,,4.4,7.04,29.0,1.5
+Jaguars,Poor,JAC,TEN,DST,6.6,4000,-14.0,48.5,45.5,1:00,,6.6,13.2,31.25,1.5
+Bengals,Shaky,CIN,NO,DST,7.3,3700,-9.5,48.5,,1:00,,7.3,14.6,29.0,1.5
+Vikings,Poor,MIN,ATL,DST,6.8,3500,-6.5,41.5,43.5,1:00,,6.8,13.6,24.0,1.5
+Giants,Average,NYG,IND,DST,7.2,3400,-5.5,41.5,47.5,1:00,,7.2,14.4,23.5,1.5
+Texans,Average,HOU,BAL,DST,7.0,3300,-6.5,47.5,45.5,1:00,,7.0,14.0,27.0,1.5
+Commanders,Great,WAS,ARI,DST,8.4,3200,-6.5,41.5,47.5,4:25,,8.4,16.8,24.0,1.5
+Jets,Average,NYJ,MIA,DST,6.5,3100,-5.5,39.5,41.5,1:00,,6.5,13.0,22.5,1.5
+49ers,Good,SF,SEA,DST,7.8,3000,1.5,41.5,46.5,4:25,,7.8,15.6,20.0,1.5
+Chargers,Great,LAC,NE,DST,7.7,2900,3.5,35.5,,1:00,,7.7,15.4,16.0,1.5
+Seahawks,Average,SEA,SF,DST,5.4,2800,-1.5,41.5,46.5,4:25,,5.4,10.8,21.5,1.5
+Patriots,Good,NE,LAC,DST,6.7,2700,-3.5,35.5,,1:00,,6.7,13.4,19.5,1.5
+Dolphins,Average,MIA,NYJ,DST,5.4,2600,5.5,39.5,41.5,1:00,,5.4,10.8,17.0,1.5
+Falcons,Shaky,ATL,MIN,DST,4.5,2500,6.5,41.5,43.5,1:00,,4.5,9.0,17.5,1.5
+Colts,Great,IND,NYG,DST,6.4,2400,5.5,41.5,47.5,1:00,,6.4,12.8,18.0,1.5
+Ravens,Shaky,BAL,HOU,DST,4.0,2300,6.5,47.5,45.5,1:00,,4.0,8.0,20.5,1.5
+Cardinals,Good,ARI,WAS,DST,5.1,2200,6.5,41.5,47.5,4:25,,5.1,10.2,17.5,1.5
+Saints,Average,NO,CIN,DST,4.3,2100,9.5,48.5,,1:00,,4.3,8.6,19.5,1.5
+Titans,Poor,TEN,JAC,DST,0.9,2000,14.0,48.5,45.5,1:00,,0.9,1.8,17.25,1.5

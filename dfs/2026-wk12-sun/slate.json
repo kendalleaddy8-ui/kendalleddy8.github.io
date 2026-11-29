@@ -1,0 +1,26 @@
+{
+ "n": 1,
+ "tag": "v4",
+ "cands": 900,
+ "shared": 4,
+ "starts": 10,
+ "min_base": 3.5,
+ "qbs": [
+  "Joe Burrow",
+  "Brock Purdy",
+  "Jayden Daniels",
+  "Trevor Lawrence",
+  "C.J. Stroud",
+  "Sam Darnold",
+  "Kirk Cousins"
+ ],
+ "locks": [
+  "Joe Burrow+Ja'Marr Chase",
+  "Jaxon Smith-Njigba",
+  "Cam Skattebo",
+  "Chase Brown"
+ ],
+ "force": [
+  "Joe Burrow+Ja'Marr Chase+Chase Brown"
+ ]
+}
