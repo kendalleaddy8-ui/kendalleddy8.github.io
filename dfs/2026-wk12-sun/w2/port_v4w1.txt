@@ -1,32 +1,30 @@
-[v4w1] 133 players · 1327 candidates · places [3, 15, 150] weights [np.float64(120.0), np.float64(10.0), np.float64(1.0)] · dup-aware
-start 5: A 75.1 · B 74.0 · C 206.7 · mean(B,C) 140.3
-start 6: A 72.6 · B 22.1 · C 48.3 · mean(B,C) 35.2
-start 7: A 74.4 · B 29.4 · C 40.5 · mean(B,C) 35.0
-start 8: A 66.7 · B 30.5 · C 22.5 · mean(B,C) 26.5
-start 9: A 64.9 · B 41.4 · C 59.3 · mean(B,C) 50.3
+[v4w1] 132 players · 890 candidates · places [3, 15, 150] weights [np.float64(120.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 3: A 114.8 · B 94.5 · C 99.7 · mean(B,C) 97.1
+start 4: A 64.6 · B 21.7 · C 25.5 · mean(B,C) 23.6
+start 5: A 74.2 · B 20.5 · C 22.2 · mean(B,C) 21.4
 
-PICK (best mean B,C): A 75.1 B 74.0 C 206.7
+PICK (best mean B,C): A 114.8 B 94.5 C 99.7
 
-L1 $50,000 proj 135.4 own 149% · top-3 10.53/10k · top-15 3.15/1k · top-150 1.72% · field dups [0, 0, 0]
-   QB   Kyle McCord            MIA $4,400  15.6 own  3.3% 1:00
-   RB   Cam Skattebo           NYG $6,100  19.8 own 40.0% 1:00
-   RB   Jordan Mason           MIN $5,000  12.7 own  7.5% 1:00
-   WR   Ja'Marr Chase          CIN $8,900  24.1 own 30.0% 1:00
-   WR   Garrett Wilson         NYJ $6,400  14.8 own 13.6% 1:00
-   WR   Caleb Douglas          MIA $4,500  10.7 own  7.5% 1:00
-   TE   Greg Dulcich           MIA $2,900   7.7 own  7.4% 1:00
-   FLEX Jaxon Smith-Njigba     SEA $9,100  22.6 own 30.0% 4:25
-   DST  Patriots               NE $2,700   7.4 own  9.3% 1:00
+L1 $49,700 proj 142.4 own 177% · top-3 3.89/10k · top-15 1.70/1k · top-150 1.37% · field dups [0, 0, 0]
+   QB   Kyle McCord            MIA $4,400  15.1 own  2.7% 1:00
+   RB   Breece Hall            NYJ $6,000  15.6 own 14.3% 1:00
+   RB   Chase Brown            CIN $6,400  18.6 own 38.1% 1:00
+   WR   Justin Jefferson       MIN $7,800  21.4 own 30.0% 1:00
+   WR   Ja'Marr Chase          CIN $8,900  26.8 own 30.0% 1:00
+   WR   Caleb Douglas          MIA $4,500  10.4 own  7.0% 1:00
+   TE   Greg Dulcich           MIA $2,900   7.5 own  6.1% 1:00
+   FLEX Cam Skattebo           NYG $6,100  19.8 own 40.0% 1:00
+   DST  Patriots               NE $2,700   7.4 own  9.0% 1:00
 
-L2 $49,500 proj 131.0 own 127% · top-3 1.47/10k · top-15 0.83/1k · top-150 0.58% · field dups [0, 0, 0]
-   QB   Joe Burrow             CIN $7,700  26.1 own 17.5% 1:00
-   RB   Cam Skattebo           NYG $6,100  19.8 own 40.0% 1:00
-   RB   Jordan Mason           MIN $5,000  12.7 own  7.5% 1:00
-   WR   Ja'Marr Chase          CIN $8,900  24.1 own 30.0% 1:00
-   WR   Mack Hollins           NE $3,900   9.1 own  5.2% 1:00
-   WR   Mike Evans             SF $6,000  14.9 own 17.8% 4:25
-   TE   Mike Gesicki           CIN $3,600   7.6 own  2.8% 1:00
-   FLEX David Montgomery       HOU $5,700  11.6 own  3.4% 1:00
-   DST  Dolphins               MIA $2,600   5.1 own  2.8% 1:00
-exposure: Cam Skattebo 2/2, Jordan Mason 2/2, Ja'Marr Chase 2/2
+L2 $49,700 proj 136.8 own 149% · top-3 1.22/10k · top-15 0.46/1k · top-150 0.34% · field dups [0, 0, 0]
+   QB   Tommy DeVito           NE $4,600  16.3 own  3.8% 1:00
+   RB   Chase Brown            CIN $6,400  18.6 own 38.1% 1:00
+   RB   Omarion Hampton        LAC $5,600  14.7 own 12.5% 1:00
+   WR   Ja'Marr Chase          CIN $8,900  26.8 own 30.0% 1:00
+   WR   Justin Jefferson       MIN $7,800  21.4 own 30.0% 1:00
+   WR   Mack Hollins           NE $3,900   9.1 own  5.6% 1:00
+   TE   Eli Raridon            NE $3,000   7.4 own  4.7% 1:00
+   FLEX Drake London           ATL $6,300  13.7 own  9.9% 1:00
+   DST  Commanders             WAS $3,200   8.9 own 14.4% 4:25
+exposure: Justin Jefferson 2/2, Ja'Marr Chase 2/2, Chase Brown 2/2
 VALIDATOR: PASS

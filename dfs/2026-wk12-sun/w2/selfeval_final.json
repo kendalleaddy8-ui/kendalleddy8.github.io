@@ -1,0 +1,78 @@
+{
+ "lineups": 2,
+ "checks": {
+  "validator": "PASS",
+  "injury_flags": "none"
+ },
+ "warnings": [
+  "same cheap punt in 2+ lineups (lesson 21 says vary them): ['Mike Gesicki']",
+  "L2: two TEs: ['Greg Dulcich', 'Mike Gesicki'] (needs a target/red-zone reason)"
+ ],
+ "exposure": {
+  "Rhamondre Stevenson": 2,
+  "Ja'Marr Chase": 2,
+  "Jakobi Meyers": 2,
+  "Mike Gesicki": 2
+ },
+ "qbs": [
+  "Joe Burrow",
+  "Trevor Lawrence"
+ ],
+ "dsts": [
+  "Patriots",
+  "Cardinals"
+ ],
+ "cash": {
+  "per_lineup_pct": [
+   39.5,
+   47.4
+  ],
+  "any_pct": 61.0,
+  "cash_line": 150.1,
+  "note": "synthetic field is softer than a real one: discount ~5-15 points"
+ },
+ "per_lineup": [
+  {
+   "lineup": 1,
+   "salary": 49700,
+   "proj": 137.5,
+   "own_sum": 30.0,
+   "top3_per10k": 0.56,
+   "top15_per1k": 0.3,
+   "top150_pct": 0.3,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Antonio Williams"
+   ],
+   "cash_pct": 39.5
+  },
+  {
+   "lineup": 2,
+   "salary": 49900,
+   "proj": 144.4,
+   "own_sum": 32.0,
+   "top3_per10k": 1.56,
+   "top15_per1k": 0.94,
+   "top150_pct": 0.61,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Jaxon Smith-Njigba",
+    "Cardinals"
+   ],
+   "cash_pct": 47.4
+  }
+ ],
+ "portfolio_grade": {
+  "A": 52.1,
+  "B": 22.0,
+  "C": 29.9
+ }
+}

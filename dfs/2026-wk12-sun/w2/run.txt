@@ -1,7 +1,7 @@
-132 players · 1090 candidates · target 220.0 · P(>=1 hits) 4.23%
+132 players · 790 candidates · target 220.0 · P(>=1 hits) 4.42%
 
-LINEUP 1: $49,800 · med 142.5 · p99 243.3 · P>=220 2.70% · own~31%
-   WR  Ja'Marr Chase          CIN vs NO  $8,900 proj  26.0 1:00 
+LINEUP 1: $49,800 · med 143.3 · p99 244.9 · P>=220 2.87% · own~31%
+   WR  Ja'Marr Chase          CIN vs NO  $8,900 proj  26.8 1:00 
    WR  Justin Jefferson       MIN vs ATL $7,800 proj  21.4 1:00 
    QB  Trevor Lawrence        JAC vs TEN $6,700 proj  27.9 1:00 
    RB  Chase Brown            CIN vs NO  $6,400 proj  18.6 1:00 
@@ -11,8 +11,8 @@ LINEUP 1: $49,800 · med 142.5 · p99 243.3 · P>=220 2.70% · own~31%
    WR  Harrison Wallace III   ARI vs WAS $3,100 proj   7.4 4:25 
    DST Cardinals              ARI vs WAS $2,200 proj   4.9 4:25 
 
-LINEUP 2: $50,000 · med 139.7 · p99 238.7 · P>=220 2.31% · own~29%
-   WR  Ja'Marr Chase          CIN vs NO  $8,900 proj  26.0 1:00 
+LINEUP 2: $49,800 · med 139.5 · p99 239.9 · P>=220 2.40% · own~29%
+   WR  Ja'Marr Chase          CIN vs NO  $8,900 proj  26.8 1:00 
    TE  Trey McBride           ARI vs WAS $6,600 proj  14.9 4:25 
    RB  Chase Brown            CIN vs NO  $6,400 proj  18.6 1:00 
    RB  Cam Skattebo           NYG vs IND $6,100 proj  19.8 1:00 
@@ -20,8 +20,8 @@ LINEUP 2: $50,000 · med 139.7 · p99 238.7 · P>=220 2.31% · own~29%
    WR  Jakobi Meyers          JAC vs TEN $4,500 proj  13.4 1:00 
    WR  Antonio Williams       WAS vs ARI $4,300 proj  11.8 4:25 
    TE  Chig Okonkwo           WAS vs ARI $3,900 proj   9.8 4:25 
-   DST Texans                 HOU vs BAL $3,300 proj   7.3 1:00 
+   DST Jets                   NYJ vs MIA $3,100 proj   6.7 1:00 
 
-Angle table (best P>=target per QB): Trevor Lawrence 2.70% · Jayden Daniels 2.31% · Joe Burrow 2.04% · Kirk Cousins 1.61% · Geno Smith 1.55% · Tommy DeVito 1.36% · Kyle McCord 1.32% · C.J. Stroud 1.27% · Tyler Shough 1.00% · J.J. McCarthy 0.98% · Anthony Richardson 0.94% · Sam Darnold 0.79%
+Angle table (best P>=target per QB): Trevor Lawrence 2.87% · Joe Burrow 2.69% · Jayden Daniels 2.40% · Kirk Cousins 1.74% · Tommy DeVito 1.38% · C.J. Stroud 1.31% · Kyle McCord 1.28% · J.J. McCarthy 1.05% · Anthony Richardson 1.01% · Geno Smith 0.95% · Tyler Shough 0.70% · Cam Ward 0.34%
 VALIDATOR: PASS
 Questionable in pool (have a pivot): Mike Evans, David Njoku

@@ -1,19 +1,19 @@
-Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Status,Proj,Adj,Implied,Own,Slot,Lineup
-Joe Burrow,Great,CIN,NO,QB,26.8,7700,-9.5,48.5,,1:00,,26.13,37.89,29.0,5.6,QB,1
-Cam Skattebo,Great,NYG,IND,RB,18.5,6100,-5.5,41.5,47.5,1:00,,19.79,29.69,23.5,3.7,RB,1
-Breece Hall,Good,NYJ,MIA,RB,14.3,6000,-5.5,39.5,41.5,1:00,,15.55,23.32,22.5,3.6,RB,1
-Ja'Marr Chase,Great,CIN,NO,WR,26.5,8900,-9.5,48.5,,1:00,,24.06,40.9,29.0,7.1,WR,1
-Justin Jefferson,Great,MIN,ATL,WR,21.3,7800,-6.5,41.5,43.5,1:00,,21.35,36.29,24.0,5.8,WR,1
-Tai Felton,Good,MIN,ATL,WR,7.4,3300,-6.5,41.5,43.5,1:00,,7.42,12.24,24.0,1.5,WR,1
-Mike Gesicki,Average,CIN,NO,TE,7.7,3600,-9.5,48.5,,1:00,,7.62,12.19,29.0,1.5,TE,1
-T.J. Hockenson,Great,MIN,ATL,TE,11.1,4300,-6.5,41.5,43.5,1:00,,10.63,17.01,24.0,1.6,FLEX,1
-Cardinals,Good,ARI,WAS,DST,5.1,2200,6.5,41.5,47.5,4:25,,4.9,9.8,17.5,1.5,DST,1
-C.J. Stroud,Good,HOU,BAL,QB,23.1,6500,-6.5,47.5,45.5,1:00,,22.86,33.15,27.0,4.2,QB,2
-Derrick Henry,Average,BAL,HOU,RB,15.2,6700,6.5,47.5,45.5,1:00,,14.29,21.43,20.5,4.4,RB,2
-Breece Hall,Good,NYJ,MIA,RB,14.3,6000,-5.5,39.5,41.5,1:00,,15.55,23.32,22.5,3.6,RB,2
-Nico Collins,Average,HOU,BAL,WR,15.8,7100,-6.5,47.5,45.5,1:00,,15.41,25.42,27.0,4.9,WR,2
-Garrett Wilson,Average,NYJ,MIA,WR,14.7,6400,-5.5,39.5,41.5,1:00,,14.84,24.49,22.5,4.1,WR,2
-Adonai Mitchell,Average,NYJ,MIA,WR,10.6,4900,-5.5,39.5,41.5,1:00,,10.7,17.66,22.5,2.3,WR,2
-Dalton Schultz,Good,HOU,BAL,TE,7.8,3500,-6.5,47.5,45.5,1:00,,7.83,12.53,27.0,1.5,TE,2
-Ladd McConkey,Good,LAC,NE,WR,12.6,5100,3.5,35.5,,1:00,,12.49,20.61,16.0,2.5,FLEX,2
-Vikings,Poor,MIN,ATL,DST,6.8,3500,-6.5,41.5,43.5,1:00,,7.59,15.18,24.0,1.5,DST,2
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,PROE,Pace,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Kirk Cousins,Good,MIN,ATL,QB,19.3,5800,-6.5,41.5,43.5,1:00,,,,,,,19.63,28.46,24.0,3.4,QB,1
+Bijan Robinson,Good,ATL,MIN,RB,19.1,7700,6.5,41.5,43.5,1:00,,,,,,,19.57,29.35,17.5,5.6,RB,1
+Chase Brown,Great,CIN,NO,RB,16.7,6400,-9.5,48.5,,1:00,3.0,,,,,,18.6,27.9,29.0,4.1,RB,1
+Justin Jefferson,Great,MIN,ATL,WR,21.3,7800,-6.5,41.5,43.5,1:00,,,,,,,21.35,36.29,24.0,5.8,WR,1
+Caleb Douglas,Good,MIA,NYJ,WR,10.9,4500,5.5,39.5,41.5,1:00,,,0.97,,,,10.41,17.18,17.0,1.8,WR,1
+Tai Felton,Good,MIN,ATL,WR,7.4,3300,-6.5,41.5,43.5,1:00,,,,,,,7.42,12.24,24.0,1.5,WR,1
+Greg Dulcich,Great,MIA,NYJ,TE,7.6,2900,5.5,39.5,41.5,1:00,,,0.97,,,,7.48,11.97,17.0,1.5,TE,1
+Ja'Marr Chase,Great,CIN,NO,WR,26.5,8900,-9.5,48.5,,1:00,3.0,,,,,,26.76,45.5,29.0,7.1,FLEX,1
+Patriots,Good,NE,LAC,DST,6.7,2700,-3.5,35.5,,1:00,,,,,,,7.42,14.84,19.5,1.5,DST,1
+Tommy DeVito,Average,NE,LAC,QB,15.7,4600,-3.5,35.5,,1:00,,,,,,,16.29,23.62,19.5,1.9,QB,2
+Chase Brown,Great,CIN,NO,RB,16.7,6400,-9.5,48.5,,1:00,3.0,,,,,,18.6,27.9,29.0,4.1,RB,2
+Omarion Hampton,Great,LAC,NE,RB,14.5,5600,3.5,35.5,,1:00,,,,,,,14.72,22.08,16.0,3.1,RB,2
+Ja'Marr Chase,Great,CIN,NO,WR,26.5,8900,-9.5,48.5,,1:00,3.0,,,,,,26.76,45.5,29.0,7.1,WR,2
+Drake London,Good,ATL,MIN,WR,14.9,6300,6.5,41.5,43.5,1:00,,,,,,,13.73,22.66,17.5,4.0,WR,2
+Ladd McConkey,Good,LAC,NE,WR,12.6,5100,3.5,35.5,,1:00,,,,,,,12.49,20.61,16.0,2.5,WR,2
+Eli Raridon,Good,NE,LAC,TE,7.1,3000,-3.5,35.5,,1:00,,,,,,,7.37,11.79,19.5,1.5,TE,2
+Tony Pollard,Good,TEN,JAC,RB,15.1,6500,14.0,48.5,45.5,1:00,,,,,,,14.66,21.99,17.25,4.2,FLEX,2
+Commanders,Great,WAS,ARI,DST,8.4,3200,-6.5,41.5,47.5,4:25,,,,,,,8.95,17.9,24.0,1.5,DST,2
