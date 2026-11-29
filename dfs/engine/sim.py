@@ -13,7 +13,8 @@ CV = {"QB": 0.40, "RB": 0.55, "WR": 0.65, "TE": 0.70, "DST": 0.85, "K": 0.55}   
 # share of each player's variance coming from: game environment, team pass/rush script, own noise
 W = {"QB": (0.30, 0.55), "WR": (0.20, 0.45), "TE": (0.20, 0.40), "RB": (0.20, 0.35), "DST": (0.25, 0.0), "K": (0.15, 0.30)}
 
-QBRUN = {"BUF", "PHI", "CHI"}   # teams whose QB steals goal-line TDs (Allen, Milton, Caleb) — edit per slate
+import os as _os
+QBRUN = set(filter(None, _os.environ.get("DFS_QBRUN", "BUF,PHI,CHI").split(",")))   # teams whose QB steals goal-line TDs (Allen, Milton, Caleb) — edit per slate
 SCRIPT = True   # v4 layers (Thanksgiving 2026): game script, backfield/target shares, QB goal-line vulture
 
 def simulate(pool, sims=20000, seed=7, script=None):

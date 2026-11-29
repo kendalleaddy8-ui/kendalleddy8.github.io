@@ -7,7 +7,7 @@ pick = best mean(B,C). Then hunch tests (--hunch "A+B"), forced-exposure tests (
 import argparse, itertools, os, sys, collections, numpy as np, pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from validate import validate, slots_ok
-WP = {3: 40.0, 15: 10.0, 150: 1.0}; FS = ["f1", "f2", "f3"]
+WP = dict(zip((3, 15, 150), map(float, os.environ.get("DFS_WP", "40,10,1").split(",")))); FS = ["f1", "f2", "f3"]
 
 class Port:
     def __init__(s, week, npz, shared=4):
