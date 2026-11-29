@@ -1,0 +1,27 @@
+133 players · 1088 candidates · target 220.0 · P(>=1 hits) 3.67%
+
+LINEUP 1: $49,700 · med 140.7 · p99 235.5 · P>=220 2.21% · own~31%
+   WR  Ja'Marr Chase          CIN vs NO  $8,900 proj  24.1 1:00 
+   WR  Justin Jefferson       MIN vs ATL $7,800 proj  21.4 1:00 
+   QB  Trevor Lawrence        JAC vs TEN $6,700 proj  27.9 1:00 
+   RB  Chase Brown            CIN vs NO  $6,400 proj  18.6 1:00 
+   RB  Cam Skattebo           NYG vs IND $6,100 proj  19.8 1:00 
+   WR  Jakobi Meyers          JAC vs TEN $4,500 proj  13.4 1:00 
+   WR  Brian Thomas Jr.       JAC vs TEN $3,700 proj   6.3 1:00 
+   TE  Greg Dulcich           MIA vs NYJ $2,900 proj   7.7 1:00 
+   DST Patriots               NE  vs LAC $2,700 proj   7.4 1:00 
+
+LINEUP 2: $49,800 · med 136.1 · p99 231.2 · P>=220 1.65% · own~29%
+   WR  Jaxon Smith-Njigba     SEA vs SF  $9,100 proj  22.6 4:25 
+   TE  Trey McBride           ARI vs WAS $6,600 proj  14.9 4:25 
+   RB  Chase Brown            CIN vs NO  $6,400 proj  18.6 1:00 
+   RB  Cam Skattebo           NYG vs IND $6,100 proj  19.8 1:00 
+   QB  Jayden Daniels         WAS vs ARI $6,000 proj  23.9 4:25 
+   WR  Jakobi Meyers          JAC vs TEN $4,500 proj  13.4 1:00 
+   WR  Antonio Williams       WAS vs ARI $4,300 proj  11.8 4:25 
+   TE  Chig Okonkwo           WAS vs ARI $3,900 proj   9.8 4:25 
+   DST Chargers               LAC vs NE  $2,900 proj   7.1 1:00 
+
+Angle table (best P>=target per QB): Trevor Lawrence 2.21% · Jayden Daniels 1.97% · Kirk Cousins 1.73% · Joe Burrow 1.57% · Kyle McCord 1.17% · C.J. Stroud 1.05% · Geno Smith 0.90% · Tommy DeVito 0.79% · J.J. McCarthy 0.74% · Michael Penix Jr. 0.64% · Tyler Shough 0.60% · Anthony Richardson 0.53%
+VALIDATOR: PASS
+Questionable in pool (have a pivot): Tee Higgins, Mike Evans, David Njoku

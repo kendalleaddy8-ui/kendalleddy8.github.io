@@ -1,0 +1,32 @@
+[v4w0] 133 players · 1327 candidates · places [3, 15, 150] weights [np.float64(120.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 76.8 · B 30.3 · C 42.9 · mean(B,C) 36.6
+start 1: A 53.2 · B 60.4 · C 26.8 · mean(B,C) 43.6
+start 2: A 53.9 · B 20.3 · C 11.7 · mean(B,C) 16.0
+start 3: A 81.1 · B 40.4 · C 46.0 · mean(B,C) 43.2
+start 4: A 50.5 · B 9.7 · C 16.1 · mean(B,C) 12.9
+
+PICK (best mean B,C): A 53.2 B 60.4 C 26.8
+
+L1 $49,900 proj 137.5 own 155% · top-3 1.07/10k · top-15 0.45/1k · top-150 0.41% · field dups [0, 0, 0]
+   QB   Joe Burrow             CIN $7,700  26.1 own 17.5% 1:00
+   RB   Cam Skattebo           NYG $6,100  19.8 own 40.0% 1:00
+   RB   Breece Hall            NYJ $6,000  15.6 own 14.4% 1:00
+   WR   Ja'Marr Chase          CIN $8,900  24.1 own 30.0% 1:00
+   WR   Justin Jefferson       MIN $7,800  21.4 own 30.0% 1:00
+   WR   Tai Felton             MIN $3,300   7.4 own  3.5% 1:00
+   TE   Mike Gesicki           CIN $3,600   7.6 own  2.8% 1:00
+   FLEX T.J. Hockenson         MIN $4,300  10.6 own 13.2% 1:00
+   DST  Cardinals              ARI $2,200   4.9 own  3.2% 4:25
+
+L2 $49,700 proj 121.6 own 85% · top-3 0.33/10k · top-15 0.09/1k · top-150 0.05% · field dups [0, 0, 0]
+   QB   C.J. Stroud            HOU $6,500  22.9 own 11.3% 1:00
+   RB   Derrick Henry          BAL $6,700  14.3 own  6.7% 1:00
+   RB   Breece Hall            NYJ $6,000  15.6 own 14.4% 1:00
+   WR   Nico Collins           HOU $7,100  15.4 own 12.0% 1:00
+   WR   Garrett Wilson         NYJ $6,400  14.8 own 13.6% 1:00
+   WR   Adonai Mitchell        NYJ $4,900  10.7 own  5.5% 1:00
+   TE   Dalton Schultz         HOU $3,500   7.8 own  3.7% 1:00
+   FLEX Ladd McConkey          LAC $5,100  12.5 own 11.1% 1:00
+   DST  Vikings                MIN $3,500   7.6 own  6.5% 1:00
+exposure: Breece Hall 2/2
+VALIDATOR: PASS

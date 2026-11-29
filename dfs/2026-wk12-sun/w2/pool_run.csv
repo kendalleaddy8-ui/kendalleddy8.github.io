@@ -1,5 +1,5 @@
 Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Status,Proj,Adj,Implied,Own
-Joe Burrow,Great,CIN,NO,QB,26.8,7700,-9.5,48.5,,1:00,,26.13,37.89,29.0,5.6
+Joe Burrow,Great,CIN,NO,QB,26.8,7700,-9.5,48.5,,1:00,,26.65,38.65,29.0,5.6
 Trevor Lawrence,Great,JAC,TEN,QB,25.3,6700,-14.0,48.5,45.5,1:00,,27.85,40.38,31.25,4.4
 C.J. Stroud,Good,HOU,BAL,QB,23.1,6500,-6.5,47.5,45.5,1:00,,22.86,33.15,27.0,4.2
 Jayden Daniels,Great,WAS,ARI,QB,23.4,6000,-6.5,41.5,47.5,4:25,,23.92,34.68,24.0,3.6
@@ -48,9 +48,8 @@ Samaje Perine,Average,CIN,NO,RB,8.7,4400,-9.5,48.5,,1:00,,9.14,13.71,29.0,1.7
 Jaylen Wright,Shaky,MIA,NYJ,RB,6.1,4300,5.5,39.5,41.5,1:00,,6.1,9.15,17.0,1.6
 CJ Donaldson,Shaky,NO,CIN,RB,5.5,4000,9.5,48.5,,1:00,,5.5,8.25,19.5,1.5
 Jaxon Smith-Njigba,Great,SEA,SF,WR,23.0,9100,-1.5,41.5,46.5,4:25,,22.64,38.48,21.5,7.3
-Ja'Marr Chase,Great,CIN,NO,WR,26.5,8900,-9.5,48.5,,1:00,,24.06,40.9,29.0,7.1
+Ja'Marr Chase,Great,CIN,NO,WR,26.5,8900,-9.5,48.5,,1:00,,25.98,44.17,29.0,7.1
 Justin Jefferson,Great,MIN,ATL,WR,21.3,7800,-6.5,41.5,43.5,1:00,,21.35,36.29,24.0,5.8
-Tee Higgins,Average,CIN,NO,WR,16.6,7600,-9.5,48.5,,1:00,QUESTIONABLE,15.07,24.87,29.0,5.5
 Malik Nabers,Good,NYG,IND,WR,17.4,7400,-5.5,41.5,47.5,1:00,,17.69,29.19,23.5,5.3
 Zay Flowers,Average,BAL,HOU,WR,15.5,7200,6.5,47.5,45.5,1:00,,15.11,24.94,20.5,5.0
 Nico Collins,Average,HOU,BAL,WR,15.8,7100,-6.5,47.5,45.5,1:00,,15.41,25.42,27.0,4.9
@@ -104,7 +103,7 @@ Brenton Strange,Average,JAC,TEN,TE,8.7,4100,-14.0,48.5,45.5,1:00,,9.44,15.1,31.2
 Hunter Henry,Shaky,NE,LAC,TE,7.3,4000,-3.5,35.5,,1:00,,7.57,12.12,19.5,1.5
 Chig Okonkwo,Great,WAS,ARI,TE,9.6,3900,-6.5,41.5,47.5,4:25,,9.81,15.7,24.0,1.5
 Kyle Pitts Sr.,Good,ATL,MIN,TE,8.4,3800,6.5,41.5,43.5,1:00,,7.86,12.58,17.5,1.5
-Mike Gesicki,Average,CIN,NO,TE,7.7,3600,-9.5,48.5,,1:00,,7.62,12.19,29.0,1.5
+Mike Gesicki,Average,CIN,NO,TE,7.7,3600,-9.5,48.5,,1:00,,8.38,13.41,29.0,1.5
 Dalton Schultz,Good,HOU,BAL,TE,7.8,3500,-6.5,47.5,45.5,1:00,,7.83,12.53,27.0,1.5
 AJ Barner,Good,SEA,SF,TE,7.8,3400,-1.5,41.5,46.5,4:25,,7.56,12.1,21.5,1.5
 Gunnar Helm,Shaky,TEN,JAC,TE,5.5,3300,14.0,48.5,45.5,1:00,,5.06,8.09,17.25,1.5
@@ -113,7 +112,7 @@ Mason Taylor,Average,NYJ,MIA,TE,6.1,3000,-5.5,39.5,41.5,1:00,,6.25,10.0,22.5,1.5
 Greg Dulcich,Great,MIA,NYJ,TE,7.6,2900,5.5,39.5,41.5,1:00,,7.71,12.34,17.0,1.5
 David Njoku,Average,LAC,NE,TE,6.3,2900,3.5,35.5,,1:00,QUESTIONABLE,6.06,9.7,16.0,1.5
 Kenyon Sadiq,Average,NYJ,MIA,TE,5.1,2800,-5.5,39.5,41.5,1:00,,5.23,8.36,22.5,1.5
-Jack Endries,Average,CIN,NO,TE,4.4,2500,-9.5,48.5,,1:00,,4.29,6.86,29.0,1.5
+Jack Endries,Average,CIN,NO,TE,4.4,2500,-9.5,48.5,,1:00,,4.93,7.89,29.0,1.5
 Jaguars,Poor,JAC,TEN,DST,6.6,4000,-14.0,48.5,45.5,1:00,,7.26,14.52,31.25,1.5
 Bengals,Shaky,CIN,NO,DST,7.3,3700,-9.5,48.5,,1:00,,7.41,14.82,29.0,1.5
 Vikings,Poor,MIN,ATL,DST,6.8,3500,-6.5,41.5,43.5,1:00,,7.59,15.18,24.0,1.5

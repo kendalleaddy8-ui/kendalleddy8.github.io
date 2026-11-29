@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Trevor Lawrence,Great,JAC,TEN,QB,25.3,6700,-14.0,48.5,45.5,1:00,,27.85,40.38,31.25,4.4,QB,1
+Cam Skattebo,Great,NYG,IND,RB,18.5,6100,-5.5,41.5,47.5,1:00,,19.79,29.69,23.5,3.7,RB,1
+Omarion Hampton,Great,LAC,NE,RB,14.5,5600,3.5,35.5,,1:00,,14.72,22.08,16.0,3.1,RB,1
+Zay Flowers,Average,BAL,HOU,WR,15.5,7200,6.5,47.5,45.5,1:00,,15.11,24.94,20.5,5.0,WR,1
+Ladd McConkey,Good,LAC,NE,WR,12.6,5100,3.5,35.5,,1:00,,12.49,20.61,16.0,2.5,WR,1
+Jakobi Meyers,Great,JAC,TEN,WR,12.7,4500,-14.0,48.5,45.5,1:00,,13.42,22.14,31.25,1.8,WR,1
+Kyle Pitts Sr.,Good,ATL,MIN,TE,8.4,3800,6.5,41.5,43.5,1:00,,7.86,12.58,17.5,1.5,TE,1
+Justin Jefferson,Great,MIN,ATL,WR,21.3,7800,-6.5,41.5,43.5,1:00,,21.35,36.29,24.0,5.8,FLEX,1
+Commanders,Great,WAS,ARI,DST,8.4,3200,-6.5,41.5,47.5,4:25,,8.95,17.9,24.0,1.5,DST,1
+Kyle McCord,Average,MIA,NYJ,QB,15.1,4400,5.5,39.5,41.5,1:00,,15.55,22.55,17.0,1.7,QB,2
+Bijan Robinson,Good,ATL,MIN,RB,19.1,7700,6.5,41.5,43.5,1:00,,19.57,29.35,17.5,5.6,RB,2
+Omarion Hampton,Great,LAC,NE,RB,14.5,5600,3.5,35.5,,1:00,,14.72,22.08,16.0,3.1,RB,2
+Garrett Wilson,Average,NYJ,MIA,WR,14.7,6400,-5.5,39.5,41.5,1:00,,14.84,24.49,22.5,4.1,WR,2
+Caleb Douglas,Good,MIA,NYJ,WR,10.9,4500,5.5,39.5,41.5,1:00,,10.74,17.72,17.0,1.8,WR,2
+Jaxon Smith-Njigba,Great,SEA,SF,WR,23.0,9100,-1.5,41.5,46.5,4:25,,22.64,38.48,21.5,7.3,WR,2
+Greg Dulcich,Great,MIA,NYJ,TE,7.6,2900,5.5,39.5,41.5,1:00,,7.71,12.34,17.0,1.5,TE,2
+Cam Skattebo,Great,NYG,IND,RB,18.5,6100,-5.5,41.5,47.5,1:00,,19.79,29.69,23.5,3.7,FLEX,2
+Chargers,Great,LAC,NE,DST,7.7,2900,3.5,35.5,,1:00,,7.12,14.25,16.0,1.5,DST,2

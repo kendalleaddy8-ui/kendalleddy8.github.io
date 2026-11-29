@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Kyle McCord,Average,MIA,NYJ,QB,15.1,4400,5.5,39.5,41.5,1:00,,15.55,22.55,17.0,1.7,QB,1
+Cam Skattebo,Great,NYG,IND,RB,18.5,6100,-5.5,41.5,47.5,1:00,,19.79,29.69,23.5,3.7,RB,1
+Jordan Mason,Good,MIN,ATL,RB,12.2,5000,-6.5,41.5,43.5,1:00,,12.68,19.03,24.0,2.4,RB,1
+Ja'Marr Chase,Great,CIN,NO,WR,26.5,8900,-9.5,48.5,,1:00,,24.06,40.9,29.0,7.1,WR,1
+Garrett Wilson,Average,NYJ,MIA,WR,14.7,6400,-5.5,39.5,41.5,1:00,,14.84,24.49,22.5,4.1,WR,1
+Caleb Douglas,Good,MIA,NYJ,WR,10.9,4500,5.5,39.5,41.5,1:00,,10.74,17.72,17.0,1.8,WR,1
+Greg Dulcich,Great,MIA,NYJ,TE,7.6,2900,5.5,39.5,41.5,1:00,,7.71,12.34,17.0,1.5,TE,1
+Jaxon Smith-Njigba,Great,SEA,SF,WR,23.0,9100,-1.5,41.5,46.5,4:25,,22.64,38.48,21.5,7.3,FLEX,1
+Patriots,Good,NE,LAC,DST,6.7,2700,-3.5,35.5,,1:00,,7.42,14.84,19.5,1.5,DST,1
+Joe Burrow,Great,CIN,NO,QB,26.8,7700,-9.5,48.5,,1:00,,26.13,37.89,29.0,5.6,QB,2
+Cam Skattebo,Great,NYG,IND,RB,18.5,6100,-5.5,41.5,47.5,1:00,,19.79,29.69,23.5,3.7,RB,2
+Jordan Mason,Good,MIN,ATL,RB,12.2,5000,-6.5,41.5,43.5,1:00,,12.68,19.03,24.0,2.4,RB,2
+Ja'Marr Chase,Great,CIN,NO,WR,26.5,8900,-9.5,48.5,,1:00,,24.06,40.9,29.0,7.1,WR,2
+Mack Hollins,Average,NE,LAC,WR,8.6,3900,-3.5,35.5,,1:00,,9.06,14.94,19.5,1.5,WR,2
+Mike Evans,Great,SF,SEA,WR,15.7,6000,1.5,41.5,46.5,4:25,QUESTIONABLE,14.92,24.63,20.0,3.6,WR,2
+Mike Gesicki,Average,CIN,NO,TE,7.7,3600,-9.5,48.5,,1:00,,7.62,12.19,29.0,1.5,TE,2
+David Montgomery,Average,HOU,BAL,RB,11.7,5700,-6.5,47.5,45.5,1:00,,11.57,17.35,27.0,3.2,FLEX,2
+Dolphins,Average,MIA,NYJ,DST,5.4,2600,5.5,39.5,41.5,1:00,,5.13,10.26,17.0,1.5,DST,2
