@@ -1,29 +1,44 @@
 Name,Pos,Team,Salary,Proj,Own
 Jayden Daniels,QB,WAS,6000,23.92,55.0
 Sam Darnold,QB,SEA,5500,12.98,45.0
+Tommy DeVito,QB,NE,4600,16.29,15.0
 Christian McCaffrey,RB,SF,8600,18.22,55.0
+Rhamondre Stevenson,RB,NE,5900,14.11,30.0
+Omarion Hampton,RB,LAC,5600,14.72,35.0
 Zach Charbonnet,RB,SEA,5500,11.73,35.0
 Jadarian Price,RB,SEA,5200,7.95,10.0
 Jacory Croskey-Merritt,RB,WAS,5100,11.8,40.0
+Corey Kiner,RB,NE,4900,6.4,35.2
 Kaelon Black,RB,SF,4800,6.4,5.0
 Tyler Allgeier,RB,ARI,4700,8.18,15.0
 Austin Ekeler,RB,WAS,4600,8.88,15.0
+Kimani Vidal,RB,LAC,4600,7.41,5.0
 Bam Knight,RB,ARI,4500,8.09,12.0
 Jaxon Smith-Njigba,WR,SEA,9100,21.5,50.0
 Mike Evans,WR,SF,6000,14.18,30.0
 Stefon Diggs,WR,WAS,5800,12.9,30.0
 Deebo Samuel Sr.,WR,SF,5500,10.02,30.0
+Ladd McConkey,WR,LAC,5100,12.49,25.0
+DeMario Douglas,WR,NE,4800,9.69,12.0
 Antonio Williams,WR,WAS,4300,11.81,35.0
 Keenan Allen,WR,SF,4100,6.52,10.0
+Quentin Johnston,WR,LAC,4000,5.97,30.0
+Tre Harris,WR,LAC,3900,6.64,30.0
+Mack Hollins,WR,NE,3900,9.06,8.0
 Rashid Shaheed,WR,SEA,3600,5.81,10.0
 Treylon Burks,WR,WAS,3500,7.54,12.0
 Simi Fehoko,WR,ARI,3300,7.84,15.0
 Harrison Wallace III,WR,ARI,3100,7.36,10.0
 Trey McBride,TE,ARI,6600,14.86,40.0
 George Kittle,TE,SF,6500,12.29,30.0
+Hunter Henry,TE,NE,4000,7.57,12.0
 Chig Okonkwo,TE,WAS,3900,9.81,20.0
 AJ Barner,TE,SEA,3400,7.19,15.0
+Eli Raridon,TE,NE,3000,7.37,5.0
+David Njoku,TE,LAC,2900,6.06,18.0
 Commanders,DST,WAS,3200,8.95,30.0
 49ers,DST,SF,3000,8.65,25.0
+Chargers,DST,LAC,2900,7.12,10.0
 Seahawks,DST,SEA,2800,5.45,25.0
+Patriots,DST,NE,2700,7.42,20.0
 Cardinals,DST,ARI,2200,4.9,20.0

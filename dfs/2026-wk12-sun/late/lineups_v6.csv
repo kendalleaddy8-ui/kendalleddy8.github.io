@@ -1,0 +1,10 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,PROE,Pace,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Tommy DeVito,Average,NE,LAC,QB,15.7,4600,-3.5,35.5,,4:05,,,,,,,16.29,23.62,19.5,15.0,QB,1
+Omarion Hampton,Great,LAC,NE,RB,14.5,5600,3.5,35.5,,4:05,,,,,,,14.72,22.08,16.0,35.0,RB,1
+Zach Charbonnet,Average,SEA,SF,RB,12.1,5500,-1.5,41.5,46.5,4:25,,,0.95,1.02,1.04,,11.73,17.6,21.5,35.0,RB,1
+Mack Hollins,Average,NE,LAC,WR,8.6,3900,-3.5,35.5,,4:05,,,,,,,9.06,14.94,19.5,8.0,WR,1
+Jaxon Smith-Njigba,Great,SEA,SF,WR,23.0,9100,-1.5,41.5,46.5,4:25,,,0.95,1.02,1.04,,21.5,36.56,21.5,50.0,WR,1
+Mike Evans,Great,SF,SEA,WR,15.7,6000,1.5,41.5,46.5,4:25,,,0.95,1.02,1.04,,14.18,23.39,20.0,30.0,WR,1
+Eli Raridon,Good,NE,LAC,TE,7.1,3000,-3.5,35.5,,4:05,,,,,,,7.37,11.79,19.5,5.0,TE,1
+Christian McCaffrey,Average,SF,SEA,RB,18.5,8600,1.5,41.5,46.5,4:25,,,0.95,1.02,1.04,,18.22,27.32,20.0,55.0,FLEX,1
+Commanders,Great,WAS,ARI,DST,8.4,3200,-6.5,41.5,47.5,4:25,,,,,,,8.95,17.9,24.0,30.0,DST,1

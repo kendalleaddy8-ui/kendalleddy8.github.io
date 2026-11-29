@@ -1,16 +1,16 @@
-28 players · 327 candidates · target 150.0 · P(>=1 hits) 17.61%
+43 players · 536 candidates · target 150.0 · P(>=1 hits) 21.75%
 
-LINEUP 1: $49,700 · med 122.3 · p99 206.4 · P>=150 17.61% · own~320%
+LINEUP 1: $49,500 · med 126.3 · p99 215.1 · P>=150 21.75% · own~261%
    WR  Jaxon Smith-Njigba     SEA vs SF  $9,100 proj  21.5 4:25 
-   RB  Christian McCaffrey    SF  vs SEA $8,600 proj  18.2 4:25 
+   TE  Trey McBride           ARI vs WAS $6,600 proj  14.9 4:25 
    QB  Jayden Daniels         WAS vs ARI $6,000 proj  23.9 4:25 
-   WR  Mike Evans             SF  vs SEA $6,000 proj  14.2 4:25 
-   RB  Zach Charbonnet        SEA vs SF  $5,500 proj  11.7 4:25 
+   RB  Rhamondre Stevenson    NE  vs LAC $5,900 proj  14.1 4:05 
+   RB  Omarion Hampton        LAC vs NE  $5,600 proj  14.7 4:05 
+   WR  Ladd McConkey          LAC vs NE  $5,100 proj  12.5 4:05 
    WR  Antonio Williams       WAS vs ARI $4,300 proj  11.8 4:25 
    TE  Chig Okonkwo           WAS vs ARI $3,900 proj   9.8 4:25 
-   WR  Simi Fehoko            ARI vs WAS $3,300 proj   7.8 4:25 
    DST 49ers                  SF  vs SEA $3,000 proj   8.7 4:25 
 
-Angle table (best P>=target per QB): Jayden Daniels 17.61% · Sam Darnold 9.49%
+Angle table (best P>=target per QB): Jayden Daniels 21.75% · Tommy DeVito 14.82% · Sam Darnold 12.54%
 VALIDATOR: PASS
-Questionable in pool (have a pivot): 
+Questionable in pool (have a pivot): David Njoku

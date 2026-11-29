@@ -1,0 +1,26 @@
+[v6] 43 players · 614 candidates · places [3, 15, 150] weights [np.float64(120.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 285.5 · B 154.1 · C 497.5 · mean(B,C) 325.8
+start 1: A 285.5 · B 154.1 · C 497.5 · mean(B,C) 325.8
+start 2: A 285.5 · B 154.1 · C 497.5 · mean(B,C) 325.8
+start 3: A 285.5 · B 154.1 · C 497.5 · mean(B,C) 325.8
+start 4: A 238.5 · B 268.7 · C 525.4 · mean(B,C) 397.0
+start 5: A 285.5 · B 154.1 · C 497.5 · mean(B,C) 325.8
+start 6: A 285.5 · B 154.1 · C 497.5 · mean(B,C) 325.8
+start 7: A 285.5 · B 154.1 · C 497.5 · mean(B,C) 325.8
+start 8: A 285.5 · B 154.1 · C 497.5 · mean(B,C) 325.8
+start 9: A 285.5 · B 154.1 · C 497.5 · mean(B,C) 325.8
+
+PICK (best mean B,C): A 238.5 B 268.7 C 525.4
+
+L1 $49,500 proj 122.0 own 263% · top-3 32.00/10k · top-15 10.02/1k · top-150 4.11% · field dups [0, 0, 0]
+   QB   Tommy DeVito           NE $4,600  16.3 own 15.0% 4:05
+   RB   Omarion Hampton        LAC $5,600  14.7 own 35.0% 4:05
+   RB   Zach Charbonnet        SEA $5,500  11.7 own 35.0% 4:25
+   WR   Mack Hollins           NE $3,900   9.1 own  8.0% 4:05
+   WR   Jaxon Smith-Njigba     SEA $9,100  21.5 own 50.0% 4:25
+   WR   Mike Evans             SF $6,000  14.2 own 30.0% 4:25
+   TE   Eli Raridon            NE $3,000   7.4 own  5.0% 4:05
+   FLEX Christian McCaffrey    SF $8,600  18.2 own 55.0% 4:25
+   DST  Commanders             WAS $3,200   8.9 own 30.0% 4:25
+exposure: 
+VALIDATOR: PASS
