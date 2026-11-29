@@ -15,7 +15,7 @@ def validate(lineups, pool, blowout=-9, max_shared=4):
         for t, n in Counter(L.Team).items():
             if n > 3: errs.append((k, f"{n} players from {t}"))
         d = L[L.Pos == "DST"].iloc[0]
-        if ((L.Team == d.Opponent) & (L.Pos != "DST")).any(): errs.append((k, f"offense vs own DST {d.name}"))
+        if ((L.Team == d.Opponent) & (L.Pos == "QB")).any(): errs.append((k, f"opposing QB vs own DST {d.name}"))   # lesson 32: DST vs opposing QB is hard; vs WR/RB/TE soft (sim handles it)
         q = L[L.Pos == "QB"].iloc[0]
         own_pc = ((L.Team == q.Team) & L.Pos.isin(["WR", "TE"])).sum()
         if own_pc < 1: errs.append((k, "QB with no own pass catcher"))

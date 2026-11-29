@@ -1,0 +1,10 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,PROE,Pace,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Jayden Daniels,Great,WAS,ARI,QB,23.4,6000,-6.5,41.5,47.5,4:25,,,,,,,23.92,34.68,24.0,55.0,QB,1
+Bam Knight,Average,ARI,WAS,RB,8.6,4500,6.5,41.5,47.5,4:25,,,,,,,8.09,12.14,17.5,12.0,RB,1
+Austin Ekeler,Average,WAS,ARI,RB,9.3,4600,-6.5,41.5,47.5,4:25,,,,,,,8.88,13.32,24.0,15.0,RB,1
+Jaxon Smith-Njigba,Great,SEA,SF,WR,23.0,9100,-1.5,41.5,46.5,4:25,,,0.95,1.02,1.04,,21.5,36.56,21.5,50.0,WR,1
+Antonio Williams,Great,WAS,ARI,WR,11.9,4300,-6.5,41.5,47.5,4:25,,,,,,,11.81,19.48,24.0,35.0,WR,1
+Harrison Wallace III,Good,ARI,WAS,WR,7.7,3100,6.5,41.5,47.5,4:25,,,,,,,7.36,12.14,17.5,10.0,WR,1
+Trey McBride,Average,ARI,WAS,TE,15.1,6600,6.5,41.5,47.5,4:25,,,,,,,14.86,23.78,17.5,40.0,TE,1
+Christian McCaffrey,Average,SF,SEA,RB,18.5,8600,1.5,41.5,46.5,4:25,,,0.95,1.02,1.04,,18.22,27.32,20.0,55.0,FLEX,1
+49ers,Good,SF,SEA,DST,7.8,3000,1.5,41.5,46.5,4:25,,,0.95,1.02,1.04,,8.65,17.29,20.0,25.0,DST,1

@@ -1,0 +1,28 @@
+[v5] 28 players · 394 candidates · places [3, 15, 150] weights [np.float64(120.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 203.8 · B 132.9 · C 25.7 · mean(B,C) 79.3
+start 1: A 260.0 · B 524.5 · C 45.2 · mean(B,C) 284.9
+start 2: A 190.6 · B 131.1 · C 107.2 · mean(B,C) 119.1
+start 3: A 191.2 · B 131.4 · C 107.2 · mean(B,C) 119.3
+start 4: A 203.8 · B 132.9 · C 25.7 · mean(B,C) 79.3
+start 5: A 190.1 · B 131.3 · C 106.7 · mean(B,C) 119.0
+start 6: A 260.0 · B 524.5 · C 45.2 · mean(B,C) 284.9
+start 7: A 260.0 · B 524.5 · C 45.2 · mean(B,C) 284.9
+start 8: A 260.0 · B 524.5 · C 45.2 · mean(B,C) 284.9
+start 9: A 260.0 · B 524.5 · C 45.2 · mean(B,C) 284.9
+start 10: A 184.8 · B 89.8 · C 102.1 · mean(B,C) 96.0
+start 11: A 203.8 · B 132.9 · C 25.7 · mean(B,C) 79.3
+
+PICK (best mean B,C): A 260.0 B 524.5 C 45.2
+
+L1 $49,800 proj 123.3 own 297% · top-3 2.67/10k · top-15 0.77/1k · top-150 0.56% · field dups [0, 0, 0]
+   QB   Jayden Daniels         WAS $6,000  23.9 own 55.0% 4:25
+   RB   Bam Knight             ARI $4,500   8.1 own 12.0% 4:25
+   RB   Austin Ekeler          WAS $4,600   8.9 own 15.0% 4:25
+   WR   Jaxon Smith-Njigba     SEA $9,100  21.5 own 50.0% 4:25
+   WR   Antonio Williams       WAS $4,300  11.8 own 35.0% 4:25
+   WR   Harrison Wallace III   ARI $3,100   7.4 own 10.0% 4:25
+   TE   Trey McBride           ARI $6,600  14.9 own 40.0% 4:25
+   FLEX Christian McCaffrey    SF $8,600  18.2 own 55.0% 4:25
+   DST  49ers                  SF $3,000   8.7 own 25.0% 4:25
+exposure: 
+VALIDATOR: PASS
