@@ -1,0 +1,35 @@
+fields ok 6s
+356 candidates 19s
+
+BEST LINEUP PER CAPTAIN (wins per 10k, 3 fields averaged, 4 scenarios):
+              cpt                                                                       flex   sal  dup   p1  ptop  est
+         Panthers Bucky Irving, Tetairoa McMillan, Darren Waller, Chuba Hubbard, Jalen Coker 44700  0.0 2.83  0.13    3
+       Buccaneers  Bucky Irving, Kenny Gainwell, Baker Mayfield, Chuba Hubbard, Buccaneers K 47500 11.0 1.80  0.59    4
+   Kenny Gainwell       Bucky Irving, Baker Mayfield, Chuba Hubbard, Jalen Coker, Panthers K 49700  6.3 1.77  0.51    4
+     Buccaneers K   Kenny Gainwell, Bryce Young, Baker Mayfield, Chuba Hubbard, Emeka Egbuka 49900  4.0 1.64  0.26    4
+    Chuba Hubbard         Bucky Irving, Kenny Gainwell, Bryce Young, Jalen Coker, Panthers K 50000 19.3 1.40  0.71    3
+     Bucky Irving    Kenny Gainwell, Baker Mayfield, Chuba Hubbard, Buccaneers K, Panthers K 49800 38.0 1.36  1.00    4
+      Jalen Coker    Bucky Irving, Baker Mayfield, Chuba Hubbard, Emeka Egbuka, Buccaneers K 50000 20.0 1.31  0.70    5
+Tetairoa McMillan        Kenny Gainwell, Bryce Young, Chuba Hubbard, Jalen Coker, Panthers K 49700 14.0 1.18  0.51    3
+       Panthers K  Bucky Irving, Kenny Gainwell, Baker Mayfield, Chuba Hubbard, Emeka Egbuka 49700  9.0 1.04  0.24    4
+       Cade Otton  Bucky Irving, Kenny Gainwell, Baker Mayfield, Chuba Hubbard, Emeka Egbuka 49700 27.0 0.88  0.48    3
+     Emeka Egbuka    Bucky Irving, Kenny Gainwell, Baker Mayfield, Jalen Coker, Buccaneers K 48900 13.7 0.87  0.43    4
+   Baker Mayfield      Bucky Irving, Kenny Gainwell, Cade Otton, Chuba Hubbard, Buccaneers K 49900 37.3 0.82  0.75    3
+      Bryce Young       Bucky Irving, Kenny Gainwell, Cade Otton, Baker Mayfield, Panthers K 50000 14.3 0.67  0.18    2
+    Darren Waller       Bucky Irving, Bryce Young, Baker Mayfield, Chuba Hubbard, Panthers K 50000 22.0 0.61  0.32    3
+
+TOP 8 overall:
+           cpt                                                                       flex   sal  dup   p1  ptop  est
+      Panthers Bucky Irving, Tetairoa McMillan, Darren Waller, Chuba Hubbard, Jalen Coker 44700  0.0 2.83  0.13    3
+      Panthers   Bucky Irving, Tetairoa McMillan, Bryce Young, Chuba Hubbard, Jalen Coker 49500  7.7 2.08  0.63    3
+    Buccaneers  Bucky Irving, Kenny Gainwell, Baker Mayfield, Chuba Hubbard, Buccaneers K 47500 11.0 1.80  0.59    4
+Kenny Gainwell       Bucky Irving, Baker Mayfield, Chuba Hubbard, Jalen Coker, Panthers K 49700  6.3 1.77  0.51    4
+  Buccaneers K   Kenny Gainwell, Bryce Young, Baker Mayfield, Chuba Hubbard, Emeka Egbuka 49900  4.0 1.64  0.26    4
+  Buccaneers K Bucky Irving, Tetairoa McMillan, Baker Mayfield, Chuba Hubbard, Panthers K 49500  7.7 1.63  0.42    4
+  Buccaneers K       Bucky Irving, Bryce Young, Baker Mayfield, Chuba Hubbard, Panthers K 49700  8.0 1.48  0.41    4
+ Chuba Hubbard         Bucky Irving, Kenny Gainwell, Bryce Young, Jalen Coker, Panthers K 50000 19.3 1.40  0.71    3
+
+Kendall's 6 with CPT Judkins / CPT Concepcion:
+         cpt                                                                      flex   sal  dup   p1  ptop  est
+Bucky Irving Kenny Gainwell, Tetairoa McMillan, Cade Otton, Darren Waller, Bryce Young 50000 51.0 0.22  0.21    0
+done 37s
