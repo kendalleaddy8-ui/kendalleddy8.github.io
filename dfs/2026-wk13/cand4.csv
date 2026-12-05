@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Pace,PROE,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Trevor Lawrence,Average,JAC,CHI,QB,20.2,6500,3.0,43.5,47.5,1:00,,,0.92,1.03,1.06,,18.67,27.07,20.25,4.2,QB,1
+Jahmyr Gibbs,Great,DET,ATL,RB,30.5,10000,-6.5,53.5,47.5,1:00,1.02,,,,,,33.99,50.99,30.0,8.4,RB,1
+D'Andre Swift,Average,CHI,JAC,RB,14.9,6400,-3.0,43.5,47.5,1:00,1.02,,0.92,1.03,1.06,,15.18,22.77,23.25,4.1,RB,1
+Jakobi Meyers,Good,JAC,CHI,WR,13.6,5700,3.0,43.5,47.5,1:00,,,0.92,1.03,1.06,,12.57,20.74,20.25,3.2,WR,1
+Josh Cameron,Good,JAC,CHI,WR,11.1,4400,3.0,43.5,47.5,1:00,,,0.92,1.03,1.06,,10.26,16.93,20.25,1.7,WR,1
+Rome Odunze,Average,CHI,JAC,WR,12.3,5200,-3.0,43.5,47.5,1:00,1.02,,0.92,1.03,1.06,,11.31,18.66,23.25,2.6,WR,1
+Cade Otton,Great,TB,LAC,TE,8.2,3000,-6.5,41.5,,1:00,,,,,,,8.4,13.45,24.0,1.5,TE,1
+Saquon Barkley,Good,PHI,ARI,RB,13.5,5600,-3.5,37.5,43.5,4:25,,,,,,,13.55,20.33,20.5,3.1,FLEX,1
+Eagles,Good,PHI,ARI,DST,7.4,3100,-3.5,37.5,43.5,4:25,,,,,,,7.62,15.24,20.5,1.5,DST,1
+Baker Mayfield,Great,TB,LAC,QB,18.1,5000,-6.5,41.5,,1:00,,,,,,,18.55,26.9,24.0,2.4,QB,2
+Jahmyr Gibbs,Great,DET,ATL,RB,30.5,10000,-6.5,53.5,47.5,1:00,1.02,,,,,,33.99,50.99,30.0,8.4,RB,2
+Omarion Hampton,Good,LAC,TB,RB,14.4,5800,6.5,41.5,,1:00,,,,,,,14.18,21.28,17.5,3.4,RB,2
+DJ Moore,Great,BUF,NE,WR,14.0,5600,-8.5,44.5,48.5,1:00,,,,,,,14.31,23.61,26.5,3.1,WR,2
+Ladd McConkey,Average,LAC,TB,WR,11.2,5000,6.5,41.5,,1:00,,,,,,,10.8,17.82,17.5,2.4,WR,2
+Emeka Egbuka,Good,TB,LAC,WR,12.1,4900,-6.5,41.5,,1:00,,,,,,,12.4,20.46,24.0,2.3,WR,2
+Cade Otton,Great,TB,LAC,TE,8.2,3000,-6.5,41.5,,1:00,,,,,,,8.4,13.45,24.0,1.5,TE,2
+DeVonta Smith,Great,PHI,ARI,WR,17.8,6600,-3.5,37.5,43.5,4:25,,,,,,QUESTIONABLE,17.66,29.14,20.5,4.3,FLEX,2
+Broncos,Great,DEN,MIA,DST,10.6,4000,-16.5,36.5,42.5,4:05,,,0.95,,1.04,,11.92,23.84,26.5,1.5,DST,2

@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Pace,PROE,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Brock Purdy,Great,SF,NYG,QB,22.4,6900,-6.5,46.5,47.5,1:00,,,,,,QUESTIONABLE,23.02,33.38,26.5,4.7,QB,1
+James Cook III,Good,BUF,NE,RB,19.8,7700,-8.5,44.5,48.5,1:00,,,,,,,21.71,32.57,26.5,5.6,RB,1
+Travis Etienne Jr.,Good,NO,GB,RB,13.6,5400,1.5,44.5,,1:00,,,,,,,14.29,21.43,21.5,2.9,RB,1
+Mike Evans,Great,SF,NYG,WR,15.6,5800,-6.5,46.5,47.5,1:00,,,,,,QUESTIONABLE,15.79,26.06,26.5,3.4,WR,1
+Keenan Allen,Average,SF,NYG,WR,10.0,4300,-6.5,46.5,47.5,1:00,,,,,,,10.12,16.71,26.5,1.6,WR,1
+Malachi Fields,Great,NYG,SF,WR,13.5,4100,6.5,46.5,47.5,1:00,,,,,,,13.73,22.66,20.0,1.5,WR,1
+Eli Raridon,Great,NE,BUF,TE,7.2,2800,8.5,44.5,48.5,1:00,,,,,,,6.78,10.85,18.0,1.5,TE,1
+Jahmyr Gibbs,Great,DET,ATL,RB,30.5,10000,-6.5,53.5,47.5,1:00,1.02,,,,,,33.99,50.99,30.0,8.4,FLEX,1
+Lions,Shaky,DET,ATL,DST,6.1,2900,-6.5,53.5,47.5,1:00,1.02,,,,,,6.91,13.82,30.0,1.5,DST,1
+J.J. McCarthy,Average,NYG,SF,QB,17.2,5300,6.5,46.5,47.5,1:00,,,,,,,16.98,24.63,20.0,2.8,QB,2
+Jahmyr Gibbs,Great,DET,ATL,RB,30.5,10000,-6.5,53.5,47.5,1:00,1.02,,,,,,33.99,50.99,30.0,8.4,RB,2
+Tony Pollard,Great,TEN,WAS,RB,18.3,6500,3.5,42.5,46.5,4:05,,,0.92,1.03,1.06,,18.84,28.26,19.5,4.2,RB,2
+Mike Evans,Great,SF,NYG,WR,15.6,5800,-6.5,46.5,47.5,1:00,,,,,,QUESTIONABLE,15.79,26.06,26.5,3.4,WR,2
+Malachi Fields,Great,NYG,SF,WR,13.5,4100,6.5,46.5,47.5,1:00,,,,,,,13.73,22.66,20.0,1.5,WR,2
+Darnell Mooney,Great,NYG,SF,WR,8.9,3000,6.5,46.5,47.5,1:00,,,,,,,8.79,14.5,20.0,1.5,WR,2
+George Kittle,Good,SF,NYG,TE,14.5,6300,-6.5,46.5,47.5,1:00,,,,,,,14.68,23.49,26.5,4.0,TE,2
+Saquon Barkley,Good,PHI,ARI,RB,13.5,5600,-3.5,37.5,43.5,4:25,,,,,,,13.55,20.33,20.5,3.1,FLEX,2
+Eagles,Good,PHI,ARI,DST,7.4,3100,-3.5,37.5,43.5,4:25,,,,,,,7.62,15.24,20.5,1.5,DST,2

@@ -1,0 +1,31 @@
+[v4w0] 150 players · 1020 candidates · places [3, 15, 150] weights [np.float64(120.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 139.7 · B 56.3 · C 12.8 · mean(B,C) 34.6
+start 1: A 101.4 · B 28.7 · C 66.3 · mean(B,C) 47.5
+start 2: A 104.2 · B 58.2 · C 36.3 · mean(B,C) 47.2
+start 3: A 92.0 · B 29.7 · C 59.2 · mean(B,C) 44.4
+
+PICK (best mean B,C): A 101.4 B 28.7 C 66.3
+
+L1 $49,900 proj 146.3 own 147% · top-3 2.17/10k · top-15 0.84/1k · top-150 0.58% · field dups [0, 0, 0]
+   QB   Brock Purdy            SF $6,900  23.0 own 13.8% 1:00
+   RB   James Cook III         BUF $7,700  21.7 own 19.2% 1:00
+   RB   Travis Etienne Jr.     NO $5,400  14.3 own  5.9% 1:00
+   WR   Mike Evans             SF $5,800  15.8 own 24.3% 1:00
+   WR   Keenan Allen           SF $4,300  10.1 own  4.8% 1:00
+   WR   Malachi Fields         NYG $4,100  13.7 own 30.0% 1:00
+   TE   Eli Raridon            NE $2,800   6.8 own  3.6% 1:00
+   FLEX Jahmyr Gibbs           DET $10,000  34.0 own 40.0% 1:00
+   DST  Lions                  DET $2,900   6.9 own  5.2% 1:00
+
+L2 $49,700 proj 144.0 own 156% · top-3 1.42/10k · top-15 0.49/1k · top-150 0.45% · field dups [0, 0, 0]
+   QB   J.J. McCarthy          NYG $5,300  17.0 own  2.8% 1:00
+   RB   Jahmyr Gibbs           DET $10,000  34.0 own 40.0% 1:00
+   RB   Tony Pollard           TEN $6,500  18.8 own 13.9% 4:05
+   WR   Mike Evans             SF $5,800  15.8 own 24.3% 1:00
+   WR   Malachi Fields         NYG $4,100  13.7 own 30.0% 1:00
+   WR   Darnell Mooney         NYG $3,000   8.8 own  7.7% 1:00
+   TE   George Kittle          SF $6,300  14.7 own 26.1% 1:00
+   FLEX Saquon Barkley         PHI $5,600  13.6 own  4.4% 4:25
+   DST  Eagles                 PHI $3,100   7.6 own  6.8% 4:25
+exposure: Jahmyr Gibbs 2/2, Mike Evans 2/2, Malachi Fields 2/2
+VALIDATOR: PASS

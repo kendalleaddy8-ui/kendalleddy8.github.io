@@ -1,0 +1,71 @@
+{
+ "lineups": 2,
+ "checks": {
+  "validator": "PASS",
+  "injury_flags": "none"
+ },
+ "warnings": [],
+ "exposure": {
+  "Jahmyr Gibbs": 2,
+  "Malachi Fields": 2
+ },
+ "qbs": [
+  "Josh Allen",
+  "Baker Mayfield"
+ ],
+ "dsts": [
+  "Cardinals",
+  "Packers"
+ ],
+ "cash": {
+  "per_lineup_pct": [
+   26.5,
+   51.7
+  ],
+  "any_pct": 60.1,
+  "cash_line": 149.0,
+  "note": "synthetic field is softer than a real one: discount ~5-15 points"
+ },
+ "per_lineup": [
+  {
+   "lineup": 1,
+   "salary": 49900,
+   "proj": 140.9,
+   "own_sum": 31.0,
+   "top3_per10k": 0.08,
+   "top15_per1k": 0.14,
+   "top150_pct": 0.14,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Jonah Coleman",
+    "Cardinals"
+   ],
+   "cash_pct": 26.5
+  },
+  {
+   "lineup": 2,
+   "salary": 50000,
+   "proj": 146.1,
+   "own_sum": 31.0,
+   "top3_per10k": 2.58,
+   "top15_per1k": 1.1,
+   "top150_pct": 0.91,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [],
+   "cash_pct": 51.7
+  }
+ ],
+ "portfolio_grade": {
+  "A": 135.2,
+  "B": 26.2,
+  "C": 54.9
+ }
+}

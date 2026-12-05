@@ -1,0 +1,31 @@
+[v4w2] 150 players · 1020 candidates · places [3, 15, 150] weights [np.float64(120.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 8: A 99.0 · B 27.1 · C 44.5 · mean(B,C) 35.8
+start 9: A 89.5 · B 34.1 · C 29.1 · mean(B,C) 31.6
+start 10: A 97.6 · B 14.6 · C 32.2 · mean(B,C) 23.4
+start 11: A 86.1 · B 15.2 · C 59.0 · mean(B,C) 37.1
+
+PICK (best mean B,C): A 86.1 B 15.2 C 59.0
+
+L1 $50,000 proj 136.4 own 114% · top-3 1.58/10k · top-15 0.76/1k · top-150 0.48% · field dups [0, 0, 0]
+   QB   Trevor Lawrence        JAC $6,500  18.7 own  2.8% 1:00
+   RB   James Cook III         BUF $7,700  21.7 own 19.2% 1:00
+   RB   Omarion Hampton        LAC $5,800  14.2 own  4.9% 1:00
+   WR   Josh Cameron           JAC $4,400  10.3 own  4.8% 1:00
+   WR   Malachi Fields         NYG $4,100  13.7 own 30.0% 1:00
+   WR   Kalif Raymond          CHI $3,700   6.7 own  1.2% 1:00
+   TE   Tucker Kraft           GB $4,700   9.5 own  3.9% 1:00
+   FLEX Jahmyr Gibbs           DET $10,000  34.0 own 40.0% 1:00
+   DST  Eagles                 PHI $3,100   7.6 own  6.8% 4:25
+
+L2 $50,000 proj 141.3 own 135% · top-3 1.58/10k · top-15 0.52/1k · top-150 0.35% · field dups [0, 0, 0]
+   QB   Shedeur Sanders        CLE $4,900  14.4 own  1.1% 1:00
+   RB   Jahmyr Gibbs           DET $10,000  34.0 own 40.0% 1:00
+   RB   Bijan Robinson         ATL $8,000  24.4 own 34.3% 1:00
+   WR   Ja'Marr Chase          CIN $8,600  20.9 own 30.0% 1:00
+   WR   Jerry Jeudy            CLE $3,200   8.6 own  5.6% 1:00
+   WR   Dyami Brown            WAS $3,100   7.4 own  2.8% 4:05
+   TE   Greg Dulcich           MIA $3,400   6.6 own  1.6% 4:05
+   FLEX Tony Pollard           TEN $6,500  18.8 own 13.9% 4:05
+   DST  Saints                 NO $2,300   6.1 own  5.3% 1:00
+exposure: Jahmyr Gibbs 2/2
+VALIDATOR: PASS

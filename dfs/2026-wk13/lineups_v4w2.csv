@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Pace,PROE,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Trevor Lawrence,Average,JAC,CHI,QB,20.2,6500,3.0,43.5,47.5,1:00,,,0.92,1.03,1.06,,18.67,27.07,20.25,2.8,QB,1
+James Cook III,Good,BUF,NE,RB,19.8,7700,-8.5,44.5,48.5,1:00,,,,,,,21.71,32.57,26.5,19.2,RB,1
+Omarion Hampton,Good,LAC,TB,RB,14.4,5800,6.5,41.5,,1:00,,,,,,,14.18,21.28,17.5,4.9,RB,1
+Josh Cameron,Good,JAC,CHI,WR,11.1,4400,3.0,43.5,47.5,1:00,,,0.92,1.03,1.06,,10.26,16.93,20.25,4.8,WR,1
+Malachi Fields,Great,NYG,SF,WR,13.5,4100,6.5,46.5,47.5,1:00,,,,,,,13.73,22.66,20.0,30.0,WR,1
+Kalif Raymond,Average,CHI,JAC,WR,7.3,3700,-3.0,43.5,47.5,1:00,1.02,,0.92,1.03,1.06,,6.71,11.08,23.25,1.2,WR,1
+Tucker Kraft,Average,GB,NO,TE,9.6,4700,-1.5,44.5,,1:00,,,,,,,9.5,15.2,23.0,3.9,TE,1
+Jahmyr Gibbs,Great,DET,ATL,RB,30.5,10000,-6.5,53.5,47.5,1:00,1.02,,,,,,33.99,50.99,30.0,40.0,FLEX,1
+Eagles,Good,PHI,ARI,DST,7.4,3100,-3.5,37.5,43.5,4:25,,,,,,,7.62,15.24,20.5,6.8,DST,1
+Shedeur Sanders,Shaky,CLE,CIN,QB,14.9,4900,7.0,40.5,45.5,1:00,,,,,,,14.42,20.91,16.75,1.1,QB,2
+Jahmyr Gibbs,Great,DET,ATL,RB,30.5,10000,-6.5,53.5,47.5,1:00,1.02,,,,,,33.99,50.99,30.0,40.0,RB,2
+Bijan Robinson,Great,ATL,DET,RB,22.8,8000,6.5,53.5,47.5,1:00,,,,,,,24.42,36.64,23.5,34.3,RB,2
+Ja'Marr Chase,Great,CIN,CLE,WR,22.6,8600,-7.0,40.5,45.5,1:00,,,,,,,20.95,35.61,23.75,30.0,WR,2
+Jerry Jeudy,Great,CLE,CIN,WR,9.5,3200,7.0,40.5,45.5,1:00,,,,,,,8.64,14.26,16.75,5.6,WR,2
+Dyami Brown,Good,WAS,TEN,WR,7.8,3100,-3.5,42.5,46.5,4:05,,,0.92,1.03,1.06,QUESTIONABLE,7.38,12.18,23.0,2.8,WR,2
+Greg Dulcich,Average,MIA,DEN,TE,7.5,3400,16.5,36.5,42.5,4:05,,,0.95,,1.04,,6.59,10.55,10.0,1.6,TE,2
+Tony Pollard,Great,TEN,WAS,RB,18.3,6500,3.5,42.5,46.5,4:05,,,0.92,1.03,1.06,,18.84,28.26,19.5,13.9,FLEX,2
+Saints,Great,NO,GB,DST,5.8,2300,1.5,44.5,,1:00,,,,,,,6.09,12.18,21.5,5.3,DST,2

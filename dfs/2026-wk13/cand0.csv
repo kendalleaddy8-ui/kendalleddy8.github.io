@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Pace,PROE,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Trevor Lawrence,Average,JAC,CHI,QB,20.2,6500,3.0,43.5,47.5,1:00,,,0.92,1.03,1.06,,18.67,27.07,20.25,4.2,QB,1
+James Cook III,Good,BUF,NE,RB,19.8,7700,-8.5,44.5,48.5,1:00,,,,,,,21.71,32.57,26.5,5.6,RB,1
+Bucky Irving,Great,TB,LAC,RB,23.9,7600,-6.5,41.5,,1:00,,,,,,,24.34,36.51,24.0,5.5,RB,1
+Josh Cameron,Good,JAC,CHI,WR,11.1,4400,3.0,43.5,47.5,1:00,,,0.92,1.03,1.06,,10.26,16.93,20.25,1.7,WR,1
+Emeka Egbuka,Good,TB,LAC,WR,12.1,4900,-6.5,41.5,,1:00,,,,,,,12.4,20.46,24.0,2.3,WR,1
+Kalif Raymond,Average,CHI,JAC,WR,7.3,3700,-3.0,43.5,47.5,1:00,1.02,,0.92,1.03,1.06,,6.71,11.08,23.25,1.5,WR,1
+Nate Boerkircher,Good,JAC,CHI,TE,7.4,3200,3.0,43.5,47.5,1:00,,,0.92,1.03,1.06,,6.84,10.94,20.25,1.5,TE,1
+Jahmyr Gibbs,Great,DET,ATL,RB,30.5,10000,-6.5,53.5,47.5,1:00,1.02,,,,,,33.99,50.99,30.0,8.4,FLEX,1
+Dolphins,Good,MIA,DEN,DST,4.8,2000,16.5,36.5,42.5,4:05,,,0.95,,1.04,,4.99,9.98,10.0,1.5,DST,1
+Baker Mayfield,Great,TB,LAC,QB,18.1,5000,-6.5,41.5,,1:00,,,,,,,18.55,26.9,24.0,2.4,QB,2
+Jahmyr Gibbs,Great,DET,ATL,RB,30.5,10000,-6.5,53.5,47.5,1:00,1.02,,,,,,33.99,50.99,30.0,8.4,RB,2
+Omarion Hampton,Good,LAC,TB,RB,14.4,5800,6.5,41.5,,1:00,,,,,,,14.18,21.28,17.5,3.4,RB,2
+Jakobi Meyers,Good,JAC,CHI,WR,13.6,5700,3.0,43.5,47.5,1:00,,,0.92,1.03,1.06,,12.57,20.74,20.25,3.2,WR,2
+Emeka Egbuka,Good,TB,LAC,WR,12.1,4900,-6.5,41.5,,1:00,,,,,,,12.4,20.46,24.0,2.3,WR,2
+Josh Cameron,Good,JAC,CHI,WR,11.1,4400,3.0,43.5,47.5,1:00,,,0.92,1.03,1.06,,10.26,16.93,20.25,1.7,WR,2
+Cade Otton,Great,TB,LAC,TE,8.2,3000,-6.5,41.5,,1:00,,,,,,,8.4,13.45,24.0,1.5,TE,2
+Tony Pollard,Great,TEN,WAS,RB,18.3,6500,3.5,42.5,46.5,4:05,,,0.92,1.03,1.06,,18.84,28.26,19.5,4.2,FLEX,2
+Broncos,Great,DEN,MIA,DST,10.6,4000,-16.5,36.5,42.5,4:05,,,0.95,,1.04,,11.92,23.84,26.5,1.5,DST,2

@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Pace,PROE,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Kedon Slovis,Good,ARI,PHI,QB,15.0,4100,3.5,37.5,43.5,4:25,,,,,,,15.14,21.95,17.0,1.5,QB,1
+Jahmyr Gibbs,Great,DET,ATL,RB,30.5,10000,-6.5,53.5,47.5,1:00,1.02,,,,,,33.99,50.99,30.0,8.4,RB,1
+Bijan Robinson,Great,ATL,DET,RB,22.8,8000,6.5,53.5,47.5,1:00,,,,,,,24.42,36.64,23.5,6.0,RB,1
+DeVonta Smith,Great,PHI,ARI,WR,17.8,6600,-3.5,37.5,43.5,4:25,,,,,,QUESTIONABLE,17.66,29.14,20.5,4.3,WR,1
+Simi Fehoko,Good,ARI,PHI,WR,8.7,3400,3.5,37.5,43.5,4:25,,,,,,,8.78,14.49,17.0,1.5,WR,1
+Harrison Wallace III,Good,ARI,PHI,WR,8.1,3300,3.5,37.5,43.5,4:25,,,,,,,8.18,13.49,17.0,1.5,WR,1
+Cade Otton,Great,TB,LAC,TE,8.2,3000,-6.5,41.5,,1:00,,,,,,,8.4,13.45,24.0,1.5,TE,1
+Bucky Irving,Great,TB,LAC,RB,23.9,7600,-6.5,41.5,,1:00,,,,,,,24.34,36.51,24.0,5.5,FLEX,1
+Broncos,Great,DEN,MIA,DST,10.6,4000,-16.5,36.5,42.5,4:05,,,0.95,,1.04,,11.92,23.84,26.5,1.5,DST,1
+J.J. McCarthy,Average,NYG,SF,QB,17.2,5300,6.5,46.5,47.5,1:00,,,,,,,16.98,24.63,20.0,2.8,QB,2
+Christian McCaffrey,Average,SF,NYG,RB,20.7,8800,-6.5,46.5,47.5,1:00,,,,,,,21.09,31.64,26.5,7.0,RB,2
+Bucky Irving,Great,TB,LAC,RB,23.9,7600,-6.5,41.5,,1:00,,,,,,,24.34,36.51,24.0,5.5,RB,2
+Emeka Egbuka,Good,TB,LAC,WR,12.1,4900,-6.5,41.5,,1:00,,,,,,,12.4,20.46,24.0,2.3,WR,2
+Malachi Fields,Great,NYG,SF,WR,13.5,4100,6.5,46.5,47.5,1:00,,,,,,,13.73,22.66,20.0,1.5,WR,2
+Jerry Jeudy,Great,CLE,CIN,WR,9.5,3200,7.0,40.5,45.5,1:00,,,,,,,8.64,14.26,16.75,1.5,WR,2
+Cade Otton,Great,TB,LAC,TE,8.2,3000,-6.5,41.5,,1:00,,,,,,,8.4,13.45,24.0,1.5,TE,2
+Jahmyr Gibbs,Great,DET,ATL,RB,30.5,10000,-6.5,53.5,47.5,1:00,1.02,,,,,,33.99,50.99,30.0,8.4,FLEX,2
+Eagles,Good,PHI,ARI,DST,7.4,3100,-3.5,37.5,43.5,4:25,,,,,,,7.62,15.24,20.5,1.5,DST,2

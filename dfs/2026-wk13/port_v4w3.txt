@@ -1,0 +1,31 @@
+[v4w3] 150 players · 1020 candidates · places [3, 15, 150] weights [np.float64(120.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 12: A 93.4 · B 41.2 · C 33.9 · mean(B,C) 37.6
+start 13: A 96.8 · B 44.8 · C 34.2 · mean(B,C) 39.5
+start 14: A 109.4 · B 24.6 · C 33.7 · mean(B,C) 29.1
+start 15: A 132.7 · B 54.6 · C 41.2 · mean(B,C) 47.9
+
+PICK (best mean B,C): A 132.7 B 54.6 C 41.2
+
+L1 $49,900 proj 134.1 own 112% · top-3 2.17/10k · top-15 0.73/1k · top-150 0.41% · field dups [0, 0, 0]
+   QB   Trevor Lawrence        JAC $6,500  18.7 own  2.8% 1:00
+   RB   Jahmyr Gibbs           DET $10,000  34.0 own 40.0% 1:00
+   RB   Devin Singletary       NYG $4,600  13.9 own  8.0% 1:00
+   WR   Rome Odunze            CHI $5,200  11.3 own  4.8% 1:00
+   WR   Josh Cameron           JAC $4,400  10.3 own  4.8% 1:00
+   WR   Brian Thomas Jr.       JAC $4,200   7.3 own  1.2% 1:00
+   TE   Sam LaPorta            DET $4,500  11.6 own 16.5% 1:00
+   FLEX Amon-Ra St. Brown      DET $7,900  21.1 own 30.0% 1:00
+   DST  Browns                 CLE $2,600   6.0 own  3.7% 1:00
+
+L2 $49,900 proj 140.9 own 121% · top-3 0.08/10k · top-15 0.14/1k · top-150 0.14% · field dups [0, 0, 0]
+   QB   Josh Allen             BUF $7,200  22.5 own  9.3% 1:00
+   RB   Jahmyr Gibbs           DET $10,000  34.0 own 40.0% 1:00
+   RB   Travis Etienne Jr.     NO $5,400  14.3 own  5.9% 1:00
+   WR   DJ Moore               BUF $5,600  14.3 own 14.5% 1:00
+   WR   Khalil Shakir          BUF $4,600  10.9 own  5.8% 1:00
+   WR   Malachi Fields         NYG $4,100  13.7 own 30.0% 1:00
+   TE   Eli Raridon            NE $2,800   6.8 own  3.6% 1:00
+   FLEX Jonah Coleman          DEN $7,500  17.9 own  7.8% 4:05
+   DST  Cardinals              ARI $2,700   6.4 own  4.5% 4:25
+exposure: Jahmyr Gibbs 2/2
+VALIDATOR: PASS

@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Pace,PROE,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Josh Allen,Average,BUF,NE,QB,22.3,7200,-8.5,44.5,48.5,1:00,,,,,,,22.46,32.57,26.5,5.0,QB,1
+Jahmyr Gibbs,Great,DET,ATL,RB,30.5,10000,-6.5,53.5,47.5,1:00,1.02,,,,,,33.99,50.99,30.0,8.4,RB,1
+Travis Etienne Jr.,Good,NO,GB,RB,13.6,5400,1.5,44.5,,1:00,,,,,,,14.29,21.43,21.5,2.9,RB,1
+DJ Moore,Great,BUF,NE,WR,14.0,5600,-8.5,44.5,48.5,1:00,,,,,,,14.31,23.61,26.5,3.1,WR,1
+Khalil Shakir,Average,BUF,NE,WR,10.7,4600,-8.5,44.5,48.5,1:00,,,,,,,10.94,18.04,26.5,1.9,WR,1
+Malachi Fields,Great,NYG,SF,WR,13.5,4100,6.5,46.5,47.5,1:00,,,,,,,13.73,22.66,20.0,1.5,WR,1
+Eli Raridon,Great,NE,BUF,TE,7.2,2800,8.5,44.5,48.5,1:00,,,,,,,6.78,10.85,18.0,1.5,TE,1
+Jonah Coleman,Average,DEN,MIA,RB,16.3,7500,-16.5,36.5,42.5,4:05,,,0.95,,1.04,,17.95,26.92,26.5,5.4,FLEX,1
+Cardinals,Good,ARI,PHI,DST,6.5,2700,3.5,37.5,43.5,4:25,,,,,,,6.43,12.87,17.0,1.5,DST,1
+Trevor Lawrence,Average,JAC,CHI,QB,20.2,6500,3.0,43.5,47.5,1:00,,,0.92,1.03,1.06,,18.67,27.07,20.25,4.2,QB,2
+Jahmyr Gibbs,Great,DET,ATL,RB,30.5,10000,-6.5,53.5,47.5,1:00,1.02,,,,,,33.99,50.99,30.0,8.4,RB,2
+Devin Singletary,Great,NYG,SF,RB,13.4,4600,6.5,46.5,47.5,1:00,,,,,,,13.94,20.9,20.0,1.9,RB,2
+Rome Odunze,Average,CHI,JAC,WR,12.3,5200,-3.0,43.5,47.5,1:00,1.02,,0.92,1.03,1.06,,11.31,18.66,23.25,2.6,WR,2
+Josh Cameron,Good,JAC,CHI,WR,11.1,4400,3.0,43.5,47.5,1:00,,,0.92,1.03,1.06,,10.26,16.93,20.25,1.7,WR,2
+Brian Thomas Jr.,Shaky,JAC,CHI,WR,7.9,4200,3.0,43.5,47.5,1:00,,,0.92,1.03,1.06,,7.3,12.05,20.25,1.5,WR,2
+Sam LaPorta,Great,DET,ATL,TE,11.0,4500,-6.5,53.5,47.5,1:00,1.02,,,,,,11.56,18.49,30.0,1.8,TE,2
+Amon-Ra St. Brown,Great,DET,ATL,WR,19.8,7900,-6.5,53.5,47.5,1:00,1.02,,,,,,21.11,35.89,30.0,5.9,FLEX,2
+Browns,Average,CLE,CIN,DST,5.8,2600,7.0,40.5,45.5,1:00,,,,,,,6.0,12.0,16.75,1.5,DST,2

@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Pace,PROE,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Lineup
+Jahmyr Gibbs,Great,DET,ATL,RB,30.5,10000,-6.5,53.5,47.5,1:00,1.02,,,,,,33.99,50.99,30.0,8.4,1
+Bucky Irving,Great,TB,LAC,RB,23.9,7600,-6.5,41.5,,1:00,,,,,,,24.34,36.51,24.0,5.5,1
+Tony Pollard,Great,TEN,WAS,RB,18.3,6500,3.5,42.5,46.5,4:05,,,0.92,1.03,1.06,,18.84,28.26,19.5,4.2,1
+Jayden Daniels,Great,WAS,TEN,QB,24.4,6300,-3.5,42.5,46.5,4:05,,,0.92,1.03,1.06,,23.79,34.5,23.0,4.0,1
+Chig Okonkwo,Good,WAS,TEN,TE,9.7,4300,-3.5,42.5,46.5,4:05,,,0.92,1.03,1.06,,9.32,14.91,23.0,1.6,1
+Treylon Burks,Average,WAS,TEN,WR,8.8,4100,-3.5,42.5,46.5,4:05,,,0.92,1.03,1.06,,8.58,14.16,23.0,1.5,1
+Malachi Fields,Great,NYG,SF,WR,13.5,4100,6.5,46.5,47.5,1:00,,,,,,,13.73,22.66,20.0,1.5,1
+Broncos,Great,DEN,MIA,DST,10.6,4000,-16.5,36.5,42.5,4:05,,,0.95,,1.04,,11.92,23.84,26.5,1.5,1
+Darnell Mooney,Great,NYG,SF,WR,8.9,3000,6.5,46.5,47.5,1:00,,,,,,,8.79,14.5,20.0,1.5,1
+Bijan Robinson,Great,ATL,DET,RB,22.8,8000,6.5,53.5,47.5,1:00,,,,,,,24.42,36.64,23.5,6.0,2
+Amon-Ra St. Brown,Great,DET,ATL,WR,19.8,7900,-6.5,53.5,47.5,1:00,1.02,,,,,,21.11,35.89,30.0,5.9,2
+Bucky Irving,Great,TB,LAC,RB,23.9,7600,-6.5,41.5,,1:00,,,,,,,24.34,36.51,24.0,5.5,2
+Jared Goff,Good,DET,ATL,QB,20.4,6100,-6.5,53.5,47.5,1:00,1.02,,,,,,21.75,31.54,30.0,3.7,2
+Devin Singletary,Great,NYG,SF,RB,13.4,4600,6.5,46.5,47.5,1:00,,,,,,,13.94,20.9,20.0,1.9,2
+Sam LaPorta,Great,DET,ATL,TE,11.0,4500,-6.5,53.5,47.5,1:00,1.02,,,,,,11.56,18.49,30.0,1.8,2
+Malachi Fields,Great,NYG,SF,WR,13.5,4100,6.5,46.5,47.5,1:00,,,,,,,13.73,22.66,20.0,1.5,2
+Broncos,Great,DEN,MIA,DST,10.6,4000,-16.5,36.5,42.5,4:05,,,0.95,,1.04,,11.92,23.84,26.5,1.5,2
+Jerry Jeudy,Great,CLE,CIN,WR,9.5,3200,7.0,40.5,45.5,1:00,,,,,,,8.64,14.26,16.75,1.5,2
