@@ -2,7 +2,7 @@
 import sys, numpy as np, pandas as pd
 sys.path.insert(0, "engine"); import sim
 P = pd.read_csv("2026-wk13/pool_run.csv")
-P = P[P.Team.isin(["WAS","TEN","MIA","DEN","PHI","ARI","BUF","NE"])].copy()
+P = P[P.Team.isin(["MIA","DEN","PHI","ARI","BUF","NE"])].copy()
 V = pd.read_csv(sys.argv[1]); M = V[V.Team.isin(["MIN","CAR"])].copy()
 M["Spread"] = np.where(M.Team == "MIN", -3.5, 3.5); M["Total"] = 44.5; M["Kick"] = "4:25"
 M["Proj"] = M.Base * np.where(M.Team == "MIN", 1.04, 0.98); M.loc[M.Pos == "DST", "Proj"] = M.Base + 1.5
@@ -11,7 +11,7 @@ M["Own"] = 2.0
 P = pd.concat([P, M[P.columns.intersection(M.columns)]], ignore_index=True)
 P = P[~P.Status.fillna("").str.upper().isin(["OUT","D","DOUBTFUL"])].reset_index(drop=True)
 P.to_csv("2026-wk13/late/pool.csv", index=False)
-sim.QBRUN = {"BUF","PHI","WAS","DEN"}
+sim.QBRUN = {"BUF","PHI","DEN"}
 res = {}
 for seed in (7, 8, 9):
     S = sim.simulate(P, 30000, seed=seed)
