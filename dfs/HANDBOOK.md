@@ -502,3 +502,5 @@ Run every injury fork as its own folder (e.g. `wout/` = Walker OUT) and give Ken
 
 ## 18. Responsible play
 DFS GPPs are long shots even with optimal lineups. Week 9's best 3-lineup portfolio had about a 3% chance that *any* lineup reaches the first-place score range, and winning outright is far rarer. Set a fixed weekly budget you're comfortable losing, don't chase losses, and treat a big week as variance, not proof.
+
+34. (Wk13) Never drop a game from the pool because of the ESPN odds kick time. CAR@MIN was flexed to 4:25 PM but ESPN still showed SNF, so the main-slate pool was missing it. DK's own lobby times are the source of truth: confirm the slate's game list on DK, or from Kendall's screenshot, before building.
