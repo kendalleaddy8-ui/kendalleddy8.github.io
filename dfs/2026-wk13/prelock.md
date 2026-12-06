@@ -1,0 +1,12 @@
+# Week 13 pre-lock check (11:40 AM ET, Sun Dec 6)
+- DK Network injury report (updated 10:00 AM ET): no rostered player Out/Doubtful/Questionable.
+  - Hampton: lead back, Vidal OUT (upgrade).
+  - London: Dotson OUT (more targets).
+  - Penix (ATL QB): questionable but expected to play; Dalton if not.
+  - Herbert (LAC): expected to start.
+  - Saints: Shough OUT, Rattler starts (Packers DST upgrade).
+  - Patriots: Doubs activated (small hit to Raridon); Carlton Davis OUT, Barmore OUT (Allen/Shakir/Coleman upgrade).
+- Lines: BUF -10.5 to -9 (engine had -8.5), no material move.
+- Weather: snow downgrade for WAS@TEN and the DEN game is already in lines.csv.
+- Kick-time note: the report lists BUF@NE at 4:25 PM ET (lines.csv had 1:00). That only affects late swap, and Coleman is already in FLEX.
+- Verdict: NO CHANGES. Play lineups_FINAL.csv as is.
