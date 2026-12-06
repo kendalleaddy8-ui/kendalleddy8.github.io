@@ -13,7 +13,7 @@ P = P[~P.Status.fillna("").str.upper().isin(["OUT","D","DOUBTFUL"])].reset_index
 P.to_csv("2026-wk13/late/pool.csv", index=False)
 sim.QBRUN = {"BUF","PHI","DEN"}
 res = {}
-for seed in (7, 8, 9):
+for seed in (21, 22, 23, 24):
     S = sim.simulate(P, 30000, seed=seed)
     C = sim.candidates(P, S, 400, seed=seed + 10, w=0.6)
     sc = np.stack([S[:, list(c)].sum(1) for c in C], 1)
@@ -23,7 +23,7 @@ for seed in (7, 8, 9):
         r.append((np.mean(sc[:, j] >= tgt), np.percentile(sc[:, j], 99.5)))
     print("seed", seed, "cands", len(C), "target", round(tgt, 1), flush=True)
 # fresh worlds grade for every candidate seen
-F = sim.simulate(P, 60000, seed=2026); allC = list(res)
+F = sim.simulate(P, 60000, seed=4242); allC = list(res)
 fs = np.stack([F[:, list(c)].sum(1) for c in allC], 1); tg = np.percentile(fs.max(1), 50)
 win = (fs >= tg).mean(0); p995 = np.percentile(fs, 99.5, 0)
 o = np.argsort(-win)[:8]
