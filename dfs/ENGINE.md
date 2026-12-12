@@ -33,6 +33,10 @@ python3 slate.py ../2026-wkNN --skip-to 4                          # re-run from
 | 7 | FINAL | `slate.py` | final = best 6-world mean (never the raw search pick); DK slot order with the latest kick in FLEX |
 | 8 | Self-evaluation | `selfeval.py` | always last; writes `selfeval_<tag>.md/.json` |
 
+## 3b. Results loop + environment
+- `results.py fetch <week> <nfl week>` → `<week>/actuals.csv` (box-score DK points for every pool player); `results.py grade <week> [files]`; `results.py contest ...` → `dfs/contests.csv` (money ledger); `results.py calibrate` → `dfs/calibration.md`.
+- Cloud environment **kendalleddy8-dfs**: its setup script pip-installs pulp 2.8.0, numpy and pandas on every fresh session, and it allows hosts espn.com, dknetwork.draftkings.com and fantasypros.com.
+
 ## 4. Simulation model (`sim.py`)
 - Lognormal outcomes with mean = Proj. CV: QB 0.40, RB 0.55, WR 0.65, TE 0.70, DST 0.85.
 - Shared factors: game (shootout/slog), team pass success, team rush success (ρ 0.35).
