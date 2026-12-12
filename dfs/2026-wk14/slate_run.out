@@ -28,3 +28,4 @@
 == fork ../2026-wk14/gout
   $ /usr/local/bin/python3 -u run_week.py /home/user/kendalleddy8.github.io/dfs/2026-wk14/gout --n 2 --target 200 --cands 900 --shared 4 --qbs Brock Purdy,Joe Burro
   $ /usr/local/bin/python3 -u hunch_cands.py /home/user/kendalleddy8.github.io/dfs/2026-wk14/gout --lock Shedeur Sanders+Kenneth Walker III --lock Chuba Hubbard+Ken
+  $ /usr/local/bin/python3 -u fieldprep.py /home/user/kendalleddy8.github.io/dfs/2026-wk14/gout /tmp/claude-0/s/635137505604/scratchpad/npz/gout_v4.npz
