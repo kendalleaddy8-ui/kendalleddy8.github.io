@@ -1,0 +1,112 @@
+{
+ "lineups": 2,
+ "checks": {
+  "validator": "PASS",
+  "injury_flags": [
+   [
+    "Jahmyr Gibbs",
+    "QUESTIONABLE"
+   ]
+  ]
+ },
+ "warnings": [
+  "questionable players rostered (have a pivot): ['Jahmyr Gibbs']"
+ ],
+ "exposure": {
+  "Kenneth Walker III": 2,
+  "Chuba Hubbard": 2,
+  "Jahmyr Gibbs": 2
+ },
+ "qbs": [
+  "Joe Milton III",
+  "C.J. Stroud"
+ ],
+ "dsts": [
+  "Giants",
+  "Browns"
+ ],
+ "cash": {
+  "per_lineup_pct": [
+   62.3,
+   45.4
+  ],
+  "any_pct": 70.2,
+  "cash_line": 147.4,
+  "note": "synthetic field is softer than a real one: discount ~5-15 points"
+ },
+ "per_lineup": [
+  {
+   "lineup": 1,
+   "salary": 49800,
+   "proj": 148.8,
+   "own_sum": 114.0,
+   "top3_per10k": 14.27,
+   "top15_per1k": 5.14,
+   "top150_pct": 2.71,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Giants"
+   ],
+   "cash_pct": 62.3
+  },
+  {
+   "lineup": 2,
+   "salary": 50000,
+   "proj": 144.6,
+   "own_sum": 89.0,
+   "top3_per10k": 4.8,
+   "top15_per1k": 2.05,
+   "top150_pct": 1.17,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Colby Parkinson"
+   ],
+   "cash_pct": 45.4
+  }
+ ],
+ "portfolio_grade": {
+  "A": 238.8,
+  "B": 269.8,
+  "C": 332.6
+ },
+ "regrade": [
+  [
+   "PICK",
+   286.2,
+   120.0
+  ],
+  [
+   "finalist3",
+   208.2,
+   72.9
+  ],
+  [
+   "TEST Carnell Tate+Amon-Ra St. Brown",
+   161.4,
+   46.5
+  ],
+  [
+   "finalist2",
+   157.5,
+   46.6
+  ],
+  [
+   "finalist1",
+   152.6,
+   16.1
+  ],
+  [
+   "TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard",
+   145.9,
+   40.2
+  ]
+ ]
+}

@@ -97,3 +97,54 @@ exposure: Jahmyr Gibbs 2/2, Kenneth Walker III 2/2, Chuba Hubbard 2/2
 VALIDATOR: PASS
 world N0 ready
 world N1 ready
+world N2 ready
+world N3 ready
+world N4 ready
+world N5 ready
+world N6 ready
+world N7 ready
+
+mean over 10 projection-noise worlds (± s.e.), worst:
+  PICK                                              286.2 ± 55.8 · worst 120.0 · Joe Milton III / C.J. Stroud
+  finalist3                                         208.2 ± 54.4 · worst  72.9 · Caleb Williams / Jayden Daniels
+  TEST Carnell Tate+Amon-Ra St. Brown               161.4 ± 24.2 · worst  46.5 · Joe Milton III / Jared Goff
+  finalist2                                         157.5 ± 24.9 · worst  46.6 · C.J. Stroud / Caleb Williams
+  finalist1                                         152.6 ± 32.1 · worst  16.1 · Bryce Young / Jared Goff
+  TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard  145.9 ± 24.6 · worst  40.2 · Joe Milton III / Shedeur Sanders
+  finalist5                                         132.7 ± 15.5 · worst  63.9 · Justin Herbert / Caleb Williams
+  finalist4                                         123.4 ± 16.2 · worst  38.3 · Fernando Mendoza / Justin Herbert
+stress world: {'Shedeur Sanders': 1.15} (fat +0.15) — base = final set C
+  PICK                                          base  332.6 · stress  202.7
+  finalist1                                     base  385.2 · stress  156.9
+  finalist2                                     base  215.3 · stress  103.0
+  finalist3                                     base  184.0 · stress  210.1
+  finalist4                                     base  134.7 · stress   73.0
+  finalist5                                     base  185.7 · stress  134.5
+  TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard base  257.2 · stress  131.6
+  TEST Carnell Tate+Amon-Ra St. Brown           base  260.6 · stress  129.8
+stress world: {'Kenneth Walker III': 1.15} (fat +0.15) — base = final set C
+  PICK                                          base  332.6 · stress  324.1
+  finalist1                                     base  385.2 · stress  250.4
+  finalist2                                     base  215.3 · stress  154.3
+  finalist3                                     base  184.0 · stress  324.5
+  finalist4                                     base  134.7 · stress   95.9
+  finalist5                                     base  185.7 · stress  214.3
+  TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard base  257.2 · stress  209.1
+  TEST Carnell Tate+Amon-Ra St. Brown           base  260.6 · stress  227.7
+# Self-evaluation — lineups_FINAL.csv
+
+| Check | Result |
+|---|---|
+| validator | PASS |
+| injury_flags | [('Jahmyr Gibbs', 'QUESTIONABLE')] |
+| QBs | Joe Milton III / C.J. Stroud |
+| DSTs | Giants / Browns |
+| exposure 2+ | {'Kenneth Walker III': 2, 'Chuba Hubbard': 2, 'Jahmyr Gibbs': 2} |
+| P(>=1 cashes) | 70.2% (cash line 147.4) |
+
+| L | $ | proj | top-3/10k | top-15/1k | top-150 % | cash % | dups |
+|---|---|---|---|---|---|---|---|
+| 1 | 49,800 | 148.8 | 14.27 | 5.14 | 2.71 | 62.3 | [0, 0, 0] |
+| 2 | 50,000 | 144.6 | 4.8 | 2.05 | 1.17 | 45.4 | [0, 0, 0] |
+
+**Warnings:** questionable players rostered (have a pivot): ['Jahmyr Gibbs']
