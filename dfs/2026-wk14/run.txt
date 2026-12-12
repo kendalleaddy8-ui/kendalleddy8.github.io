@@ -1,0 +1,16 @@
+187 players · 1258 candidates · target 200.0 · P(>=1 hits) 6.44%
+
+LINEUP 1: $49,900 · med 140.6 · p99 243.2 · P>=200 6.44% · own~97%
+   WR  Amon-Ra St. Brown      DET vs TEN $8,400 proj  22.6 1:00 
+   RB  Chuba Hubbard          CAR vs NO  $7,200 proj  23.6 1:00 
+   WR  DeVonta Smith          PHI vs IND $6,900 proj  20.0 1:00 
+   QB  Jared Goff             DET vs TEN $6,600 proj  24.6 1:00 
+   RB  Zach Charbonnet        SEA vs NYG $6,400 proj  19.9 4:25 
+   TE  Sam LaPorta            DET vs TEN $4,700 proj  12.5 1:00 
+   TE  Greg Dulcich           MIA vs CHI $3,400 proj   6.7 1:00 
+   DST Browns                 CLE vs ATL $3,200 proj  11.5 1:00 
+   WR  Kevin Coleman Jr.      MIA vs CHI $3,100 proj   5.6 1:00 
+
+Angle table (best P>=target per QB): Jared Goff 6.44% · Joe Milton III 5.92% · Fernando Mendoza 5.34% · Justin Herbert 4.82% · Caleb Williams 4.61% · Anthony Richardson 4.30% · Brock Purdy 4.16% · C.J. Stroud 4.11% · Baker Mayfield 3.82% · Bryce Young 3.77% · Cam Ward 3.70% · Spencer Rattler 3.50%
+VALIDATOR: PASS
+Questionable in pool (have a pivot): Jahmyr Gibbs, D'Andre Swift, Tyrone Tracy Jr., Tank Bigsby, Mike Evans, Deebo Samuel Sr., Tank Dell, Chris Godwin Jr., Brock Bowers, Kyle Pitts Sr., Darren Waller

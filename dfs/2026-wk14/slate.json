@@ -1,9 +1,9 @@
 {
- "n": 1,
+ "n": 2,
  "tag": "v4",
  "cands": 900,
  "shared": 4,
- "starts": 16,
+ "starts": 20,
  "min_base": 3.5,
  "qbs": [
   "Brock Purdy",
