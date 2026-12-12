@@ -1,27 +1,27 @@
-187 players · 1259 candidates · target 200.0 · P(>=1 hits) 11.55%
+187 players · 1260 candidates · target 200.0 · P(>=1 hits) 12.26%
 
-LINEUP 1: $49,900 · med 140.6 · p99 243.4 · P>=200 6.54% · own~97%
+LINEUP 1: $49,900 · med 137.1 · p99 251.0 · P>=200 6.76% · own~57%
+   RB  Jahmyr Gibbs           DET vs TEN $9,700 proj  29.9 1:00 QUESTIONABLE
+   RB  Kenneth Walker III     KC  vs CIN $8,200 proj  25.4 1:00 
+   WR  DeVonta Smith          PHI vs IND $6,900 proj  20.0 1:00 
+   WR  Jameson Williams       DET vs TEN $6,200 proj  14.8 1:00 
+   QB  Joe Milton III         PHI vs IND $5,400 proj  20.4 1:00 
+   WR  Darius Cooper          PHI vs IND $3,800 proj   8.7 1:00 
+   WR  Anthony Gould          IND vs PHI $3,300 proj   5.8 1:00 
+   TE  Cade Otton             TB  vs BAL $3,200 proj   7.0 1:00 
+   DST Browns                 CLE vs ATL $3,200 proj  12.1 1:00 
+
+LINEUP 2: $49,500 · med 137.4 · p99 244.1 · P>=200 6.13% · own~82%
    WR  Amon-Ra St. Brown      DET vs TEN $8,400 proj  22.6 1:00 
    RB  Chuba Hubbard          CAR vs NO  $7,200 proj  23.8 1:00 
-   WR  DeVonta Smith          PHI vs IND $6,900 proj  20.0 1:00 
    QB  Jared Goff             DET vs TEN $6,600 proj  24.6 1:00 
-   RB  Zach Charbonnet        SEA vs NYG $6,400 proj  20.2 4:25 
-   TE  Sam LaPorta            DET vs TEN $4,700 proj  12.5 1:00 
-   TE  Greg Dulcich           MIA vs CHI $3,400 proj   6.0 1:00 
-   DST Browns                 CLE vs ATL $3,200 proj  12.1 1:00 
-   WR  Kevin Coleman Jr.      MIA vs CHI $3,100 proj   5.0 1:00 
-
-LINEUP 2: $50,000 · med 141.7 · p99 238.6 · P>=200 6.12% · own~71%
-   RB  Kenneth Walker III     KC  vs CIN $8,200 proj  25.4 1:00 
-   RB  Chuba Hubbard          CAR vs NO  $7,200 proj  23.8 1:00 
-   TE  Brock Bowers           LV  vs LAC $6,800 proj  17.7 4:05 QUESTIONABLE
+   RB  Ashton Jeanty          LV  vs LAC $5,900 proj  17.3 4:05 
    RB  Omarion Hampton        LAC vs LV  $5,800 proj  18.8 4:05 
-   WR  Emeka Egbuka           TB  vs BAL $5,200 proj  12.4 1:00 
-   QB  Fernando Mendoza       LV  vs LAC $5,100 proj  20.8 4:05 
-   WR  Tre Tucker             LV  vs LAC $4,500 proj   8.8 4:05 
-   WR  Chris Godwin Jr.       TB  vs BAL $4,000 proj   8.0 1:00 QUESTIONABLE
-   DST Browns                 CLE vs ATL $3,200 proj  12.1 1:00 
+   WR  Ladd McConkey          LAC vs LV  $5,100 proj  12.9 4:05 
+   TE  Sam LaPorta            DET vs TEN $4,700 proj  11.2 1:00 
+   WR  Darius Cooper          PHI vs IND $3,800 proj   8.7 1:00 
+   DST Dolphins               MIA vs CHI $2,000 proj   4.2 1:00 
 
-Angle table (best P>=target per QB): Jared Goff 6.54% · Joe Milton III 6.26% · Fernando Mendoza 6.12% · Anthony Richardson 5.00% · Justin Herbert 4.88% · Patrick Mahomes 4.53% · C.J. Stroud 4.52% · Brock Purdy 4.35% · Bryce Young 3.97% · Caleb Williams 3.92% · Cam Ward 3.81% · Spencer Rattler 3.77%
+Angle table (best P>=target per QB): Joe Milton III 6.76% · Fernando Mendoza 6.32% · Jared Goff 6.13% · Justin Herbert 5.92% · Baker Mayfield 5.87% · Brock Purdy 5.35% · Cam Ward 5.01% · C.J. Stroud 5.00% · Jayden Daniels 4.91% · Bryce Young 4.88% · Caleb Williams 4.88% · Spencer Rattler 4.74%
 VALIDATOR: PASS
 Questionable in pool (have a pivot): Jahmyr Gibbs, D'Andre Swift, Tyrone Tracy Jr., Tank Bigsby, Mike Evans, Deebo Samuel Sr., Tank Dell, Chris Godwin Jr., Brock Bowers, Kyle Pitts Sr., Darren Waller

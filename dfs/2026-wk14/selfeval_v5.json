@@ -1,0 +1,111 @@
+{
+ "lineups": 2,
+ "checks": {
+  "validator": "PASS",
+  "injury_flags": [
+   [
+    "Jahmyr Gibbs",
+    "QUESTIONABLE"
+   ]
+  ]
+ },
+ "warnings": [
+  "questionable players rostered (have a pivot): ['Jahmyr Gibbs']"
+ ],
+ "exposure": {
+  "Kenneth Walker III": 2,
+  "Chuba Hubbard": 2
+ },
+ "qbs": [
+  "Jared Goff",
+  "Anthony Richardson"
+ ],
+ "dsts": [
+  "Browns",
+  "Buccaneers"
+ ],
+ "cash": {
+  "per_lineup_pct": [
+   52.0,
+   42.2
+  ],
+  "any_pct": 68.0,
+  "cash_line": 146.4,
+  "note": "synthetic field is softer than a real one: discount ~5-15 points"
+ },
+ "per_lineup": [
+  {
+   "lineup": 1,
+   "salary": 49900,
+   "proj": 148.8,
+   "own_sum": 119.0,
+   "top3_per10k": 3.87,
+   "top15_per1k": 1.59,
+   "top150_pct": 1.02,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Zach Charbonnet"
+   ],
+   "cash_pct": 52.0
+  },
+  {
+   "lineup": 2,
+   "salary": 50000,
+   "proj": 140.8,
+   "own_sum": 88.0,
+   "top3_per10k": 4.47,
+   "top15_per1k": 1.49,
+   "top150_pct": 0.9,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Ladd McConkey"
+   ],
+   "cash_pct": 42.2
+  }
+ ],
+ "portfolio_grade": {
+  "A": 181.8,
+  "B": 146.1,
+  "C": 149.5
+ },
+ "regrade": [
+  [
+   "PICK",
+   157.3,
+   59.8
+  ],
+  [
+   "finalist3",
+   145.9,
+   50.0
+  ],
+  [
+   "finalist2",
+   139.2,
+   48.2
+  ],
+  [
+   "finalist4",
+   134.7,
+   51.9
+  ],
+  [
+   "TEST Carnell Tate+Amon-Ra St. Brown",
+   125.9,
+   55.7
+  ],
+  [
+   "finalist5",
+   124.9,
+   56.7
+  ]
+ ]
+}

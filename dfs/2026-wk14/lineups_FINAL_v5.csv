@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Pace,PROE,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Jared Goff,Great,DET,TEN,QB,22.5,6600,-10.0,53.5,47.5,1:00,,,,,,,24.62,35.69,31.75,14.0,QB,1
+Kenneth Walker III,Great,KC,CIN,RB,23.4,8200,-2.5,48.5,48.5,1:00,,,0.97,1.02,1.03,,25.4,38.1,25.5,10.0,RB,1
+Chuba Hubbard,Great,CAR,NO,RB,23.9,7200,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,23.82,35.72,25.5,30.0,RB,1
+Amon-Ra St. Brown,Great,DET,TEN,WR,21.5,8400,-10.0,53.5,47.5,1:00,,,,,,,22.58,38.39,31.75,24.0,WR,1
+Xavier Restrepo,Average,TEN,DET,WR,6.8,3200,10.0,53.5,47.5,1:00,,,,,,,6.04,9.96,21.75,1.3,WR,1
+Xavier Hutchinson,Good,HOU,WAS,WR,9.4,4200,-3.0,45.5,44.5,1:00,,,,,,,9.18,15.15,24.25,3.6,WR,1
+Stephen Carlson,Great,CHI,MIA,TE,5.9,2500,-15.5,40.5,46.5,1:00,,,0.9,1.03,1.06,,4.86,7.77,28.0,1.7,TE,1
+Zach Charbonnet,Great,SEA,NYG,RB,18.5,6400,-9.5,39.5,45.5,4:25,,,0.97,1.02,1.03,,20.25,30.38,24.5,19.3,FLEX,1
+Browns,Great,CLE,ATL,DST,10.2,3200,-3.5,35.5,40.5,1:00,,,0.93,1.03,1.05,,12.05,24.09,19.5,15.0,DST,1
+Anthony Richardson,Great,IND,PHI,QB,18.4,5300,3.0,42.5,46.5,1:00,,,,,,,19.0,28.5,19.75,6.1,QB,2
+Jahmyr Gibbs,Great,DET,TEN,RB,27.8,9700,-10.0,53.5,47.5,1:00,,,,,,QUESTIONABLE,29.92,44.87,31.75,16.0,RB,2
+Chuba Hubbard,Great,CAR,NO,RB,23.9,7200,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,23.82,35.72,25.5,30.0,RB,2
+Darius Cooper,Good,PHI,IND,WR,8.7,3800,-3.0,42.5,46.5,1:00,,,,,,,8.7,14.35,22.75,3.9,WR,2
+Laquon Treadwell,Average,IND,PHI,WR,6.5,3500,3.0,42.5,46.5,1:00,,,,,,,6.29,10.38,19.75,1.1,WR,2
+Ladd McConkey,Great,LAC,LV,WR,12.5,5100,3.5,43.5,43.5,4:05,,,,,,,12.88,21.24,20.0,12.5,WR,2
+Tyler Warren,Average,IND,PHI,TE,9.1,4500,3.0,42.5,46.5,1:00,,,,,,,8.21,13.14,19.75,3.8,TE,2
+Kenneth Walker III,Great,KC,CIN,RB,23.4,8200,-2.5,48.5,48.5,1:00,,,0.97,1.02,1.03,,25.4,38.1,25.5,10.0,FLEX,2
+Buccaneers,Average,TB,BAL,DST,6.4,2700,2.5,43.5,48.5,1:00,,,,,,,6.61,13.23,20.5,4.2,DST,2

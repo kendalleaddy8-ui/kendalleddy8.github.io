@@ -1,0 +1,134 @@
+187 players · 1260 candidates · target 200.0 · P(>=1 hits) 12.26%
+
+LINEUP 1: $49,900 · med 137.1 · p99 251.0 · P>=200 6.76% · own~57%
+   RB  Jahmyr Gibbs           DET vs TEN $9,700 proj  29.9 1:00 QUESTIONABLE
+   RB  Kenneth Walker III     KC  vs CIN $8,200 proj  25.4 1:00 
+   WR  DeVonta Smith          PHI vs IND $6,900 proj  20.0 1:00 
+   WR  Jameson Williams       DET vs TEN $6,200 proj  14.8 1:00 
+   QB  Joe Milton III         PHI vs IND $5,400 proj  20.4 1:00 
+   WR  Darius Cooper          PHI vs IND $3,800 proj   8.7 1:00 
+   WR  Anthony Gould          IND vs PHI $3,300 proj   5.8 1:00 
+   TE  Cade Otton             TB  vs BAL $3,200 proj   7.0 1:00 
+   DST Browns                 CLE vs ATL $3,200 proj  12.1 1:00 
+
+LINEUP 2: $49,500 · med 137.4 · p99 244.1 · P>=200 6.13% · own~82%
+   WR  Amon-Ra St. Brown      DET vs TEN $8,400 proj  22.6 1:00 
+   RB  Chuba Hubbard          CAR vs NO  $7,200 proj  23.8 1:00 
+   QB  Jared Goff             DET vs TEN $6,600 proj  24.6 1:00 
+   RB  Ashton Jeanty          LV  vs LAC $5,900 proj  17.3 4:05 
+   RB  Omarion Hampton        LAC vs LV  $5,800 proj  18.8 4:05 
+   WR  Ladd McConkey          LAC vs LV  $5,100 proj  12.9 4:05 
+   TE  Sam LaPorta            DET vs TEN $4,700 proj  11.2 1:00 
+   WR  Darius Cooper          PHI vs IND $3,800 proj   8.7 1:00 
+   DST Dolphins               MIA vs CHI $2,000 proj   4.2 1:00 
+
+Angle table (best P>=target per QB): Joe Milton III 6.76% · Fernando Mendoza 6.32% · Jared Goff 6.13% · Justin Herbert 5.92% · Baker Mayfield 5.87% · Brock Purdy 5.35% · Cam Ward 5.01% · C.J. Stroud 5.00% · Jayden Daniels 4.91% · Bryce Young 4.88% · Caleb Williams 4.88% · Spencer Rattler 4.74%
+VALIDATOR: PASS
+Questionable in pool (have a pivot): Jahmyr Gibbs, D'Andre Swift, Tyrone Tracy Jr., Tank Bigsby, Mike Evans, Deebo Samuel Sr., Tank Dell, Chris Godwin Jr., Brock Bowers, Kyle Pitts Sr., Darren Waller
+1260 -> 1420 candidates
+f1 148s median top-3/15/150: [244.4 233.  214.6]
+f2 289s median top-3/15/150: [243.9 232.6 214.2]
+f3 420s median top-3/15/150: [244.3 232.9 214.6]
+saved /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk14_v5.npz
+[v5] 187 players · 1420 candidates · places [3, 15, 150] weights [np.float64(120.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 187.1 · B 97.7 · C 152.4 · mean(B,C) 125.0
+start 1: A 160.5 · B 102.3 · C 121.9 · mean(B,C) 112.1
+start 2: A 149.0 · B 113.8 · C 96.7 · mean(B,C) 105.3
+start 3: A 157.2 · B 105.5 · C 147.9 · mean(B,C) 126.7
+start 4: A 143.0 · B 81.2 · C 93.5 · mean(B,C) 87.3
+start 5: A 167.5 · B 109.0 · C 137.7 · mean(B,C) 123.4
+start 6: A 157.8 · B 96.0 · C 114.1 · mean(B,C) 105.0
+start 7: A 185.3 · B 94.6 · C 175.2 · mean(B,C) 134.9
+start 8: A 133.5 · B 79.3 · C 211.5 · mean(B,C) 145.4
+start 9: A 137.1 · B 73.9 · C 52.6 · mean(B,C) 63.2
+start 10: A 165.1 · B 70.7 · C 52.3 · mean(B,C) 61.5
+start 11: A 166.8 · B 58.2 · C 129.0 · mean(B,C) 93.6
+start 12: A 136.4 · B 74.5 · C 54.5 · mean(B,C) 64.5
+start 13: A 132.0 · B 116.2 · C 80.2 · mean(B,C) 98.2
+start 14: A 136.8 · B 51.1 · C 83.7 · mean(B,C) 67.4
+start 15: A 185.5 · B 97.7 · C 77.3 · mean(B,C) 87.5
+start 16: A 181.8 · B 146.1 · C 149.5 · mean(B,C) 147.8
+start 17: A 153.0 · B 76.0 · C 102.6 · mean(B,C) 89.3
+start 18: A 148.2 · B 77.5 · C 86.5 · mean(B,C) 82.0
+start 19: A 149.6 · B 68.0 · C 103.4 · mean(B,C) 85.7
+
+PICK (best mean B,C): A 181.8 B 146.1 C 149.5
+TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard: A 143.9 B 119.9 C 120.5 · mean(B,C) 120.2 vs pick 147.8
+TEST Carnell Tate+Amon-Ra St. Brown: A 142.1 B 118.8 C 123.5 · mean(B,C) 121.1 vs pick 147.8
+
+L1 $50,000 proj 140.8 own 88% · top-3 4.47/10k · top-15 1.49/1k · top-150 0.90% · field dups [0, 0, 0]
+   QB   Anthony Richardson     IND $5,300  19.0 own  6.1% 1:00
+   RB   Jahmyr Gibbs           DET $9,700  29.9 own 16.0% 1:00
+   RB   Chuba Hubbard          CAR $7,200  23.8 own 30.0% 1:00
+   WR   Darius Cooper          PHI $3,800   8.7 own  3.9% 1:00
+   WR   Laquon Treadwell       IND $3,500   6.3 own  1.1% 1:00
+   WR   Ladd McConkey          LAC $5,100  12.9 own 12.5% 4:05
+   TE   Tyler Warren           IND $4,500   8.2 own  3.8% 1:00
+   FLEX Kenneth Walker III     KC $8,200  25.4 own 10.0% 1:00
+   DST  Buccaneers             TB $2,700   6.6 own  4.2% 1:00
+
+L2 $49,900 proj 148.8 own 119% · top-3 3.87/10k · top-15 1.59/1k · top-150 1.02% · field dups [0, 0, 0]
+   QB   Jared Goff             DET $6,600  24.6 own 14.0% 1:00
+   RB   Kenneth Walker III     KC $8,200  25.4 own 10.0% 1:00
+   RB   Chuba Hubbard          CAR $7,200  23.8 own 30.0% 1:00
+   WR   Amon-Ra St. Brown      DET $8,400  22.6 own 24.0% 1:00
+   WR   Xavier Restrepo        TEN $3,200   6.0 own  1.3% 1:00
+   WR   Xavier Hutchinson      HOU $4,200   9.2 own  3.6% 1:00
+   TE   Stephen Carlson        CHI $2,500   4.9 own  1.7% 1:00
+   FLEX Zach Charbonnet        SEA $6,400  20.2 own 19.3% 4:25
+   DST  Browns                 CLE $3,200  12.1 own 15.0% 1:00
+exposure: Kenneth Walker III 2/2, Chuba Hubbard 2/2
+VALIDATOR: PASS
+world N0 ready
+world N1 ready
+world N2 ready
+world N3 ready
+world N4 ready
+world N5 ready
+world N6 ready
+world N7 ready
+
+mean over 10 projection-noise worlds (± s.e.), worst:
+  PICK                                              157.3 ± 31.6 · worst  59.8 · Jared Goff / Anthony Richardson
+  finalist3                                         145.9 ± 18.8 · worst  50.0 · Fernando Mendoza / Joe Milton III
+  finalist2                                         139.2 ± 24.9 · worst  48.2 · Jayden Daniels / Joe Milton III
+  finalist4                                         134.7 ± 25.8 · worst  51.9 · Jayden Daniels / Baker Mayfield
+  TEST Carnell Tate+Amon-Ra St. Brown               125.9 ± 18.1 · worst  55.7 · Anthony Richardson / Cam Ward
+  finalist5                                         124.9 ± 18.1 · worst  56.7 · Justin Herbert / Jared Goff
+  TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard  111.2 ± 17.7 · worst  43.7 · Anthony Richardson / Shedeur Sanders
+  finalist1                                          97.7 ± 14.8 · worst  35.5 · Joe Milton III / Shedeur Sanders
+stress world: {'Shedeur Sanders': 1.15} (fat +0.15) — base = final set C
+  PICK                                          base  149.5 · stress  152.8
+  finalist1                                     base  211.5 · stress  123.2
+  finalist2                                     base  175.2 · stress  107.1
+  finalist3                                     base  147.9 · stress  145.6
+  finalist4                                     base  152.4 · stress  130.3
+  finalist5                                     base  137.7 · stress  144.0
+  TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard base  120.5 · stress  118.5
+  TEST Carnell Tate+Amon-Ra St. Brown           base  123.5 · stress  101.8
+stress world: {'Kenneth Walker III': 1.15} (fat +0.15) — base = final set C
+  PICK                                          base  149.5 · stress  258.6
+  finalist1                                     base  211.5 · stress  155.4
+  finalist2                                     base  175.2 · stress  141.1
+  finalist3                                     base  147.9 · stress  143.9
+  finalist4                                     base  152.4 · stress  188.6
+  finalist5                                     base  137.7 · stress  239.5
+  TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard base  120.5 · stress  145.2
+  TEST Carnell Tate+Amon-Ra St. Brown           base  123.5 · stress  138.1
+# Self-evaluation — lineups_FINAL.csv
+
+| Check | Result |
+|---|---|
+| validator | PASS |
+| injury_flags | [('Jahmyr Gibbs', 'QUESTIONABLE')] |
+| QBs | Jared Goff / Anthony Richardson |
+| DSTs | Browns / Buccaneers |
+| exposure 2+ | {'Kenneth Walker III': 2, 'Chuba Hubbard': 2} |
+| P(>=1 cashes) | 68.0% (cash line 146.4) |
+
+| L | $ | proj | top-3/10k | top-15/1k | top-150 % | cash % | dups |
+|---|---|---|---|---|---|---|---|
+| 1 | 49,900 | 148.8 | 3.87 | 1.59 | 1.02 | 52.0 | [0, 0, 0] |
+| 2 | 50,000 | 140.8 | 4.47 | 1.49 | 0.9 | 42.2 | [0, 0, 0] |
+
+**Warnings:** questionable players rostered (have a pivot): ['Jahmyr Gibbs']
