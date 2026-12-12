@@ -27,3 +27,17 @@ VALIDATOR: PASS
 Questionable in pool (have a pivot): D'Andre Swift, Isiah Pacheco, Tyrone Tracy Jr., Tank Bigsby, Mike Evans, Deebo Samuel Sr., Tank Dell, Chris Godwin Jr., Brock Bowers, Kyle Pitts Sr., Darren Waller
 1260 -> 1420 candidates
 f1 180s median top-3/15/150: [243.6 232.4 214.4]
+f2 361s median top-3/15/150: [243.4 232.2 214.2]
+f3 549s median top-3/15/150: [243.6 232.6 214.7]
+saved /tmp/claude-0/s/635137505604/scratchpad/npz/gout_v5.npz
+[v5] 187 players · 1420 candidates · places [3, 15, 150] weights [np.float64(120.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 141.7 · B 130.4 · C 98.8 · mean(B,C) 114.6
+start 1: A 103.6 · B 83.8 · C 84.8 · mean(B,C) 84.3
+start 2: A 102.1 · B 95.6 · C 123.3 · mean(B,C) 109.4
+start 3: A 142.4 · B 121.8 · C 143.9 · mean(B,C) 132.8
+start 4: A 96.6 · B 82.2 · C 91.1 · mean(B,C) 86.6
+start 5: A 137.0 · B 99.7 · C 84.8 · mean(B,C) 92.3
+start 6: A 135.6 · B 63.8 · C 133.7 · mean(B,C) 98.7
+start 7: A 154.0 · B 158.2 · C 115.1 · mean(B,C) 136.7
+start 8: A 167.4 · B 142.1 · C 101.0 · mean(B,C) 121.6
+start 9: A 136.1 · B 42.9 · C 66.7 · mean(B,C) 54.8
