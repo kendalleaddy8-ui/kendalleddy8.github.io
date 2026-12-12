@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Pace,PROE,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Lineup
+Amon-Ra St. Brown,Great,DET,TEN,WR,21.5,8400,-10.0,53.5,47.5,1:00,,,,,,,22.58,38.39,31.75,24.0,1
+Chuba Hubbard,Great,CAR,NO,RB,23.9,7200,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,23.82,35.72,25.5,30.0,1
+DeVonta Smith,Great,PHI,IND,WR,19.0,6900,-3.0,42.5,46.5,1:00,,,,,,,19.98,33.96,22.75,4.7,1
+Jared Goff,Great,DET,TEN,QB,22.5,6600,-10.0,53.5,47.5,1:00,,,,,,,24.62,35.69,31.75,14.0,1
+Ashton Jeanty,Great,LV,LAC,RB,17.0,5900,-3.5,43.5,43.5,4:05,,,,,,,17.26,25.88,23.5,3.5,1
+Sam LaPorta,Great,DET,TEN,TE,11.4,4700,-10.0,53.5,47.5,1:00,,,,,,,12.47,19.96,31.75,2.0,1
+Darius Cooper,Good,PHI,IND,WR,8.7,3800,-3.0,42.5,46.5,1:00,,,,,,,9.02,14.88,22.75,1.5,1
+Cade Otton,Great,TB,BAL,TE,7.8,3200,2.5,43.5,48.5,1:00,,,,,,,8.07,12.91,20.5,1.5,1
+Browns,Great,CLE,ATL,DST,10.2,3200,-3.5,35.5,40.5,1:00,,,0.93,1.03,1.05,,12.05,24.09,19.5,15.0,1
+DeVonta Smith,Great,PHI,IND,WR,19.0,6900,-3.0,42.5,46.5,1:00,,,,,,,19.98,33.96,22.75,4.7,2
+Brock Bowers,Great,LV,LAC,TE,16.4,6800,-3.5,43.5,43.5,4:05,,,,,,QUESTIONABLE,17.7,28.32,23.5,4.6,2
+Zach Charbonnet,Great,SEA,NYG,RB,18.5,6400,-9.5,39.5,45.5,4:25,,,0.97,1.02,1.03,,20.25,30.38,24.5,4.1,2
+Mike Evans,Great,SF,LAR,WR,15.1,6300,-5.5,46.5,49.5,4:25,,,,,,QUESTIONABLE,15.4,25.41,26.0,4.0,2
+Omarion Hampton,Great,LAC,LV,RB,17.2,5800,3.5,43.5,43.5,4:05,,,,,,,18.84,28.25,20.0,3.4,2
+Fernando Mendoza,Great,LV,LAC,QB,19.3,5100,-3.5,43.5,43.5,4:05,,,,,,,20.83,31.25,23.5,2.5,2
+Sione Vaki,Shaky,DET,TEN,RB,14.5,4700,-10.0,53.5,47.5,1:00,,,,,,,15.78,23.67,31.75,38.0,2
+Tre Tucker,Shaky,LV,LAC,WR,8.5,4500,-3.5,43.5,43.5,4:05,,,,,,,8.77,14.48,23.5,1.8,2
+Browns,Great,CLE,ATL,DST,10.2,3200,-3.5,35.5,40.5,1:00,,,0.93,1.03,1.05,,12.05,24.09,19.5,15.0,2
