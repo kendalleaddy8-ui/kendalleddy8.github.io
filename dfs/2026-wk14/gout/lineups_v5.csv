@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Pace,PROE,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Baker Mayfield,Average,TB,BAL,QB,16.4,5100,2.5,43.5,48.5,1:00,,,,,,,16.47,23.89,20.5,2.2,QB,1
+Kenneth Walker III,Great,KC,CIN,RB,23.4,8200,-2.5,48.5,48.5,1:00,,,0.97,1.02,1.03,,25.4,38.1,25.5,10.0,RB,1
+Omarion Hampton,Great,LAC,LV,RB,17.2,5800,3.5,43.5,43.5,4:05,,,,,,,18.84,28.25,20.0,15.0,RB,1
+Zay Flowers,Shaky,BAL,TB,WR,15.0,7400,-2.5,43.5,48.5,1:00,,,,,,,14.24,23.49,23.0,6.4,WR,1
+DeVonta Smith,Great,PHI,IND,WR,19.0,6900,-3.0,42.5,46.5,1:00,,,,,,,19.98,33.96,22.75,30.0,WR,1
+Ted Hurst,Average,TB,BAL,WR,6.9,3700,2.5,43.5,48.5,1:00,,,,,,,6.69,11.04,20.5,1.3,WR,1
+Cade Otton,Great,TB,BAL,TE,7.8,3200,2.5,43.5,48.5,1:00,,,,,,,7.01,11.21,20.5,5.0,TE,1
+Zach Charbonnet,Great,SEA,NYG,RB,18.5,6400,-9.5,39.5,45.5,4:25,,,0.97,1.02,1.03,,20.25,30.38,24.5,17.4,FLEX,1
+Browns,Great,CLE,ATL,DST,10.2,3200,-3.5,35.5,40.5,1:00,,,0.93,1.03,1.05,,12.05,24.09,19.5,15.0,DST,1
+Joe Milton III,Great,PHI,IND,QB,19.4,5400,-3.0,42.5,46.5,1:00,,,,,,,20.4,30.6,22.75,10.8,QB,2
+Bucky Irving,Good,TB,BAL,RB,21.5,7900,2.5,43.5,48.5,1:00,,,,,,,21.32,31.98,20.5,13.7,RB,2
+Jonathan Taylor,Good,IND,PHI,RB,18.2,7000,3.0,42.5,46.5,1:00,,,,,,,18.1,27.16,19.75,7.4,RB,2
+DeVonta Smith,Great,PHI,IND,WR,19.0,6900,-3.0,42.5,46.5,1:00,,,,,,,19.98,33.96,22.75,30.0,WR,2
+Emeka Egbuka,Good,TB,BAL,WR,12.2,5200,2.5,43.5,48.5,1:00,,,,,,,12.44,20.52,20.5,9.3,WR,2
+Darius Cooper,Good,PHI,IND,WR,8.7,3800,-3.0,42.5,46.5,1:00,,,,,,,8.7,14.35,22.75,3.9,WR,2
+Cade Otton,Great,TB,BAL,TE,7.8,3200,2.5,43.5,48.5,1:00,,,,,,,7.01,11.21,20.5,5.0,TE,2
+Kenneth Walker III,Great,KC,CIN,RB,23.4,8200,-2.5,48.5,48.5,1:00,,,0.97,1.02,1.03,,25.4,38.1,25.5,10.0,FLEX,2
+Giants,Great,NYG,SEA,DST,6.8,2200,9.5,39.5,45.5,4:25,,,0.97,1.02,1.03,,7.57,15.15,15.0,9.4,DST,2

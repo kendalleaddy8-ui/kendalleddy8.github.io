@@ -1,0 +1,105 @@
+{
+ "lineups": 2,
+ "checks": {
+  "validator": "PASS",
+  "injury_flags": "none"
+ },
+ "warnings": [],
+ "exposure": {
+  "Kenneth Walker III": 2,
+  "Omarion Hampton": 2
+ },
+ "qbs": [
+  "Jared Goff",
+  "Anthony Richardson"
+ ],
+ "dsts": [
+  "Seahawks",
+  "Browns"
+ ],
+ "cash": {
+  "per_lineup_pct": [
+   38.4,
+   46.2
+  ],
+  "any_pct": 63.9,
+  "cash_line": 148.4,
+  "note": "synthetic field is softer than a real one: discount ~5-15 points"
+ },
+ "per_lineup": [
+  {
+   "lineup": 1,
+   "salary": 50000,
+   "proj": 142.0,
+   "own_sum": 92.0,
+   "top3_per10k": 2.93,
+   "top15_per1k": 0.83,
+   "top150_pct": 0.55,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Omarion Hampton",
+    "Seahawks"
+   ],
+   "cash_pct": 38.4
+  },
+  {
+   "lineup": 2,
+   "salary": 50000,
+   "proj": 147.2,
+   "own_sum": 119.0,
+   "top3_per10k": 2.93,
+   "top15_per1k": 0.95,
+   "top150_pct": 0.74,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Omarion Hampton"
+   ],
+   "cash_pct": 46.2
+  }
+ ],
+ "portfolio_grade": {
+  "A": 167.4,
+  "B": 142.1,
+  "C": 101.0
+ },
+ "regrade": [
+  [
+   "finalist4",
+   142.9,
+   49.3
+  ],
+  [
+   "finalist5",
+   120.3,
+   36.3
+  ],
+  [
+   "PICK",
+   118.7,
+   53.8
+  ],
+  [
+   "finalist1",
+   115.0,
+   68.6
+  ],
+  [
+   "finalist2",
+   97.3,
+   27.2
+  ],
+  [
+   "finalist3",
+   85.1,
+   23.4
+  ]
+ ]
+}
