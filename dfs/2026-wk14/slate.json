@@ -1,0 +1,56 @@
+{
+ "n": 1,
+ "tag": "v4",
+ "cands": 900,
+ "shared": 4,
+ "starts": 16,
+ "min_base": 3.5,
+ "qbs": [
+  "Brock Purdy",
+  "Joe Burrow",
+  "Caleb Williams",
+  "Jared Goff",
+  "C.J. Stroud",
+  "Jayden Daniels",
+  "Patrick Mahomes",
+  "Cam Ward",
+  "Bryce Young",
+  "Sam Darnold",
+  "Bo Nix",
+  "Matthew Stafford",
+  "Joe Milton III",
+  "Anthony Richardson",
+  "Shedeur Sanders",
+  "J.J. McCarthy",
+  "Fernando Mendoza",
+  "Baker Mayfield",
+  "Justin Herbert",
+  "Geno Smith",
+  "Jacoby Brissett",
+  "Spencer Rattler",
+  "Andy Dalton",
+  "Kyle McCord"
+ ],
+ "locks": [
+  "Shedeur Sanders+Kenneth Walker III",
+  "Chuba Hubbard+Kenneth Walker III",
+  "Jared Goff+Amon-Ra St. Brown+Carnell Tate",
+  "Shedeur Sanders+Carnell Tate+Amon-Ra St. Brown",
+  "Shedeur Sanders+Chuba Hubbard+Kenneth Walker III+Xavier Restrepo+Amon-Ra St. Brown+Carnell Tate+Gunnar Helm+Saquon Barkley+Giants"
+ ],
+ "hunch": [
+  "Shedeur Sanders+Kenneth Walker III+Chuba Hubbard",
+  "Carnell Tate+Amon-Ra St. Brown"
+ ],
+ "stress": [
+  [
+   "Shedeur Sanders:1.15"
+  ],
+  [
+   "Kenneth Walker III:1.15"
+  ]
+ ],
+ "forks": [
+  "gout"
+ ]
+}

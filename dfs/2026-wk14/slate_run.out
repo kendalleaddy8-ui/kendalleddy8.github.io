@@ -1,0 +1,2 @@
+== ../2026-wk14
+  $ /usr/local/bin/python3 -u run_week.py /home/user/kendalleddy8.github.io/dfs/2026-wk14 --n 1 --target 200 --cands 900 --shared 4 --qbs Brock Purdy,Joe Burrow,Cal
