@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Pace,PROE,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Fernando Mendoza,Great,LV,LAC,QB,19.3,5100,-3.5,43.5,43.5,4:05,,,,,,,20.83,31.25,23.5,17.4,QB,1
+Jahmyr Gibbs,Great,DET,TEN,RB,27.8,9700,-10.0,53.5,47.5,1:00,,,,,,QUESTIONABLE,29.92,44.87,31.75,16.0,RB,1
+Kenneth Walker III,Great,KC,CIN,RB,23.4,8200,-2.5,48.5,48.5,1:00,,,0.97,1.02,1.03,,25.4,38.1,25.5,10.0,RB,1
+Garrett Wilson,Average,NYJ,DEN,WR,13.6,6400,3.0,42.5,40.5,1:00,,,,,,,13.63,22.48,19.75,7.8,WR,1
+Ladd McConkey,Great,LAC,LV,WR,12.5,5100,3.5,43.5,43.5,4:05,,,,,,,12.88,21.24,20.0,12.5,WR,1
+Tre Tucker,Shaky,LV,LAC,WR,8.5,4500,-3.5,43.5,43.5,4:05,,,,,,,8.77,14.48,23.5,2.3,WR,1
+David Njoku,Good,LAC,LV,TE,5.9,2700,3.5,43.5,43.5,4:05,,,,,,,5.2,8.32,20.0,1.8,TE,1
+Ashton Jeanty,Great,LV,LAC,RB,17.0,5900,-3.5,43.5,43.5,4:05,,,,,,,17.26,25.88,23.5,10.1,FLEX,1
+Saints,Good,NO,CAR,DST,5.7,2400,5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,6.1,12.2,20.0,3.8,DST,1
+Anthony Richardson,Great,IND,PHI,QB,18.4,5300,3.0,42.5,46.5,1:00,,,,,,,19.0,28.5,19.75,6.1,QB,2
+Chuba Hubbard,Great,CAR,NO,RB,23.9,7200,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,23.82,35.72,25.5,30.0,RB,2
+Kenneth Walker III,Great,KC,CIN,RB,23.4,8200,-2.5,48.5,48.5,1:00,,,0.97,1.02,1.03,,25.4,38.1,25.5,10.0,RB,2
+Jalen Coker,Good,CAR,NO,WR,11.5,5100,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,11.25,18.56,25.5,5.6,WR,2
+Darius Cooper,Good,PHI,IND,WR,8.7,3800,-3.0,42.5,46.5,1:00,,,,,,,8.7,14.35,22.75,3.9,WR,2
+Marvin Harrison Jr.,Great,HOU,WAS,WR,9.7,4000,-3.0,45.5,44.5,1:00,,,,,,,9.62,15.87,24.25,5.5,WR,2
+Tyler Warren,Average,IND,PHI,TE,9.1,4500,3.0,42.5,46.5,1:00,,,,,,,8.21,13.14,19.75,3.8,TE,2
+Jahmyr Gibbs,Great,DET,TEN,RB,27.8,9700,-10.0,53.5,47.5,1:00,,,,,,QUESTIONABLE,29.92,44.87,31.75,16.0,FLEX,2
+Giants,Great,NYG,SEA,DST,6.8,2200,9.5,39.5,45.5,4:25,,,0.97,1.02,1.03,,7.57,15.15,15.0,9.4,DST,2
