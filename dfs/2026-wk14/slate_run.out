@@ -1,2 +1,6 @@
 == ../2026-wk14
   $ /usr/local/bin/python3 -u run_week.py /home/user/kendalleddy8.github.io/dfs/2026-wk14 --n 2 --target 200 --cands 900 --shared 4 --qbs Brock Purdy,Joe Burrow,Cal
+  $ /usr/local/bin/python3 -u hunch_cands.py /home/user/kendalleddy8.github.io/dfs/2026-wk14 --lock Shedeur Sanders+Kenneth Walker III --lock Chuba Hubbard+Kenneth 
+  $ /usr/local/bin/python3 -u fieldprep.py /home/user/kendalleddy8.github.io/dfs/2026-wk14 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk14_v4.npz
+  $ /usr/local/bin/python3 -u portfolio.py /home/user/kendalleddy8.github.io/dfs/2026-wk14 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk14_v4.npz --n 2 --tag 
+  $ /usr/local/bin/python3 -u regrade.py /home/user/kendalleddy8.github.io/dfs/2026-wk14 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk14_v4.npz v4

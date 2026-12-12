@@ -1,0 +1,49 @@
+[v4] 187 players · 1419 candidates · places [3, 15, 150] weights [np.float64(120.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 237.5 · B 106.5 · C 184.0 · mean(B,C) 145.3
+start 1: A 96.9 · B 44.8 · C 74.0 · mean(B,C) 59.4
+start 2: A 150.1 · B 88.0 · C 71.0 · mean(B,C) 79.5
+start 3: A 163.1 · B 52.1 · C 143.2 · mean(B,C) 97.7
+start 4: A 122.0 · B 139.3 · C 134.7 · mean(B,C) 137.0
+start 5: A 151.8 · B 82.1 · C 48.7 · mean(B,C) 65.4
+start 6: A 174.2 · B 102.4 · C 132.5 · mean(B,C) 117.4
+start 7: A 181.1 · B 107.6 · C 385.2 · mean(B,C) 246.4
+start 8: A 138.9 · B 113.2 · C 117.1 · mean(B,C) 115.2
+start 9: A 146.6 · B 101.0 · C 53.2 · mean(B,C) 77.1
+start 10: A 122.9 · B 58.4 · C 56.5 · mean(B,C) 57.4
+start 11: A 238.8 · B 269.8 · C 332.6 · mean(B,C) 301.2
+start 12: A 103.0 · B 46.9 · C 97.0 · mean(B,C) 71.9
+start 13: A 176.6 · B 143.6 · C 94.6 · mean(B,C) 119.1
+start 14: A 158.5 · B 63.9 · C 78.8 · mean(B,C) 71.3
+start 15: A 164.9 · B 195.6 · C 215.3 · mean(B,C) 205.5
+start 16: A 181.4 · B 132.0 · C 57.4 · mean(B,C) 94.7
+start 17: A 173.5 · B 63.9 · C 185.7 · mean(B,C) 124.8
+start 18: A 145.5 · B 75.2 · C 123.1 · mean(B,C) 99.2
+start 19: A 184.2 · B 74.5 · C 88.0 · mean(B,C) 81.2
+
+PICK (best mean B,C): A 238.8 B 269.8 C 332.6
+TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard: A 162.2 B 40.2 C 257.2 · mean(B,C) 148.7 vs pick 301.2
+TEST Carnell Tate+Amon-Ra St. Brown: A 162.8 B 46.5 C 260.6 · mean(B,C) 153.5 vs pick 301.2
+
+L1 $49,800 proj 148.8 own 114% · top-3 14.27/10k · top-15 5.14/1k · top-150 2.71% · field dups [0, 0, 0]
+   QB   Joe Milton III         PHI $5,400  20.4 own 10.8% 1:00
+   RB   Kenneth Walker III     KC $8,200  25.4 own 10.0% 1:00
+   RB   Chuba Hubbard          CAR $7,200  23.8 own 30.0% 1:00
+   WR   DeVonta Smith          PHI $6,900  20.0 own 30.0% 1:00
+   WR   Darius Cooper          PHI $3,800   9.0 own  4.7% 1:00
+   WR   Laquon Treadwell       IND $3,500   6.5 own  1.3% 1:00
+   TE   Tommy Tremble          CAR $2,900   6.2 own  1.8% 1:00
+   FLEX Jahmyr Gibbs           DET $9,700  29.9 own 16.0% 1:00
+   DST  Giants                 NYG $2,200   7.6 own  9.4% 4:25
+
+L2 $50,000 proj 144.6 own 89% · top-3 4.80/10k · top-15 2.05/1k · top-150 1.17% · field dups [0, 0, 0]
+   QB   C.J. Stroud            HOU $6,500  19.8 own  3.9% 1:00
+   RB   Jahmyr Gibbs           DET $9,700  29.9 own 16.0% 1:00
+   RB   Chuba Hubbard          CAR $7,200  23.8 own 30.0% 1:00
+   WR   Xavier Hutchinson      HOU $4,200   9.2 own  3.6% 1:00
+   WR   Marvin Harrison Jr.    HOU $4,000   9.6 own  5.5% 1:00
+   WR   Dyami Brown            WAS $3,300   7.1 own  2.3% 1:00
+   TE   Colby Parkinson        LAR $3,700   7.6 own  2.5% 4:25
+   FLEX Kenneth Walker III     KC $8,200  25.4 own 10.0% 1:00
+   DST  Browns                 CLE $3,200  12.1 own 15.0% 1:00
+exposure: Jahmyr Gibbs 2/2, Kenneth Walker III 2/2, Chuba Hubbard 2/2
+VALIDATOR: PASS

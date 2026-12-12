@@ -1,10 +1,19 @@
 Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Pace,PROE,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Lineup
 Amon-Ra St. Brown,Great,DET,TEN,WR,21.5,8400,-10.0,53.5,47.5,1:00,,,,,,,22.58,38.39,31.75,24.0,1
-Chuba Hubbard,Great,CAR,NO,RB,23.9,7200,-5.5,45.5,43.5,1:00,,,,,,,23.58,35.37,25.5,30.0,1
+Chuba Hubbard,Great,CAR,NO,RB,23.9,7200,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,23.82,35.72,25.5,30.0,1
 DeVonta Smith,Great,PHI,IND,WR,19.0,6900,-3.0,42.5,46.5,1:00,,,,,,,19.98,33.96,22.75,4.7,1
 Jared Goff,Great,DET,TEN,QB,22.5,6600,-10.0,53.5,47.5,1:00,,,,,,,24.62,35.69,31.75,14.0,1
-Zach Charbonnet,Great,SEA,NYG,RB,18.5,6400,-9.5,39.5,45.5,4:25,,,,,,,19.86,29.79,24.5,4.1,1
+Zach Charbonnet,Great,SEA,NYG,RB,18.5,6400,-9.5,39.5,45.5,4:25,,,0.97,1.02,1.03,,20.25,30.38,24.5,4.1,1
 Sam LaPorta,Great,DET,TEN,TE,11.4,4700,-10.0,53.5,47.5,1:00,,,,,,,12.47,19.96,31.75,2.0,1
-Greg Dulcich,Good,MIA,CHI,TE,7.2,3400,15.5,40.5,46.5,1:00,,,,,,,6.68,10.68,12.5,1.5,1
-Browns,Great,CLE,ATL,DST,10.2,3200,-3.5,35.5,40.5,1:00,,,,,,,11.47,22.95,19.5,15.0,1
-Kevin Coleman Jr.,Average,MIA,CHI,WR,6.1,3100,15.5,40.5,46.5,1:00,,,,,,,5.57,9.2,12.5,1.5,1
+Greg Dulcich,Good,MIA,CHI,TE,7.2,3400,15.5,40.5,46.5,1:00,,,0.9,1.03,1.06,,6.01,9.61,12.5,1.5,1
+Browns,Great,CLE,ATL,DST,10.2,3200,-3.5,35.5,40.5,1:00,,,0.93,1.03,1.05,,12.05,24.09,19.5,15.0,1
+Kevin Coleman Jr.,Average,MIA,CHI,WR,6.1,3100,15.5,40.5,46.5,1:00,,,0.9,1.03,1.06,,5.02,8.28,12.5,1.5,1
+Kenneth Walker III,Great,KC,CIN,RB,23.4,8200,-2.5,48.5,48.5,1:00,,,0.97,1.02,1.03,,25.4,38.1,25.5,10.0,2
+Chuba Hubbard,Great,CAR,NO,RB,23.9,7200,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,23.82,35.72,25.5,30.0,2
+Brock Bowers,Great,LV,LAC,TE,16.4,6800,-3.5,43.5,43.5,4:05,,,,,,QUESTIONABLE,17.7,28.32,23.5,4.6,2
+Omarion Hampton,Great,LAC,LV,RB,17.2,5800,3.5,43.5,43.5,4:05,,,,,,,18.84,28.25,20.0,3.4,2
+Emeka Egbuka,Good,TB,BAL,WR,12.2,5200,2.5,43.5,48.5,1:00,,,,,,,12.44,20.52,20.5,2.6,2
+Fernando Mendoza,Great,LV,LAC,QB,19.3,5100,-3.5,43.5,43.5,4:05,,,,,,,20.83,31.25,23.5,2.5,2
+Tre Tucker,Shaky,LV,LAC,WR,8.5,4500,-3.5,43.5,43.5,4:05,,,,,,,8.77,14.48,23.5,1.8,2
+Chris Godwin Jr.,Average,TB,BAL,WR,8.0,4000,2.5,43.5,48.5,1:00,,,,,,QUESTIONABLE,8.04,13.26,20.5,1.5,2
+Browns,Great,CLE,ATL,DST,10.2,3200,-3.5,35.5,40.5,1:00,,,0.93,1.03,1.05,,12.05,24.09,19.5,15.0,2
