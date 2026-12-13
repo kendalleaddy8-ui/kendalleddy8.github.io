@@ -1,0 +1,28 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Pace,PROE,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Lineup
+Chuba Hubbard,Great,CAR,NO,RB,23.9,7200,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,23.23,34.85,25.5,38.0,1
+DeVonta Smith,Great,PHI,IND,WR,19.0,6900,-3.0,42.5,46.5,1:00,,,,,,,19.92,33.87,22.75,4.7,1
+Brock Bowers,Great,LV,LAC,TE,16.4,6800,-3.5,43.5,43.5,4:05,,,,,,QUESTIONABLE,16.36,26.18,23.5,4.6,1
+Tetairoa McMillan,Great,CAR,NO,WR,15.5,6100,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,15.64,25.81,25.5,3.7,1
+Omarion Hampton,Great,LAC,LV,RB,17.2,5800,3.5,43.5,43.5,4:05,,,,,,,18.84,28.25,20.0,3.4,1
+Fernando Mendoza,Great,LV,LAC,QB,19.3,5100,-3.5,43.5,43.5,4:05,,,,,,,20.69,31.03,23.5,2.5,1
+Tre Tucker,Shaky,LV,LAC,WR,8.5,4500,-3.5,43.5,43.5,4:05,,,,,,,8.77,14.48,23.5,1.8,1
+Marvin Harrison Jr.,Great,HOU,WAS,WR,9.7,4000,-3.0,45.5,44.5,1:00,,,,,,,9.49,15.66,24.25,1.5,1
+Browns,Great,CLE,ATL,DST,10.2,3200,-3.5,36.5,40.5,1:00,,,0.93,1.03,1.05,,12.05,24.09,20.0,15.0,1
+Amon-Ra St. Brown,Great,DET,TEN,WR,21.5,8400,-9.5,53.5,47.5,1:00,,,,,,,22.36,38.0,31.5,24.0,2
+Blake Corum,Good,LAR,SF,RB,18.1,6800,5.5,46.5,49.5,4:25,,,,,,,19.03,28.54,20.5,4.6,2
+Jared Goff,Great,DET,TEN,QB,22.5,6600,-9.5,53.5,47.5,1:00,,,,,,,24.39,35.37,31.5,14.0,2
+Omarion Hampton,Great,LAC,LV,RB,17.2,5800,3.5,43.5,43.5,4:05,,,,,,,18.84,28.25,20.0,3.4,2
+Kyle Monangai,Average,CHI,MIA,RB,16.0,5600,-16.5,39.5,46.5,1:00,,,0.9,1.03,1.06,,17.58,26.37,28.0,28.0,2
+Ladd McConkey,Great,LAC,LV,WR,12.5,5100,3.5,43.5,43.5,4:05,,,,,,,12.88,21.24,20.0,2.5,2
+Sam LaPorta,Great,DET,TEN,TE,11.4,4700,-9.5,53.5,47.5,1:00,,,,,,,11.26,18.01,31.5,2.0,2
+Quentin Johnston,Average,LAC,LV,WR,6.7,3600,3.5,43.5,43.5,4:05,,,,,,,6.47,10.67,20.0,1.5,2
+Browns,Great,CLE,ATL,DST,10.2,3200,-3.5,36.5,40.5,1:00,,,0.93,1.03,1.05,,12.05,24.09,20.0,15.0,2
+Kenneth Walker III,Great,KC,CIN,RB,23.4,8200,-2.5,48.5,48.5,1:00,,,0.97,1.02,1.03,,25.45,38.18,25.5,10.0,3
+Chuba Hubbard,Great,CAR,NO,RB,23.9,7200,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,23.23,34.85,25.5,38.0,3
+DeVonta Smith,Great,PHI,IND,WR,19.0,6900,-3.0,42.5,46.5,1:00,,,,,,,19.92,33.87,22.75,4.7,3
+Mike Evans,Great,SF,LAR,WR,15.1,6300,-5.5,46.5,49.5,4:25,,,,,,QUESTIONABLE,15.4,25.41,26.0,4.0,3
+Joe Milton III,Great,PHI,IND,QB,19.4,5400,-3.0,42.5,46.5,1:00,,,,,,,20.55,30.82,22.75,2.9,3
+Konata Mumpfield,Average,LAR,SF,WR,9.5,4500,5.5,46.5,49.5,4:25,,,,,,,9.54,15.75,20.5,1.8,3
+Tyler Warren,Average,IND,PHI,TE,9.1,4500,3.0,42.5,46.5,1:00,,,,,,,9.25,14.8,19.75,1.8,3
+Darius Cooper,Good,PHI,IND,WR,8.7,3800,-3.0,42.5,46.5,1:00,,,,,,,8.76,14.46,22.75,1.5,3
+Panthers,Average,CAR,NO,DST,7.4,3100,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,7.64,15.28,25.5,1.5,3

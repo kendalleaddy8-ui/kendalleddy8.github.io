@@ -1,0 +1,38 @@
+186 players · 1260 candidates · target 200.0 · P(>=1 hits) 15.47%
+
+LINEUP 1: $49,600 · med 137.8 · p99 246.6 · P>=200 6.64% · own~75%
+   RB  Chuba Hubbard          CAR vs NO  $7,200 proj  23.2 1:00 
+   WR  DeVonta Smith          PHI vs IND $6,900 proj  19.9 1:00 
+   TE  Brock Bowers           LV  vs LAC $6,800 proj  16.4 4:05 QUESTIONABLE
+   WR  Tetairoa McMillan      CAR vs NO  $6,100 proj  15.6 1:00 
+   RB  Omarion Hampton        LAC vs LV  $5,800 proj  18.8 4:05 
+   QB  Fernando Mendoza       LV  vs LAC $5,100 proj  20.7 4:05 
+   WR  Tre Tucker             LV  vs LAC $4,500 proj   8.8 4:05 
+   WR  Marvin Harrison Jr.    HOU vs WAS $4,000 proj   9.5 1:00 
+   DST Browns                 CLE vs ATL $3,200 proj  12.1 1:00 
+
+LINEUP 2: $49,800 · med 138.1 · p99 248.4 · P>=200 6.53% · own~95%
+   WR  Amon-Ra St. Brown      DET vs TEN $8,400 proj  22.4 1:00 
+   RB  Blake Corum            LAR vs SF  $6,800 proj  19.0 4:25 
+   QB  Jared Goff             DET vs TEN $6,600 proj  24.4 1:00 
+   RB  Omarion Hampton        LAC vs LV  $5,800 proj  18.8 4:05 
+   RB  Kyle Monangai          CHI vs MIA $5,600 proj  17.6 1:00 
+   WR  Ladd McConkey          LAC vs LV  $5,100 proj  12.9 4:05 
+   TE  Sam LaPorta            DET vs TEN $4,700 proj  11.3 1:00 
+   WR  Quentin Johnston       LAC vs LV  $3,600 proj   6.5 4:05 
+   DST Browns                 CLE vs ATL $3,200 proj  12.1 1:00 
+
+LINEUP 3: $49,900 · med 132.6 · p99 240.0 · P>=200 5.15% · own~66%
+   RB  Kenneth Walker III     KC  vs CIN $8,200 proj  25.4 1:00 
+   RB  Chuba Hubbard          CAR vs NO  $7,200 proj  23.2 1:00 
+   WR  DeVonta Smith          PHI vs IND $6,900 proj  19.9 1:00 
+   WR  Mike Evans             SF  vs LAR $6,300 proj  15.4 4:25 QUESTIONABLE
+   QB  Joe Milton III         PHI vs IND $5,400 proj  20.6 1:00 
+   WR  Konata Mumpfield       LAR vs SF  $4,500 proj   9.5 4:25 
+   TE  Tyler Warren           IND vs PHI $4,500 proj   9.2 1:00 
+   WR  Darius Cooper          PHI vs IND $3,800 proj   8.8 1:00 
+   DST Panthers               CAR vs NO  $3,100 proj   7.6 1:00 
+
+Angle table (best P>=target per QB): Fernando Mendoza 6.64% · Jared Goff 6.53% · Joe Milton III 6.46% · Bryce Young 5.97% · Anthony Richardson 5.56% · Jayden Daniels 5.31% · Cam Ward 4.72% · Brock Purdy 4.45% · Baker Mayfield 4.39% · Patrick Mahomes 4.30% · Justin Herbert 4.29% · Caleb Williams 4.26%
+VALIDATOR: PASS
+Questionable in pool (have a pivot): Isiah Pacheco, Tyrone Tracy Jr., Tank Bigsby, Mike Evans, Deebo Samuel Sr., Tank Dell, Chris Godwin Jr., Brock Bowers, Kyle Pitts Sr., Darren Waller

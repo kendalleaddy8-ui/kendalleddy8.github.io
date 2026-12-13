@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Pace,PROE,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Joe Milton III,Great,PHI,IND,QB,19.4,5400,-3.0,42.5,46.5,1:00,,,,,,,20.4,30.6,22.75,2.9,QB,1
+Chuba Hubbard,Great,CAR,NO,RB,23.9,7200,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,23.82,35.72,25.5,30.0,RB,1
+Bucky Irving,Good,TB,BAL,RB,21.5,7900,2.5,43.5,48.5,1:00,,,,,,,21.32,31.98,20.5,5.9,RB,1
+DeVonta Smith,Great,PHI,IND,WR,19.0,6900,-3.0,42.5,46.5,1:00,,,,,,,19.98,33.96,22.75,4.7,WR,1
+Darius Cooper,Good,PHI,IND,WR,8.7,3800,-3.0,42.5,46.5,1:00,,,,,,,8.7,14.35,22.75,1.5,WR,1
+Laquon Treadwell,Average,IND,PHI,WR,6.5,3500,3.0,42.5,46.5,1:00,,,,,,,6.29,10.38,19.75,1.5,WR,1
+Tommy Tremble,Good,CAR,NO,TE,6.3,2900,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,5.35,8.56,25.5,1.5,TE,1
+Kenneth Walker III,Great,KC,CIN,RB,23.4,8200,-2.5,48.5,48.5,1:00,,,0.97,1.02,1.03,,25.4,38.1,25.5,10.0,FLEX,1
+Giants,Great,NYG,SEA,DST,6.8,2200,9.5,39.5,45.5,4:25,,,0.97,1.02,1.03,,7.57,15.15,15.0,1.5,DST,1
+C.J. Stroud,Average,HOU,WAS,QB,20.6,6500,-3.0,45.5,44.5,1:00,,,,,,,19.83,28.75,24.25,4.2,QB,2
+Chuba Hubbard,Great,CAR,NO,RB,23.9,7200,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,23.82,35.72,25.5,30.0,RB,2
+Kenneth Walker III,Great,KC,CIN,RB,23.4,8200,-2.5,48.5,48.5,1:00,,,0.97,1.02,1.03,,25.4,38.1,25.5,10.0,RB,2
+Xavier Hutchinson,Good,HOU,WAS,WR,9.4,4200,-3.0,45.5,44.5,1:00,,,,,,,9.18,15.15,24.25,1.5,WR,2
+Marvin Harrison Jr.,Great,HOU,WAS,WR,9.7,4000,-3.0,45.5,44.5,1:00,,,,,,,9.62,15.87,24.25,1.5,WR,2
+Dyami Brown,Average,WAS,HOU,WR,7.0,3300,3.0,45.5,44.5,1:00,,,,,,,6.85,11.31,21.25,1.5,WR,2
+Colby Parkinson,Average,LAR,SF,TE,7.6,3700,5.5,46.5,49.5,4:25,,,,,,,6.63,10.61,20.5,1.5,TE,2
+Jaxon Smith-Njigba,Average,SEA,NYG,WR,21.1,9400,-9.5,39.5,45.5,4:25,,,0.97,1.02,1.03,,18.77,31.92,24.5,7.7,FLEX,2
+Browns,Great,CLE,ATL,DST,10.2,3200,-3.5,35.5,40.5,1:00,,,0.93,1.03,1.05,,12.05,24.09,19.5,15.0,DST,2

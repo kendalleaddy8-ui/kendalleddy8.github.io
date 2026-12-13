@@ -1,0 +1,2 @@
+== ../2026-wk14/gout
+  $ /usr/local/bin/python3 -u portfolio.py /home/user/kendalleddy8.github.io/dfs/2026-wk14/gout /tmp/claude-0/s/635137505604/scratchpad/npz/gout_v4.npz --n 2 --tag 

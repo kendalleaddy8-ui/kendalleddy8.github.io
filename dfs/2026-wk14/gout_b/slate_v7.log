@@ -1,0 +1,153 @@
+186 players · 1260 candidates · target 200.0 · P(>=1 hits) 15.47%
+
+LINEUP 1: $49,600 · med 137.8 · p99 246.6 · P>=200 6.64% · own~75%
+   RB  Chuba Hubbard          CAR vs NO  $7,200 proj  23.2 1:00 
+   WR  DeVonta Smith          PHI vs IND $6,900 proj  19.9 1:00 
+   TE  Brock Bowers           LV  vs LAC $6,800 proj  16.4 4:05 QUESTIONABLE
+   WR  Tetairoa McMillan      CAR vs NO  $6,100 proj  15.6 1:00 
+   RB  Omarion Hampton        LAC vs LV  $5,800 proj  18.8 4:05 
+   QB  Fernando Mendoza       LV  vs LAC $5,100 proj  20.7 4:05 
+   WR  Tre Tucker             LV  vs LAC $4,500 proj   8.8 4:05 
+   WR  Marvin Harrison Jr.    HOU vs WAS $4,000 proj   9.5 1:00 
+   DST Browns                 CLE vs ATL $3,200 proj  12.1 1:00 
+
+LINEUP 2: $49,800 · med 138.1 · p99 248.4 · P>=200 6.53% · own~95%
+   WR  Amon-Ra St. Brown      DET vs TEN $8,400 proj  22.4 1:00 
+   RB  Blake Corum            LAR vs SF  $6,800 proj  19.0 4:25 
+   QB  Jared Goff             DET vs TEN $6,600 proj  24.4 1:00 
+   RB  Omarion Hampton        LAC vs LV  $5,800 proj  18.8 4:05 
+   RB  Kyle Monangai          CHI vs MIA $5,600 proj  17.6 1:00 
+   WR  Ladd McConkey          LAC vs LV  $5,100 proj  12.9 4:05 
+   TE  Sam LaPorta            DET vs TEN $4,700 proj  11.3 1:00 
+   WR  Quentin Johnston       LAC vs LV  $3,600 proj   6.5 4:05 
+   DST Browns                 CLE vs ATL $3,200 proj  12.1 1:00 
+
+LINEUP 3: $49,900 · med 132.6 · p99 240.0 · P>=200 5.15% · own~66%
+   RB  Kenneth Walker III     KC  vs CIN $8,200 proj  25.4 1:00 
+   RB  Chuba Hubbard          CAR vs NO  $7,200 proj  23.2 1:00 
+   WR  DeVonta Smith          PHI vs IND $6,900 proj  19.9 1:00 
+   WR  Mike Evans             SF  vs LAR $6,300 proj  15.4 4:25 QUESTIONABLE
+   QB  Joe Milton III         PHI vs IND $5,400 proj  20.6 1:00 
+   WR  Konata Mumpfield       LAR vs SF  $4,500 proj   9.5 4:25 
+   TE  Tyler Warren           IND vs PHI $4,500 proj   9.2 1:00 
+   WR  Darius Cooper          PHI vs IND $3,800 proj   8.8 1:00 
+   DST Panthers               CAR vs NO  $3,100 proj   7.6 1:00 
+
+Angle table (best P>=target per QB): Fernando Mendoza 6.64% · Jared Goff 6.53% · Joe Milton III 6.46% · Bryce Young 5.97% · Anthony Richardson 5.56% · Jayden Daniels 5.31% · Cam Ward 4.72% · Brock Purdy 4.45% · Baker Mayfield 4.39% · Patrick Mahomes 4.30% · Justin Herbert 4.29% · Caleb Williams 4.26%
+VALIDATOR: PASS
+Questionable in pool (have a pivot): Isiah Pacheco, Tyrone Tracy Jr., Tank Bigsby, Mike Evans, Deebo Samuel Sr., Tank Dell, Chris Godwin Jr., Brock Bowers, Kyle Pitts Sr., Darren Waller
+1260 -> 1700 candidates
+f1 135s median top-3/15/150: [242.6 231.6 213.8]
+f2 307s median top-3/15/150: [241.9 231.1 213.3]
+f3 429s median top-3/15/150: [242.3 231.2 213.2]
+saved /tmp/claude-0/s/635137505604/scratchpad/npz/gout_v7.npz
+[v7] 186 players · 1700 candidates · places [3, 15, 150] weights [np.float64(120.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 359.5 · B 352.2 · C 249.4 · mean(B,C) 300.8
+start 1: A 293.1 · B 207.0 · C 359.8 · mean(B,C) 283.4
+start 2: A 291.8 · B 244.6 · C 135.3 · mean(B,C) 189.9
+start 3: A 297.5 · B 174.6 · C 386.3 · mean(B,C) 280.4
+start 4: A 226.7 · B 138.2 · C 67.1 · mean(B,C) 102.7
+start 5: A 264.1 · B 197.9 · C 159.5 · mean(B,C) 178.7
+start 6: A 280.0 · B 164.3 · C 98.3 · mean(B,C) 131.3
+start 7: A 329.4 · B 164.2 · C 180.0 · mean(B,C) 172.1
+start 8: A 272.6 · B 192.8 · C 274.8 · mean(B,C) 233.8
+start 9: A 243.4 · B 371.1 · C 242.7 · mean(B,C) 306.9
+start 10: A 287.0 · B 330.8 · C 189.6 · mean(B,C) 260.2
+start 11: A 272.2 · B 322.4 · C 144.8 · mean(B,C) 233.6
+start 12: A 255.3 · B 262.5 · C 320.2 · mean(B,C) 291.3
+start 13: A 219.1 · B 317.4 · C 194.2 · mean(B,C) 255.8
+start 14: A 342.2 · B 425.4 · C 363.7 · mean(B,C) 394.5
+start 15: A 293.7 · B 191.0 · C 277.7 · mean(B,C) 234.4
+
+PICK (best mean B,C): A 342.2 B 425.4 C 363.7
+TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard: A 284.3 B 346.2 C 306.0 · mean(B,C) 326.1 vs pick 394.5
+TEST Carnell Tate+Amon-Ra St. Brown: A 283.0 B 431.3 C 282.8 · mean(B,C) 357.1 vs pick 394.5
+
+L1 $49,900 proj 138.7 own 130% · top-3 10.13/10k · top-15 3.25/1k · top-150 1.49% · field dups [0, 0, 0]
+   QB   Spencer Rattler        NO $4,600  14.9 own  1.3% 1:00
+   RB   Chuba Hubbard          CAR $7,200  23.2 own 38.0% 1:00
+   RB   Zach Charbonnet        SEA $6,400  19.7 own 18.0% 4:25
+   WR   Chris Olave            NO $6,600  14.4 own  8.9% 1:00
+   WR   Tetairoa McMillan      CAR $6,100  15.6 own 20.3% 1:00
+   WR   Devaughn Vele          NO $4,300   8.5 own  2.0% 1:00
+   TE   Sam LaPorta            DET $4,700  11.3 own 23.0% 1:00
+   FLEX Blake Corum            LAR $6,800  19.0 own  3.7% 4:25
+   DST  Browns                 CLE $3,200  12.1 own 15.0% 1:00
+
+L2 $49,900 proj 141.6 own 92% · top-3 5.80/10k · top-15 2.34/1k · top-150 1.07% · field dups [0, 0, 0]
+   QB   Fernando Mendoza       LV $5,100  20.7 own 13.8% 4:05
+   RB   Kenneth Walker III     KC $8,200  25.4 own 10.0% 1:00
+   RB   Bucky Irving           TB $7,900  20.6 own  4.0% 1:00
+   WR   Emeka Egbuka           TB $5,200  12.6 own  9.0% 1:00
+   WR   Ladd McConkey          LAC $5,100  12.9 own 11.2% 4:05
+   WR   Quentin Johnston       LAC $3,600   6.5 own  1.0% 4:05
+   TE   Brock Bowers           LV $6,800  16.4 own 28.0% 4:05
+   FLEX Omarion Hampton        LAC $5,800  18.8 own  5.3% 4:05
+   DST  Giants                 NYG $2,200   7.8 own 10.1% 4:25
+
+L3 $50,000 proj 138.0 own 76% · top-3 5.33/10k · top-15 1.84/1k · top-150 0.91% · field dups [0, 0, 0]
+   QB   Jared Goff             DET $6,600  24.4 own 14.0% 1:00
+   RB   Kenneth Walker III     KC $8,200  25.4 own 10.0% 1:00
+   RB   Ashton Jeanty          LV $5,900  17.8 own  3.6% 4:05
+   WR   KC Concepcion          CLE $5,300  10.8 own  3.6% 1:00
+   WR   Denzel Boston          CLE $5,000  10.1 own  3.0% 1:00
+   WR   Ladd McConkey          LAC $5,100  12.9 own 11.2% 4:05
+   TE   Sam LaPorta            DET $4,700  11.3 own 23.0% 1:00
+   FLEX Blake Corum            LAR $6,800  19.0 own  3.7% 4:25
+   DST  Colts                  IND $2,400   6.3 own  4.2% 1:00
+exposure: Blake Corum 2/3, Kenneth Walker III 2/3, Ladd McConkey 2/3, Sam LaPorta 2/3
+VALIDATOR: PASS
+world N0 ready
+world N1 ready
+world N2 ready
+world N3 ready
+world N4 ready
+world N5 ready
+world N6 ready
+world N7 ready
+
+mean over 10 projection-noise worlds (± s.e.), worst:
+  PICK                                              260.3 ± 30.8 · worst 112.7 · Jared Goff / Fernando Mendoza / Spencer Rattler
+  TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard  219.7 ± 25.0 · worst 129.3 · Fernando Mendoza / Spencer Rattler / Shedeur Sanders
+  TEST Carnell Tate+Amon-Ra St. Brown               219.1 ± 28.3 · worst 101.0 · Fernando Mendoza / Spencer Rattler / Jared Goff
+  finalist4                                         218.6 ± 28.5 · worst  61.8 · Justin Herbert / Anthony Richardson / Jared Goff
+  finalist2                                         199.6 ± 26.8 · worst  67.9 · Joe Milton III / Jared Goff / Justin Herbert
+  finalist3                                         193.0 ± 24.4 · worst  75.1 · Joe Milton III / Baker Mayfield / Justin Herbert
+  finalist5                                         191.0 ± 32.7 · worst  39.8 · Brock Purdy / Jared Goff / Justin Herbert
+  finalist1                                         182.0 ± 32.3 · worst  77.1 · Spencer Rattler / Jared Goff / C.J. Stroud
+stress world: {'Shedeur Sanders': 1.15} (fat +0.15) — base = final set C
+  PICK                                          base  363.7 · stress  293.1
+  finalist1                                     base  242.7 · stress  217.8
+  finalist2                                     base  249.4 · stress  291.8
+  finalist3                                     base  320.2 · stress  257.0
+  finalist4                                     base  359.8 · stress  242.1
+  finalist5                                     base  386.3 · stress  262.2
+  TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard base  306.0 · stress  250.1
+  TEST Carnell Tate+Amon-Ra St. Brown           base  282.8 · stress  248.2
+stress world: {'Kenneth Walker III': 1.15} (fat +0.15) — base = final set C
+  PICK                                          base  363.7 · stress  368.4
+  finalist1                                     base  242.7 · stress  229.9
+  finalist2                                     base  249.4 · stress  347.7
+  finalist3                                     base  320.2 · stress  308.5
+  finalist4                                     base  359.8 · stress  303.0
+  finalist5                                     base  386.3 · stress  331.8
+  TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard base  306.0 · stress  294.9
+  TEST Carnell Tate+Amon-Ra St. Brown           base  282.8 · stress  293.1
+# Self-evaluation — lineups_FINAL.csv
+
+| Check | Result |
+|---|---|
+| validator | PASS |
+| injury_flags | [('Brock Bowers', 'QUESTIONABLE')] |
+| QBs | Jared Goff / Fernando Mendoza / Spencer Rattler |
+| DSTs | Colts / Giants / Browns |
+| exposure 2+ | {'Kenneth Walker III': 2, 'Ladd McConkey': 2, 'Sam LaPorta': 2, 'Blake Corum': 2} |
+| P(>=1 cashes) | 78.0% (cash line 148.9) |
+
+| L | $ | proj | top-3/10k | top-15/1k | top-150 % | cash % | dups |
+|---|---|---|---|---|---|---|---|
+| 1 | 50,000 | 138.0 | 5.33 | 1.84 | 0.91 | 39.7 | [0, 0, 0] |
+| 2 | 49,900 | 141.6 | 5.8 | 2.34 | 1.07 | 38.0 | [0, 0, 0] |
+| 3 | 49,900 | 138.7 | 10.13 | 3.25 | 1.49 | 49.3 | [0, 0, 0] |
+
+**Warnings:** questionable players rostered (have a pivot): ['Brock Bowers']
