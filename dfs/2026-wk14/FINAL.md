@@ -12,3 +12,19 @@ L1 Goff/Walker/Coleman/St. Brown/MHJ/Restrepo/Otton/Hampton/Seahawks · L2 Richa
 ## v6 check (injury-adjusted trenches + coverage), fresh worlds KG_SEED 31337 under the v6 model
 - v4 pair 205.2 (worst 137.1), top-3 11.71/10k  <- still FINAL
 - v5b 139.7 · v5 136.6 · v6 pick (Caleb/Daniels) 118.1
+
+---
+## SUNDAY FINAL (3 lineups, Sun 10:20 AM ET) — `lineups_FINAL_SUNDAY.csv`
+Inputs: Gibbs "unlikely" + Swift "not expected to play" (Schefter/Rapoport, ~8 AM), Vaki own 55, Monangai starter (16.0, own 28), FP-consensus ensemble (35%), site-sweep ownership (Hubbard 38, Tate 28, Charbonnet 18, Restrepo 12...), weather re-confirmed from ESPN game-day data.
+Engine v7 (gout fork, n=3) → regrade kept PICK over all 5 finalists (260 vs 219). qbslot test of 7 QBs in L3 → fresh-world head-to-heads (2 seeds):
+
+| Set (L1+L2 fixed, L3 varies) | seed 121326 | seed 777013 | sum |
+|---|---|---|---|
+| **Milton L3** | 331.4 | 189.1 | **520.5** |
+| Model L3 (Goff + CLE WRs) | 328.6 | 176.5 | 505.1 |
+| Goff L3 | 311.4 | 193.4 | 504.8 |
+| Young / Mahomes / Richardson L3 | 298 / 298 / 294 | — | — |
+| Kendall Sanders lineups as L3 | 258 / 247 | — | — |
+
+Scenario layer (kscen): L1 = CAR-NO script, L2 = late games / chalk busts / KC-CIN, Milton L3 = PHI-IND shootout → three distinct scripts (model L3 overlapped L2). Set has zero Vaki/Monangai/Gibbs/Swift exposure → unaffected by the DET/CHI inactives either way.
+Late swap: Bowers (Q) → if inactive at 2:35 PM ET, pivot within $6,800.
