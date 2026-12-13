@@ -1,0 +1,12 @@
+h2h_v4.csv               score  205.2 (worst 137.1) · P(any top-3) 11.71/10k · P(any top-15)  4.22/1k · unique lineups 2
+   L1: alone top-3  4.92/10k · mean pts 146.6
+   L2: alone top-3  6.97/10k · mean pts 142.8
+h2h_v6.csv               score  118.1 (worst  75.3) · P(any top-3)  6.71/10k · P(any top-15)  2.44/1k · unique lineups 2
+   L1: alone top-3  2.39/10k · mean pts 133.9
+   L2: alone top-3  4.32/10k · mean pts 137.2
+h2h_v5.csv               score  136.6 (worst  91.2) · P(any top-3)  7.63/10k · P(any top-15)  2.77/1k · unique lineups 2
+   L1: alone top-3  4.12/10k · mean pts 148.2
+   L2: alone top-3  3.51/10k · mean pts 140.8
+h2h_v5b.csv              score  139.7 (worst  95.2) · P(any top-3)  7.56/10k · P(any top-15)  3.15/1k · unique lineups 2
+   L1: alone top-3  3.50/10k · mean pts 138.0
+   L2: alone top-3  4.07/10k · mean pts 144.2
