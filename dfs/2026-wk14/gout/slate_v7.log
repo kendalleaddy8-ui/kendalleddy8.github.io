@@ -39,3 +39,7 @@ Questionable in pool (have a pivot): Isiah Pacheco, Tyrone Tracy Jr., Tank Bigsb
 1260 -> 1700 candidates
 f1 135s median top-3/15/150: [242.6 231.6 213.8]
 f2 307s median top-3/15/150: [241.9 231.1 213.3]
+f3 429s median top-3/15/150: [242.3 231.2 213.2]
+saved /tmp/claude-0/s/635137505604/scratchpad/npz/gout_v7.npz
+[v7] 186 players · 1700 candidates · places [3, 15, 150] weights [np.float64(120.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 359.5 · B 352.2 · C 249.4 · mean(B,C) 300.8
