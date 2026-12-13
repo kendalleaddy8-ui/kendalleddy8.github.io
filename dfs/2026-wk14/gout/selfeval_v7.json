@@ -1,0 +1,142 @@
+{
+ "lineups": 3,
+ "checks": {
+  "validator": "PASS",
+  "injury_flags": [
+   [
+    "Brock Bowers",
+    "QUESTIONABLE"
+   ]
+  ]
+ },
+ "warnings": [
+  "questionable players rostered (have a pivot): ['Brock Bowers']"
+ ],
+ "exposure": {
+  "Kenneth Walker III": 2,
+  "Ladd McConkey": 2,
+  "Sam LaPorta": 2,
+  "Blake Corum": 2
+ },
+ "qbs": [
+  "Jared Goff",
+  "Fernando Mendoza",
+  "Spencer Rattler"
+ ],
+ "dsts": [
+  "Colts",
+  "Giants",
+  "Browns"
+ ],
+ "cash": {
+  "per_lineup_pct": [
+   39.7,
+   38.0,
+   49.3
+  ],
+  "any_pct": 78.0,
+  "cash_line": 148.9,
+  "note": "synthetic field is softer than a real one: discount ~5-15 points"
+ },
+ "per_lineup": [
+  {
+   "lineup": 1,
+   "salary": 50000,
+   "proj": 138.0,
+   "own_sum": 76.0,
+   "top3_per10k": 5.33,
+   "top15_per1k": 1.84,
+   "top150_pct": 0.91,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Ashton Jeanty",
+    "Ladd McConkey",
+    "Blake Corum"
+   ],
+   "cash_pct": 39.7
+  },
+  {
+   "lineup": 2,
+   "salary": 49900,
+   "proj": 141.6,
+   "own_sum": 92.0,
+   "top3_per10k": 5.8,
+   "top15_per1k": 2.34,
+   "top150_pct": 1.07,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Fernando Mendoza",
+    "Ladd McConkey",
+    "Quentin Johnston",
+    "Brock Bowers",
+    "Omarion Hampton",
+    "Giants"
+   ],
+   "cash_pct": 38.0
+  },
+  {
+   "lineup": 3,
+   "salary": 49900,
+   "proj": 138.7,
+   "own_sum": 130.0,
+   "top3_per10k": 10.13,
+   "top15_per1k": 3.25,
+   "top150_pct": 1.49,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Zach Charbonnet",
+    "Blake Corum"
+   ],
+   "cash_pct": 49.3
+  }
+ ],
+ "portfolio_grade": {
+  "A": 342.2,
+  "B": 425.4,
+  "C": 363.7
+ },
+ "regrade": [
+  [
+   "PICK",
+   260.3,
+   112.7
+  ],
+  [
+   "TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard",
+   219.7,
+   129.3
+  ],
+  [
+   "TEST Carnell Tate+Amon-Ra St. Brown",
+   219.1,
+   101.0
+  ],
+  [
+   "finalist4",
+   218.6,
+   61.8
+  ],
+  [
+   "finalist2",
+   199.6,
+   67.9
+  ],
+  [
+   "finalist3",
+   193.0,
+   75.1
+  ]
+ ]
+}
