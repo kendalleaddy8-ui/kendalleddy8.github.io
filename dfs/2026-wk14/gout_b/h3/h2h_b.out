@@ -1,0 +1,20 @@
+set_milton.csv           score  213.1 (worst 112.5) · P(any top-3) 12.23/10k · P(any top-15)  4.24/1k · unique lineups 3
+   L1: alone top-3  1.42/10k · mean pts 135.5
+   L2: alone top-3  7.46/10k · mean pts 141.6
+   L3: alone top-3  3.35/10k · mean pts 135.9
+set_v7.csv               score  216.3 (worst 108.2) · P(any top-3) 12.52/10k · P(any top-15)  4.24/1k · unique lineups 3
+   L1: alone top-3  1.42/10k · mean pts 135.5
+   L2: alone top-3  7.46/10k · mean pts 141.6
+   L3: alone top-3  3.65/10k · mean pts 137.4
+set_goff.csv             score  202.3 (worst 115.9) · P(any top-3) 11.65/10k · P(any top-15)  4.03/1k · unique lineups 3
+   L1: alone top-3  1.42/10k · mean pts 135.5
+   L2: alone top-3  7.46/10k · mean pts 141.6
+   L3: alone top-3  2.77/10k · mean pts 139.2
+set_mahomes.csv          score  218.7 (worst 119.5) · P(any top-3) 12.65/10k · P(any top-15)  4.27/1k · unique lineups 3
+   L1: alone top-3  1.42/10k · mean pts 135.5
+   L2: alone top-3  7.46/10k · mean pts 141.6
+   L3: alone top-3  3.77/10k · mean pts 132.3
+set_burrow.csv           score  210.9 (worst  92.6) · P(any top-3) 12.25/10k · P(any top-15)  4.16/1k · unique lineups 3
+   L1: alone top-3  1.42/10k · mean pts 135.5
+   L2: alone top-3  7.46/10k · mean pts 141.6
+   L3: alone top-3  3.40/10k · mean pts 130.1
