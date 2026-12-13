@@ -9,3 +9,10 @@ Fresh-world grade (3 seeds x 4 Vegas scenarios, 43-lineup shortlist from 6 robus
 
 Estimated salaries: Kincaid, Knox, Bass, Bills DST, Kaleb Johnson, Lloyd, Packers DST.
 Jacobs is good to go (Pelissero). Reed is on IR. Rousseau is OUT.
+
+## Watson swap check (fresh seeds 21-23)
+Our build scored 8.21/10k, rank 2 of 44. Builds that add Watson:
+- Swap Allen for Watson (Golden, Love, Watson, Cook, Knox, Lloyd): 0.12, rank 44 (last).
+- Swap Cook for Watson (Golden, Love, Watson, Allen, Knox, Lloyd): 1.45, rank 31.
+- Best Golden-CPT build that includes Watson (Golden, Love, Watson, Jacobs, Kraft, Knox): 5.93, rank 3. It relies on the Packers winning.
+Decision: keep the build without Watson.

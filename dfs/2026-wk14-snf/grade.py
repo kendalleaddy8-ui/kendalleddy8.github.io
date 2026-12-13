@@ -7,6 +7,8 @@ seed = int(sys.argv[1]); P0 = pd.read_csv("pool.csv"); P = P0.copy(); ix = {n: i
 src = open("robust.py").read(); exec("SC = {" + src.split("SC = {")[1].split("fields =")[0])
 keys = set()
 for f in glob.glob("rb_*.csv"): keys |= set(pd.read_csv(f).nlargest(12, "p1").key)
+import os
+keys |= set(k for k in os.environ.get("XK","").split(";") if k)
 keys.add("Matthew Golden | Christian Watson, Josh Allen, Josh Jacobs, Keon Coleman, Ty Johnson")
 C = []
 for k in keys:
@@ -20,4 +22,4 @@ for k, ch in SC.items():
         r = win_prob(S, U, cnt, C); p1 += W[k] * r[0] / 3; pt += W[k] * r[1] / 3; sc[k] += r[0] / 3
 rows = [dict(key=P.Name[c] + " | " + ", ".join(sorted(P.Name[list(f)])), p1=p1[j] * 1e4, pt=pt[j] * 100,
              **{k: v[j] * 1e4 for k, v in sc.items()}) for j, (c, f) in enumerate(C)]
-pd.DataFrame(rows).sort_values("p1", ascending=False).to_csv(f"fg_{seed}.csv", index=False); print("done", seed, len(C))
+pd.DataFrame(rows).sort_values("p1", ascending=False).to_csv(os.environ.get("OUT","fg")+f"_{seed}.csv", index=False); print("done", seed, len(C))
