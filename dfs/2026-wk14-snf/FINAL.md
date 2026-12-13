@@ -16,3 +16,11 @@ Our build scored 8.21/10k, rank 2 of 44. Builds that add Watson:
 - Swap Cook for Watson (Golden, Love, Watson, Allen, Knox, Lloyd): 1.45, rank 31.
 - Best Golden-CPT build that includes Watson (Golden, Love, Watson, Jacobs, Kraft, Knox): 5.93, rank 3. It relies on the Packers winning.
 Decision: keep the build without Watson.
+
+## Jacobs active check (fresh seeds 31-33)
+The model already assumed Jacobs plays. Our build scored 7.97/10k, rank 4 of 48 and the best Golden-CPT build. Golden-CPT builds that add Jacobs:
+- With Kraft, Watson, Love, Knox: 4.32.
+- With Cook, Love, Kincaid, Knox: 2.80.
+- With Allen, Love and two punts: 0.2-1.05.
+- With Allen, Cook, Knox, Melton: 0.08.
+Decision: no change.
