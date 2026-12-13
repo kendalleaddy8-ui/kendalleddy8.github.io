@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Pace,PROE,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Bryce Young,Good,CAR,NO,QB,19.3,5900,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,18.64,27.02,25.5,3.3,QB,1
+Jahmyr Gibbs,Great,DET,TEN,RB,27.8,9700,-9.5,53.5,47.5,1:00,,,,,,QUESTIONABLE,29.02,43.53,31.5,16.0,RB,1
+Kenneth Walker III,Great,KC,CIN,RB,23.4,8200,-2.5,48.5,48.5,1:00,,,0.97,1.02,1.03,,25.4,38.1,25.5,10.0,RB,1
+Jalen Coker,Good,CAR,NO,WR,11.5,5100,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,11.44,18.87,25.5,6.0,WR,1
+Devaughn Vele,Average,NO,CAR,WR,8.7,4300,5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,8.47,13.98,20.0,2.2,WR,1
+Marvin Harrison Jr.,Great,HOU,WAS,WR,9.7,4000,-3.0,45.5,44.5,1:00,,,,,,,9.49,15.66,24.25,5.1,WR,1
+Cade Otton,Great,TB,BAL,TE,7.8,3200,2.5,43.5,48.5,1:00,,,,,,,7.09,11.35,20.5,5.0,TE,1
+Zach Charbonnet,Great,SEA,NYG,RB,18.5,6400,-9.5,39.5,45.5,4:25,,,0.97,1.02,1.03,,19.85,29.78,24.5,17.5,FLEX,1
+Browns,Great,CLE,ATL,DST,10.2,3200,-3.5,36.5,40.5,1:00,,,0.93,1.03,1.05,,12.05,24.09,20.0,15.0,DST,1
+Jared Goff,Great,DET,TEN,QB,22.5,6600,-9.5,53.5,47.5,1:00,,,,,,,24.62,35.69,31.5,14.0,QB,2
+Kenneth Walker III,Great,KC,CIN,RB,23.4,8200,-2.5,48.5,48.5,1:00,,,0.97,1.02,1.03,,25.4,38.1,25.5,10.0,RB,2
+Ashton Jeanty,Great,LV,LAC,RB,17.0,5900,-3.5,43.5,43.5,4:05,,,,,,,17.77,26.66,23.5,11.9,RB,2
+Ja'Marr Chase,Great,CIN,KC,WR,21.7,8300,2.5,48.5,48.5,1:00,,,0.97,1.02,1.03,,21.05,35.78,23.0,30.0,WR,2
+Jameson Williams,Good,DET,TEN,WR,14.3,6200,-9.5,53.5,47.5,1:00,,,,,,,14.8,24.42,31.5,14.3,WR,2
+Josh Downs,Good,KC,CIN,WR,11.3,4900,-2.5,48.5,48.5,1:00,,,0.97,1.02,1.03,,11.03,18.21,25.5,5.6,WR,2
+Tommy Tremble,Good,CAR,NO,TE,6.3,2900,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,5.44,8.71,25.5,1.7,TE,2
+Sam LaPorta,Great,DET,TEN,TE,11.4,4700,-9.5,53.5,47.5,1:00,,,,,,,11.22,17.96,31.5,22.9,FLEX,2
+Giants,Great,NYG,SEA,DST,6.8,2200,9.5,39.5,45.5,4:25,,,0.97,1.02,1.03,,7.76,15.51,15.0,10.1,DST,2

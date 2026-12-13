@@ -1,2 +1,29 @@
 == ../2026-wk14
   $ /usr/local/bin/python3 -u run_week.py /home/user/kendalleddy8.github.io/dfs/2026-wk14 --n 2 --target 200 --cands 900 --shared 4 --qbs Brock Purdy,Joe Burrow,Cal
+  $ /usr/local/bin/python3 -u hunch_cands.py /home/user/kendalleddy8.github.io/dfs/2026-wk14 --lock Shedeur Sanders+Kenneth Walker III --lock Chuba Hubbard+Kenneth 
+  $ /usr/local/bin/python3 -u fieldprep.py /home/user/kendalleddy8.github.io/dfs/2026-wk14 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk14_v6.npz
+  $ /usr/local/bin/python3 -u portfolio.py /home/user/kendalleddy8.github.io/dfs/2026-wk14 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk14_v6.npz --n 2 --tag 
+  $ /usr/local/bin/python3 -u regrade.py /home/user/kendalleddy8.github.io/dfs/2026-wk14 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk14_v6.npz v6
+  $ /usr/local/bin/python3 -u stress.py /home/user/kendalleddy8.github.io/dfs/2026-wk14 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk14_v6.npz v6 --boost Shed
+  $ /usr/local/bin/python3 -u stress.py /home/user/kendalleddy8.github.io/dfs/2026-wk14 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk14_v6.npz v6 --boost Kenn
+  FINAL = finalist1 (6-world mean 141.9, worst 62.4)
+  $ /usr/local/bin/python3 -u selfeval.py /home/user/kendalleddy8.github.io/dfs/2026-wk14 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk14_v6.npz lineups_FINAL
+# Self-evaluation — lineups_FINAL.csv
+
+| Check | Result |
+|---|---|
+| validator | PASS |
+| injury_flags | [('Jahmyr Gibbs', 'QUESTIONABLE')] |
+| QBs | Caleb Williams / Jayden Daniels |
+| DSTs | Browns / Giants |
+| exposure 2+ | {'Jahmyr Gibbs': 2, 'Kenneth Walker III': 2} |
+| P(>=1 cashes) | 58.1% (cash line 146.6) |
+
+| L | $ | proj | top-3/10k | top-15/1k | top-150 % | cash % | dups |
+|---|---|---|---|---|---|---|---|
+| 1 | 50,000 | 138.1 | 5.47 | 2.21 | 1.25 | 44.4 | [0, 0, 0] |
+| 2 | 49,900 | 137.2 | 4.67 | 1.59 | 0.91 | 39.3 | [0, 0, 0] |
+
+**Warnings:** questionable players rostered (have a pivot): ['Jahmyr Gibbs']
+== fork ../2026-wk14/gout
+  $ /usr/local/bin/python3 -u run_week.py /home/user/kendalleddy8.github.io/dfs/2026-wk14/gout --n 2 --target 200 --cands 900 --shared 4 --qbs Brock Purdy,Joe Burro

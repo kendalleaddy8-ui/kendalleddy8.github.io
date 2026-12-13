@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Pace,PROE,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Caleb Williams,Average,CHI,MIA,QB,20.5,6800,-16.5,39.5,46.5,1:00,,,0.9,1.03,1.06,,18.87,28.31,28.0,2.2,QB,1
+Jahmyr Gibbs,Great,DET,TEN,RB,27.8,9700,-9.5,53.5,47.5,1:00,,,,,,QUESTIONABLE,29.02,43.53,31.5,16.0,RB,1
+Kenneth Walker III,Great,KC,CIN,RB,23.4,8200,-2.5,48.5,48.5,1:00,,,0.97,1.02,1.03,,25.4,38.1,25.5,10.0,RB,1
+Rome Odunze,Good,CHI,MIA,WR,13.3,5700,-16.5,39.5,46.5,1:00,,,0.9,1.03,1.06,,11.93,19.69,28.0,5.3,WR,1
+Laquon Treadwell,Average,IND,PHI,WR,6.5,3500,3.0,42.5,46.5,1:00,,,,,,,6.6,10.89,19.75,1.4,WR,1
+Marvin Harrison Jr.,Great,HOU,WAS,WR,9.7,4000,-3.0,45.5,44.5,1:00,,,,,,,9.49,15.66,24.25,5.1,WR,1
+Stephen Carlson,Great,CHI,MIA,TE,5.9,2500,-16.5,39.5,46.5,1:00,,,0.9,1.03,1.06,,4.86,7.77,28.0,1.6,TE,1
+Zach Charbonnet,Great,SEA,NYG,RB,18.5,6400,-9.5,39.5,45.5,4:25,,,0.97,1.02,1.03,,19.85,29.78,24.5,17.5,FLEX,1
+Browns,Great,CLE,ATL,DST,10.2,3200,-3.5,36.5,40.5,1:00,,,0.93,1.03,1.05,,12.05,24.09,20.0,15.0,DST,1
+Jayden Daniels,Average,WAS,HOU,QB,19.2,6300,3.0,45.5,44.5,1:00,,,,,,,19.48,29.22,21.25,3.7,QB,2
+Kenneth Walker III,Great,KC,CIN,RB,23.4,8200,-2.5,48.5,48.5,1:00,,,0.97,1.02,1.03,,25.4,38.1,25.5,10.0,RB,2
+Chuba Hubbard,Great,CAR,NO,RB,23.9,7200,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,23.56,35.34,25.5,30.0,RB,2
+Nico Collins,Average,HOU,WAS,WR,14.7,7000,-3.0,45.5,44.5,1:00,,,,,,,13.96,23.04,24.25,6.7,WR,2
+Dyami Brown,Average,WAS,HOU,WR,7.0,3300,3.0,45.5,44.5,1:00,,,,,,,6.85,11.31,21.25,1.9,WR,2
+Van Jefferson,Average,WAS,HOU,WR,5.9,3100,3.0,45.5,44.5,1:00,,,,,,,5.78,9.53,21.25,1.1,WR,2
+Tommy Tremble,Good,CAR,NO,TE,6.3,2900,-5.5,45.5,43.5,1:00,,,0.98,1.01,1.02,,5.44,8.71,25.5,1.7,TE,2
+Jahmyr Gibbs,Great,DET,TEN,RB,27.8,9700,-9.5,53.5,47.5,1:00,,,,,,QUESTIONABLE,29.02,43.53,31.5,16.0,FLEX,2
+Giants,Great,NYG,SEA,DST,6.8,2200,9.5,39.5,45.5,4:25,,,0.97,1.02,1.03,,7.76,15.51,15.0,10.1,DST,2

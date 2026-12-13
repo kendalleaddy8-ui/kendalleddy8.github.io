@@ -1,0 +1,49 @@
+[v6] 187 players · 1418 candidates · places [3, 15, 150] weights [np.float64(120.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 181.1 · B 68.1 · C 180.1 · mean(B,C) 124.1
+start 1: A 106.3 · B 30.5 · C 114.1 · mean(B,C) 72.3
+start 2: A 124.9 · B 40.3 · C 157.0 · mean(B,C) 98.7
+start 3: A 106.5 · B 66.4 · C 68.3 · mean(B,C) 67.4
+start 4: A 149.1 · B 122.5 · C 85.7 · mean(B,C) 104.1
+start 5: A 138.5 · B 33.1 · C 67.6 · mean(B,C) 50.4
+start 6: A 136.6 · B 76.2 · C 116.2 · mean(B,C) 96.2
+start 7: A 153.0 · B 109.8 · C 247.9 · mean(B,C) 178.9
+start 8: A 133.4 · B 64.8 · C 137.1 · mean(B,C) 100.9
+start 9: A 101.2 · B 81.1 · C 66.7 · mean(B,C) 73.9
+start 10: A 130.4 · B 7.5 · C 87.6 · mean(B,C) 47.6
+start 11: A 123.2 · B 115.6 · C 130.1 · mean(B,C) 122.9
+start 12: A 174.1 · B 44.8 · C 120.7 · mean(B,C) 82.8
+start 13: A 139.7 · B 104.9 · C 142.9 · mean(B,C) 123.9
+start 14: A 118.0 · B 23.4 · C 123.8 · mean(B,C) 73.6
+start 15: A 140.8 · B 35.1 · C 140.1 · mean(B,C) 87.6
+start 16: A 136.6 · B 38.8 · C 127.8 · mean(B,C) 83.3
+start 17: A 134.1 · B 103.8 · C 132.6 · mean(B,C) 118.2
+start 18: A 111.6 · B 43.5 · C 93.5 · mean(B,C) 68.5
+start 19: A 158.5 · B 70.8 · C 155.5 · mean(B,C) 113.1
+
+PICK (best mean B,C): A 153.0 B 109.8 C 247.9
+TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard: A 129.6 B 108.5 C 186.0 · mean(B,C) 147.3 vs pick 178.9
+TEST Carnell Tate+Amon-Ra St. Brown: A 148.5 B 105.4 C 207.4 · mean(B,C) 156.4 vs pick 178.9
+
+L1 $50,000 proj 141.5 own 80% · top-3 9.93/10k · top-15 3.33/1k · top-150 1.68% · field dups [0, 0, 0]
+   QB   Bryce Young            CAR $5,900  18.6 own  3.3% 1:00
+   RB   Jahmyr Gibbs           DET $9,700  29.0 own 16.0% 1:00
+   RB   Kenneth Walker III     KC $8,200  25.4 own 10.0% 1:00
+   WR   Jalen Coker            CAR $5,100  11.4 own  6.0% 1:00
+   WR   Devaughn Vele          NO $4,300   8.5 own  2.2% 1:00
+   WR   Marvin Harrison Jr.    HOU $4,000   9.5 own  5.1% 1:00
+   TE   Cade Otton             TB $3,200   7.1 own  5.0% 1:00
+   FLEX Zach Charbonnet        SEA $6,400  19.9 own 17.5% 4:25
+   DST  Browns                 CLE $3,200  12.1 own 15.0% 1:00
+
+L2 $49,900 proj 139.1 own 120% · top-3 4.33/10k · top-15 1.70/1k · top-150 0.98% · field dups [0, 0, 0]
+   QB   Jared Goff             DET $6,600  24.6 own 14.0% 1:00
+   RB   Kenneth Walker III     KC $8,200  25.4 own 10.0% 1:00
+   RB   Ashton Jeanty          LV $5,900  17.8 own 11.9% 4:05
+   WR   Ja'Marr Chase          CIN $8,300  21.1 own 30.0% 1:00
+   WR   Jameson Williams       DET $6,200  14.8 own 14.3% 1:00
+   WR   Josh Downs             KC $4,900  11.0 own  5.6% 1:00
+   TE   Tommy Tremble          CAR $2,900   5.4 own  1.7% 1:00
+   FLEX Sam LaPorta            DET $4,700  11.2 own 22.9% 1:00
+   DST  Giants                 NYG $2,200   7.8 own 10.1% 4:25
+exposure: Kenneth Walker III 2/2
+VALIDATOR: PASS

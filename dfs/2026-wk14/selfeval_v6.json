@@ -1,0 +1,111 @@
+{
+ "lineups": 2,
+ "checks": {
+  "validator": "PASS",
+  "injury_flags": [
+   [
+    "Jahmyr Gibbs",
+    "QUESTIONABLE"
+   ]
+  ]
+ },
+ "warnings": [
+  "questionable players rostered (have a pivot): ['Jahmyr Gibbs']"
+ ],
+ "exposure": {
+  "Jahmyr Gibbs": 2,
+  "Kenneth Walker III": 2
+ },
+ "qbs": [
+  "Caleb Williams",
+  "Jayden Daniels"
+ ],
+ "dsts": [
+  "Browns",
+  "Giants"
+ ],
+ "cash": {
+  "per_lineup_pct": [
+   44.4,
+   39.3
+  ],
+  "any_pct": 58.1,
+  "cash_line": 146.6,
+  "note": "synthetic field is softer than a real one: discount ~5-15 points"
+ },
+ "per_lineup": [
+  {
+   "lineup": 1,
+   "salary": 50000,
+   "proj": 138.1,
+   "own_sum": 74.0,
+   "top3_per10k": 5.47,
+   "top15_per1k": 2.21,
+   "top150_pct": 1.25,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Zach Charbonnet"
+   ],
+   "cash_pct": 44.4
+  },
+  {
+   "lineup": 2,
+   "salary": 49900,
+   "proj": 137.2,
+   "own_sum": 81.0,
+   "top3_per10k": 4.67,
+   "top15_per1k": 1.59,
+   "top150_pct": 0.91,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Giants"
+   ],
+   "cash_pct": 39.3
+  }
+ ],
+ "portfolio_grade": {
+  "A": 181.1,
+  "B": 68.1,
+  "C": 180.1
+ },
+ "regrade": [
+  [
+   "finalist1",
+   141.9,
+   62.4
+  ],
+  [
+   "PICK",
+   131.2,
+   29.1
+  ],
+  [
+   "finalist3",
+   130.6,
+   44.4
+  ],
+  [
+   "finalist2",
+   126.8,
+   55.3
+  ],
+  [
+   "TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard",
+   117.5,
+   23.9
+  ],
+  [
+   "finalist5",
+   116.0,
+   33.9
+  ]
+ ]
+}
