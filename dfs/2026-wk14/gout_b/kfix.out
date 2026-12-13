@@ -1,0 +1,21 @@
+AS-IS  A 82.6 B 94.4 C 70.5 · mean(B,C) 82.4
+
+BEST 3 SWAPS: A 112.5 B 118.7 C 56.3 · mean(B,C) 87.5
+  L1: OUT Chuba Hubbard, Mitchell Evans -> IN Jonah Coleman, Eli Stowers · $49,800
+  L2: OUT Chuba Hubbard -> IN Blake Corum · $49,600
+  L3: no change · $50,000
+
+Patrick Mahomes in L1 (+3 swaps): A 181.9 B 178.9 C 48.5 · mean(B,C) 113.7
+  L1: OUT Chuba Hubbard, DeVonta Smith, Mitchell Evans -> IN Omarion Hampton, Jonathan Taylor, Darius Cooper · $50,000
+  L2: no change · $50,000
+  L3: no change · $50,000
+
+Patrick Mahomes in L2 (+3 swaps): A 133.6 B 111.8 C 155.4 · mean(B,C) 133.6
+  L1: no change · $50,000
+  L2: OUT Amon-Ra St. Brown, Mitchell Evans -> IN Bucky Irving, Quentin Johnston · $50,000
+  L3: no change · $50,000
+
+Patrick Mahomes in L3 (+3 swaps): A 120.6 B 238.2 C 47.9 · mean(B,C) 143.0
+  L1: no change · $50,000
+  L2: OUT Chuba Hubbard -> IN Blake Corum · $49,600
+  L3: OUT Kyle Monangai, Sione Vaki -> IN Omarion Hampton, Jaylen Wright · $49,900

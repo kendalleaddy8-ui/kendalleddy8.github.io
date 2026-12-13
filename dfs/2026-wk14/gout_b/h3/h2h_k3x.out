@@ -1,0 +1,4 @@
+set_kendall3x.csv        score   43.5 (worst  14.0) · P(any top-3)  2.02/10k · P(any top-15)  1.02/1k · unique lineups 3
+   L1: alone top-3  0.75/10k · mean pts 129.8
+   L2: alone top-3  0.31/10k · mean pts 136.7
+   L3: alone top-3  0.96/10k · mean pts 138.9
