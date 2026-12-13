@@ -1,10 +1,12 @@
 """Fresh-world grade of a shortlist of lineups (union of each seed's top 12 + Kendall's) on unperturbed pool.
 python3 grade.py <seed>"""
-import sys, glob, numpy as np, pandas as pd; sys.path.insert(0, "../engine")
+import sys, glob, os, numpy as np, pandas as pd; sys.path.insert(0, "../engine")
 import sim; sim.QBRUN = set()
 from sim import simulate; from field import sample_field, win_prob
-seed = int(sys.argv[1]); P0 = pd.read_csv("pool.csv"); P = P0.copy(); ix = {n: i for i, n in enumerate(P.Name)}
+seed = int(sys.argv[1]); P0 = pd.read_csv(os.environ.get("POOL", "pool.csv")); P = P0.copy(); ix = {n: i for i, n in enumerate(P.Name)}
 src = open("robust.py").read(); exec("SC = {" + src.split("SC = {")[1].split("fields =")[0])
+import json
+W = json.loads(os.environ["WJ"]) if os.environ.get("WJ") else W
 keys = set()
 for f in glob.glob("rb_*.csv"): keys |= set(pd.read_csv(f).nlargest(12, "p1").key)
 import os

@@ -24,3 +24,16 @@ The model already assumed Jacobs plays. Our build scored 7.97/10k, rank 4 of 48 
 - With Allen, Love and two punts: 0.2-1.05.
 - With Allen, Cook, Knox, Melton: 0.08.
 Decision: no change.
+
+## Robustness check ("are we sure")
+Fresh-world grades for our build (CPT Golden, Love, Allen, Cook, Knox, Lloyd):
+
+| Test | Our score (wins/10k) | Our rank | Leader |
+|---|---|---|---|
+| Original grade (seeds 11-13) | 8.05 | 2 | Packers DST CPT, 8.18 |
+| Watson check (seeds 21-23) | 8.21 | 2 | Packers DST CPT, 11.79 |
+| Jacobs check (seeds 31-33) | 7.97 | 4 | Packers DST CPT, 10.52 |
+| DST CPT own 3.5% instead of 1% | 10.28 | 1 | Ours (next best 6.17) |
+| GB-upset weight 0.20 -> 0.12 | 10.04 | 2 | Bills DST CPT, 10.62 |
+
+The DST captains lead only under specific assumptions: about 1% captain ownership, or a particular game script. Ours is the only build in the top 4 of every test.
