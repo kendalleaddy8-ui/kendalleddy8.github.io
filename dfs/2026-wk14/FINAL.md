@@ -37,3 +37,8 @@ Field model had Chase/D.Smith at the 30% cap, Bowers 28, LaPorta 23; site consen
 | Model L3 | 216.3 | 158.7 | 375.0 |
 | Mahomes | 218.7 | 148.1 | 366.8 |
 Milton L3 confirmed. `lineups_FINAL_SUNDAY.csv` unchanged.
+
+### Pre-lock (11:59 AM ET)
+Inactives: Gibbs OUT, Swift OUT, Godwin OUT (Egbuka up, L2/L3), Waller OUT; all FINAL_SUNDAY players active; Bowers expected (late swap → Michael Mayer).
+Kendall singles (seed 8675309): his Mahomes lineup 25.0 (top-3 1.33/10k) > suggested Mahomes 17.9 > his Richardson/Monangai/Vaki 11.1. Ours alone: L3 5.23, L2 4.25, L1 2.71 /10k.
+Advice: play our three; if Mahomes wanted, his Mahomes lineup replaces L1 (Rattler).

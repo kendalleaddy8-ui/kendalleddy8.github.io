@@ -1,0 +1,6 @@
+single_kC_old.csv        score   11.1 (worst   4.5) · P(any top-3)  0.47/10k · P(any top-15)  0.26/1k · unique lineups 1
+   L1: alone top-3  0.47/10k · mean pts 137.8
+single_kM_his.csv        score   25.0 (worst  16.9) · P(any top-3)  1.33/10k · P(any top-15)  0.52/1k · unique lineups 1
+   L1: alone top-3  1.33/10k · mean pts 132.8
+single_kM_ours.csv       score   17.9 (worst  12.5) · P(any top-3)  0.83/10k · P(any top-15)  0.44/1k · unique lineups 1
+   L1: alone top-3  0.83/10k · mean pts 127.5
