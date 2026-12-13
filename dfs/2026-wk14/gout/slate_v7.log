@@ -102,3 +102,34 @@ world N1 ready
 world N2 ready
 world N3 ready
 world N4 ready
+world N5 ready
+world N6 ready
+world N7 ready
+
+mean over 10 projection-noise worlds (± s.e.), worst:
+  PICK                                              260.3 ± 30.8 · worst 112.7 · Jared Goff / Fernando Mendoza / Spencer Rattler
+  TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard  219.7 ± 25.0 · worst 129.3 · Fernando Mendoza / Spencer Rattler / Shedeur Sanders
+  TEST Carnell Tate+Amon-Ra St. Brown               219.1 ± 28.3 · worst 101.0 · Fernando Mendoza / Spencer Rattler / Jared Goff
+  finalist4                                         218.6 ± 28.5 · worst  61.8 · Justin Herbert / Anthony Richardson / Jared Goff
+  finalist2                                         199.6 ± 26.8 · worst  67.9 · Joe Milton III / Jared Goff / Justin Herbert
+  finalist3                                         193.0 ± 24.4 · worst  75.1 · Joe Milton III / Baker Mayfield / Justin Herbert
+  finalist5                                         191.0 ± 32.7 · worst  39.8 · Brock Purdy / Jared Goff / Justin Herbert
+  finalist1                                         182.0 ± 32.3 · worst  77.1 · Spencer Rattler / Jared Goff / C.J. Stroud
+stress world: {'Shedeur Sanders': 1.15} (fat +0.15) — base = final set C
+  PICK                                          base  363.7 · stress  293.1
+  finalist1                                     base  242.7 · stress  217.8
+  finalist2                                     base  249.4 · stress  291.8
+  finalist3                                     base  320.2 · stress  257.0
+  finalist4                                     base  359.8 · stress  242.1
+  finalist5                                     base  386.3 · stress  262.2
+  TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard base  306.0 · stress  250.1
+  TEST Carnell Tate+Amon-Ra St. Brown           base  282.8 · stress  248.2
+stress world: {'Kenneth Walker III': 1.15} (fat +0.15) — base = final set C
+  PICK                                          base  363.7 · stress  368.4
+  finalist1                                     base  242.7 · stress  229.9
+  finalist2                                     base  249.4 · stress  347.7
+  finalist3                                     base  320.2 · stress  308.5
+  finalist4                                     base  359.8 · stress  303.0
+  finalist5                                     base  386.3 · stress  331.8
+  TEST Shedeur Sanders+Kenneth Walker III+Chuba Hubbard base  306.0 · stress  294.9
+  TEST Carnell Tate+Amon-Ra St. Brown           base  282.8 · stress  293.1
