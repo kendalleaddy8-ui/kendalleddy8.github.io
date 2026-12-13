@@ -26,3 +26,12 @@ Angle table (best P>=target per QB): Jared Goff 7.12% · Justin Herbert 6.89% ·
 VALIDATOR: PASS
 Questionable in pool (have a pivot): D'Andre Swift, Isiah Pacheco, Tyrone Tracy Jr., Tank Bigsby, Mike Evans, Deebo Samuel Sr., Tank Dell, Chris Godwin Jr., Brock Bowers, Kyle Pitts Sr., Darren Waller
 1258 -> 1418 candidates
+f1 123s median top-3/15/150: [244.2 233.  215. ]
+f2 237s median top-3/15/150: [244.  232.8 214.8]
+f3 352s median top-3/15/150: [244.1 233.2 215.2]
+saved /tmp/claude-0/s/635137505604/scratchpad/npz/gout_v6.npz
+[v6] 187 players · 1418 candidates · places [3, 15, 150] weights [np.float64(120.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 142.6 · B 137.4 · C 97.6 · mean(B,C) 117.5
+start 1: A 136.6 · B 209.8 · C 139.3 · mean(B,C) 174.5
+start 2: A 140.8 · B 145.3 · C 132.2 · mean(B,C) 138.7
+start 3: A 131.9 · B 104.4 · C 98.5 · mean(B,C) 101.5
