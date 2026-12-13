@@ -1,29 +1,29 @@
 Name,Base,Mult,Own,Status,Tag,Note
-Brock Purdy,,1.015,,,,Clay matchup Good
-Jared Goff,,1.03,14.0,,,Clay matchup Great
-Bryce Young,,1.015,,,,Clay matchup Good
+Brock Purdy,,1.0079,,,,Clay matchup Good; FP ensemble x0.993
+Jared Goff,,1.0207,14.0,,,Clay matchup Great; FP ensemble x0.991
+Bryce Young,,1.0221,,,,Clay matchup Good; FP ensemble x1.007
 Sam Darnold,,0.97,,,,Clay matchup Poor
 Matthew Stafford,,0.97,,,,Clay matchup Poor
 Joe Milton III,,1.03,,,rushQB,rushing QB
 Anthony Richardson,,1.0609,,,rushQB,rushing QB; PHI secondary depleted
 Shedeur Sanders,,1.015,12.0,,rushQB,Clay Good; 11 rushes/75 yds last week
 J.J. McCarthy,,0.985,,,,Clay matchup Shaky
-Fernando Mendoza,,1.03,,,rushQB,rushing QB
+Fernando Mendoza,,1.0228,,,rushQB,rushing QB; FP ensemble x0.993
 Geno Smith,,0.985,,,,Clay matchup Shaky
 Jacoby Brissett,,0.97,,,,Clay matchup Poor
 Andy Dalton,,0.97,,,,Clay matchup Poor
 Kyle McCord,,0.985,,,,Clay matchup Shaky
 Jahmyr Gibbs,,0.959136,,OUT,,"Clay Great; low-ankle sprain, Q game-day (no restrictions if active) -4%; Pacheco activated Sat (insurance signal)"
-Kenneth Walker III,,1.03,10.0,,,Clay matchup Great
-Bucky Irving,,1.015,,,,Clay matchup Good
-Bijan Robinson,,1.015,,,,Clay matchup Good
-Chuba Hubbard,,1.03,30.0,,,Clay matchup Great
-Jonathan Taylor,,1.015,,,,Clay matchup Good
+Kenneth Walker III,,1.0321,10.0,,,Clay matchup Great; FP ensemble x1.002
+Bucky Irving,,0.9795,,,,Clay matchup Good; FP ensemble x0.965
+Bijan Robinson,,1.0657,,,,Clay matchup Good; FP ensemble x1.05
+Chuba Hubbard,,1.0156,30.0,,,Clay matchup Great; FP ensemble x0.986
+Jonathan Taylor,,1.0272,,,,Clay matchup Good; FP ensemble x1.012
 Jonah Coleman,,1.015,,,,Clay matchup Good
 Blake Corum,,1.015,,,,Clay matchup Good
-Tony Pollard,,1.015,18.0,,,Clay matchup Good
+Tony Pollard,,1.013,18.0,,,Clay matchup Good; FP ensemble x0.998
 Derrick Henry,,1.015,,,,Clay matchup Good
-Zach Charbonnet,,1.03,,,,Clay matchup Great
+Zach Charbonnet,,1.0228,,,,Clay matchup Great; FP ensemble x0.993
 Cam Skattebo,,0.985,,,,Clay matchup Shaky
 Ashton Jeanty,,1.0609,,,,Clay matchup Great; LAC LB Henley OUT (TE/RB coverage)
 Omarion Hampton,,1.03,,,,Clay matchup Great
@@ -41,13 +41,13 @@ Kaelon Black,,1.0047,,,,Clay matchup Shaky; LAR LB Speights OUT
 Jaylen Wright,,1.015,,,,Clay matchup Good
 DJ Giddens,,0.985,,,,Clay matchup Shaky
 Rachaad White,,0.97,,,,Clay matchup Poor
-Amon-Ra St. Brown,,1.03,24.0,,,Clay matchup Great
-Ja'Marr Chase,,1.03,,,,Clay matchup Great
-Zay Flowers,,1.01455,,,,Clay matchup Shaky; TB S Winfield OUT
+Amon-Ra St. Brown,,1.0197,24.0,,,Clay matchup Great; FP ensemble x0.99
+Ja'Marr Chase,,0.9806,,,,Clay matchup Great; FP ensemble x0.952
+Zay Flowers,,1.0399,,,,Clay matchup Shaky; TB S Winfield OUT; FP ensemble x1.025
 Tee Higgins,,0.97,,,,Clay matchup Poor
 Malik Nabers,,0.985,,,,Clay matchup Shaky
-DeVonta Smith,,1.03,,,,Clay matchup Great
-Carnell Tate,,1.03,22.0,,,Clay matchup Great
+DeVonta Smith,,1.0197,,,,Clay matchup Great; FP ensemble x0.99
+Carnell Tate,,1.03,22.0,,,Clay matchup Great; FP ensemble x1.0
 Mike Evans,,1.03,,,,Clay matchup Great
 Jameson Williams,,1.015,,,,Clay matchup Good
 Tetairoa McMillan,,1.0609,,,,Clay matchup Great; NO CB Emerson OUT
@@ -79,9 +79,9 @@ Darnell Mooney,,0.97,,,,Clay matchup Poor
 Kalif Raymond,,1.015,,,,Clay matchup Good
 Jerry Jeudy,,0.985,,,,Clay matchup Shaky
 Jalen Nailor,,0.985,,,,Clay matchup Shaky
-Brock Bowers,,1.0609,,,,Clay matchup Great; LAC LB Henley OUT (TE/RB coverage)
-Isaiah Likely,,0.985,,,,Clay matchup Shaky
-Sam LaPorta,,1.03,,,,Clay matchup Great
+Brock Bowers,,1.0577,,,,Clay matchup Great; LAC LB Henley OUT (TE/RB coverage); FP ensemble x0.997
+Isaiah Likely,,0.9653,,,,Clay matchup Shaky; FP ensemble x0.98
+Sam LaPorta,,1.0331,,,,Clay matchup Great; FP ensemble x1.003
 Tyler Higbee,,0.97,,,,Clay matchup Poor
 Kyle Pitts Sr.,,0.985,,,,Clay matchup Shaky
 Mark Andrews,,0.9991,,,,Clay matchup Poor; TB S Winfield OUT
@@ -113,16 +113,26 @@ Saints,,1.015,,,,Clay matchup Good
 Chargers,,1.015,,,,Clay matchup Good
 Giants,,1.03,,,,Clay matchup Great
 Titans,,0.97,,,,Clay matchup Poor
-Jayden Daniels,,,,,rushQB,rushing QB
-Caleb Williams,,,,,rushQB,rushing QB
+Jayden Daniels,,0.999,,,rushQB,rushing QB; FP ensemble x0.999
+Caleb Williams,,1.015,,,rushQB,rushing QB; FP ensemble x1.015
 Seahawks,,1.02,,,,"vs J.J. McCarthy, SEA -9.5"
-Sione Vaki,14.5,1.0,38.0,,,lead back if Gibbs OUT
-Isiah Pacheco,8.0,1.0,,,,activated if Gibbs OUT
+Sione Vaki,14.5,1.0,48.0,,,lead back if Gibbs OUT; own 48 after Rapoport/Schefter 'unlikely' (Sun AM)
+Isiah Pacheco,8.0,1.0,10.0,,,activated if Gibbs OUT
 Laquon Treadwell,,1.05,,,,"PHI CBs Woolen+J.Jones OUT, LB Trotter OUT"
 Anthony Gould,,1.05,,,,"PHI CBs Woolen+J.Jones OUT, LB Trotter OUT"
-Tyler Warren,,1.0815000000000001,,,,"PHI CBs Woolen+J.Jones OUT, LB Trotter OUT; IND TE Mallory OUT, Ogletree Q: TE share"
+Tyler Warren,,1.1269,,,,"PHI CBs Woolen+J.Jones OUT, LB Trotter OUT; IND TE Mallory OUT, Ogletree Q: TE share; FP ensemble x1.042"
 Mitchell Evans,,1.03,,,,NO CB Emerson OUT
 Michael Mayer,,1.03,,,,LAC LB Henley OUT (TE/RB coverage)
-Christian McCaffrey,,1.02,,,,LAR LB Speights OUT
-George Kittle,,1.02,,,,LAR LB Speights OUT
+Christian McCaffrey,,1.0577,,,,LAR LB Speights OUT; FP ensemble x1.037
+George Kittle,,1.0088,,,,LAR LB Speights OUT; FP ensemble x0.989
 Saquon Barkley,,0.95,,,,Bigsby activated: committee risk
+Patrick Mahomes,,1.038,,,,FP ensemble x1.038
+Joe Burrow,,1.01,,,,FP ensemble x1.01
+C.J. Stroud,,1.0,,,,FP ensemble x1.0
+Jaxon Smith-Njigba,,1.006,,,,FP ensemble x1.006
+Nico Collins,,1.031,,,,FP ensemble x1.031
+Travis Kelce,,1.016,,,,FP ensemble x1.016
+Harold Fannin Jr.,,0.974,,,,FP ensemble x0.974
+Chig Okonkwo,,1.022,,,,FP ensemble x1.022
+D'Andre Swift,,,,OUT,,Schefter/Rapoport Sun AM: not expected to play (knee)
+Kyle Monangai,16.0,1.0,28.0,,,starter with Swift out; CHI -16.5; 4.7 ypc

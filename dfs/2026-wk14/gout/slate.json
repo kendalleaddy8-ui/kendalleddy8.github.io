@@ -1,9 +1,9 @@
 {
  "n": 2,
- "tag": "v6",
+ "tag": "v7",
  "cands": 900,
  "shared": 4,
- "starts": 20,
+ "starts": 16,
  "min_base": 3.5,
  "qbs": [
   "Brock Purdy",
@@ -36,7 +36,13 @@
   "Chuba Hubbard+Kenneth Walker III",
   "Jared Goff+Amon-Ra St. Brown+Carnell Tate",
   "Shedeur Sanders+Carnell Tate+Amon-Ra St. Brown",
-  "Shedeur Sanders+Chuba Hubbard+Kenneth Walker III+Xavier Restrepo+Amon-Ra St. Brown+Carnell Tate+Gunnar Helm+Saquon Barkley+Giants"
+  "Shedeur Sanders+Chuba Hubbard+Kenneth Walker III+Xavier Restrepo+Amon-Ra St. Brown+Carnell Tate+Gunnar Helm+Saquon Barkley+Giants",
+  "Jared Goff+Sione Vaki+Amon-Ra St. Brown",
+  "Sione Vaki+Kenneth Walker III+Chuba Hubbard",
+  "Isiah Pacheco+Jared Goff",
+  "Kyle Monangai+Sione Vaki",
+  "Kyle Monangai+Bears",
+  "Kyle Monangai+Kenneth Walker III"
  ],
  "hunch": [
   "Shedeur Sanders+Kenneth Walker III+Chuba Hubbard",
