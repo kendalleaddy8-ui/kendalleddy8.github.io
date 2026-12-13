@@ -28,3 +28,12 @@ Engine v7 (gout fork, n=3) → regrade kept PICK over all 5 finalists (260 vs 21
 
 Scenario layer (kscen): L1 = CAR-NO script, L2 = late games / chalk busts / KC-CIN, Milton L3 = PHI-IND shootout → three distinct scripts (model L3 overlapped L2). Set has zero Vaki/Monangai/Gibbs/Swift exposure → unaffected by the DET/CHI inactives either way.
 Late swap: Bowers (Q) → if inactive at 2:35 PM ET, pivot within $6,800.
+
+### Ownership correction + confirmation (Sun ~11:10 AM ET)
+Field model had Chase/D.Smith at the 30% cap, Bowers 28, LaPorta 23; site consensus lower → gout_b fork (Chase 9, Smith 18, Bowers 15, LaPorta 12, Evans 8, Kittle 8), new field npz.
+| L3 | seed 31415 | seed 8675309 | sum |
+|---|---|---|---|
+| **Milton** | 213.1 | 208.1 | **421.2** |
+| Model L3 | 216.3 | 158.7 | 375.0 |
+| Mahomes | 218.7 | 148.1 | 366.8 |
+Milton L3 confirmed. `lineups_FINAL_SUNDAY.csv` unchanged.
