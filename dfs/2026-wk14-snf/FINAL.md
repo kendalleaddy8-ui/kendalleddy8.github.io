@@ -37,3 +37,9 @@ Fresh-world grades for our build (CPT Golden, Love, Allen, Cook, Knox, Lloyd):
 | GB-upset weight 0.20 -> 0.12 | 10.04 | 2 | Bills DST CPT, 10.62 |
 
 The DST captains lead only under specific assumptions: about 1% captain ownership, or a particular game script. Ours is the only build in the top 4 of every test.
+
+## Pre-lock (8:14 PM ET): actual salaries from Kendall's screenshot
+- Knox $2,600, Jackson Hawes $600 (pool2.csv).
+- Kendall's draft: CPT Cook, Allen, Golden, Watson, Knox, Hawes. It has no Love, so the Golden/Watson pieces have no QB pairing.
+- Final advice: CPT Golden, Love, Allen, Cook, Knox, Hawes ($49,100). This is our graded build with Hawes in place of Lloyd.
+- Fallback if Kendall keeps Cook at CPT: swap Watson for Love ($49,600).
