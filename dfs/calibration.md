@@ -1,34 +1,34 @@
-# Model calibration (5 slates, 622 player-games)
+# Model calibration (6 slates, 809 player-games)
 
 | Pos | n | mean proj | mean actual | actual/proj | realized CV | model CV | hit 2x proj |
 |---|---|---|---|---|---|---|---|
-| DST | 84 | 6.1 | 6.3 | 1.03 | 1.22 | 0.85 | 12% |
-| QB | 80 | 17.6 | 17.7 | 1.00 | 0.44 | 0.40 | 4% |
-| RB | 144 | 12.5 | 12.4 | 0.99 | 0.63 | 0.55 | 6% |
-| TE | 95 | 8.4 | 6.9 | 0.81 | 0.57 | 0.70 | 3% |
-| WR | 219 | 10.4 | 10.3 | 0.99 | 0.82 | 0.65 | 10% |
+| DST | 108 | 6.2 | 6.2 | 1.00 | 1.21 | 0.85 | 13% |
+| QB | 104 | 17.5 | 18.2 | 1.04 | 0.50 | 0.40 | 8% |
+| RB | 186 | 12.6 | 12.1 | 0.96 | 0.64 | 0.55 | 6% |
+| TE | 128 | 7.9 | 7.1 | 0.90 | 0.76 | 0.70 | 7% |
+| WR | 283 | 10.3 | 10.5 | 1.01 | 0.84 | 0.65 | 11% |
 
 ## By salary tier (bias)
 | Tier | n | actual/proj |
 |---|---|---|
-| $0–4,000 | 194 | 0.93 |
-| $4,000–6,000 | 291 | 0.96 |
-| $6,000–8,000 | 120 | 1.00 |
-| $8,000–99,999 | 17 | 1.06 |
+| $0–4,000 | 258 | 0.98 |
+| $4,000–6,000 | 371 | 0.99 |
+| $6,000–8,000 | 157 | 1.00 |
+| $8,000–99,999 | 23 | 0.99 |
 
 ## Favorites vs underdogs (RB)
 | Spread | n | actual/proj |
 |---|---|---|
-| fav ≤ -3.5 | 61 | 0.99 |
-| close | 28 | 1.07 |
-| dog ≥ +3.5 | 55 | 0.96 |
+| fav ≤ -3.5 | 74 | 0.98 |
+| close | 45 | 0.98 |
+| dog ≥ +3.5 | 67 | 0.92 |
 
 ## Ownership: low-owned (<5%) vs chalk (≥20%)
 | Group | n | actual/proj |
 |---|---|---|
-| <5% | 497 | 0.96 |
-| 5–20% | 94 | 0.90 |
-| ≥20% | 31 | 1.29 |
+| <5% | 668 | 0.99 |
+| 5–20% | 107 | 0.89 |
+| ≥20% | 34 | 1.32 |
 
 How to use: realized CV well above model CV -> raise CV in sim.py; actual/proj far from 1.00 for a group -> add a
 multiplier for that group. Act only on groups with n ≥ 40 (noise otherwise).
