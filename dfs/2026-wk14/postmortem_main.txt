@@ -1,0 +1,75 @@
+== Main slate: 187 players scored ==
+
+Optimal #1: 294.4 pts  $49,800  sum own 57%
+   Chargers (DST LAC $2.3k 2% → 26.0), Spencer Rattler (QB NO $4.6k 2% → 35.9), Chuba Hubbard (RB CAR $7.2k 30% → 42.5), Jonathan Taylor (RB IND $7.0k 5% → 26.5), Tommy Tremble (TE CAR $2.9k 2% → 25.7), Jaxon Smith-Njigba (WR SEA $9.4k 8% → 45.1), Chris Olave (WR NO $6.6k 4% → 30.6), Jameson Williams (WR DET $6.2k 4% → 34.5), Quentin Johnston (WR LAC $3.6k 2% → 27.6)
+Optimal #2: 293.4 pts  $49,900  sum own 57%
+   Chargers (DST LAC $2.3k 2% → 26.0), Spencer Rattler (QB NO $4.6k 2% → 35.9), Chuba Hubbard (RB CAR $7.2k 30% → 42.5), Jonathan Taylor (RB IND $7.0k 5% → 26.5), Tommy Tremble (TE CAR $2.9k 2% → 25.7), Jaxon Smith-Njigba (WR SEA $9.4k 8% → 45.1), Drake London (WR ATL $6.7k 4% → 29.6), Jameson Williams (WR DET $6.2k 4% → 34.5), Quentin Johnston (WR LAC $3.6k 2% → 27.6)
+Optimal #3: 292.7 pts  $49,500  sum own 70%
+   Chargers (DST LAC $2.3k 2% → 26.0), Spencer Rattler (QB NO $4.6k 2% → 35.9), Chuba Hubbard (RB CAR $7.2k 30% → 42.5), Tony Pollard (RB TEN $6.7k 18% → 24.8), Tommy Tremble (TE CAR $2.9k 2% → 25.7), Jaxon Smith-Njigba (WR SEA $9.4k 8% → 45.1), Chris Olave (WR NO $6.6k 4% → 30.6), Jameson Williams (WR DET $6.2k 4% → 34.5), Quentin Johnston (WR LAC $3.6k 2% → 27.6)
+
+Game environments (pool DK points by game vs Vegas total):
+         Vegas     DK
+game                 
+CAR-NO    45.5  264.2
+DET-TEN   53.5  198.4
+BAL-TB    43.5  169.7
+LAC-LV    43.5  160.7
+NYG-SEA   39.5  159.0
+CHI-MIA   39.5  158.1
+DEN-NYJ   42.5  145.7
+ATL-CLE   36.5  143.4
+CIN-KC    48.5  136.7
+HOU-WAS   45.5  131.9
+LAR-SF    46.5  129.4
+IND-PHI   42.5  101.9
+
+Biggest beats vs projection:
+              Name Pos Team  Salary  Own  Proj  Actual
+Jaxon Smith-Njigba  WR  SEA    9400  7.7  18.5    45.1
+  Quentin Johnston  WR  LAC    3600  1.5   6.5    27.6
+   Spencer Rattler  QB   NO    4600  1.9  14.9    35.9
+          Chargers DST  LAC    2300  1.5   5.4    26.0
+     Tommy Tremble  TE  CAR    2900  1.5   5.4    25.7
+  Jameson Williams  WR  DET    6200  3.8  14.8    34.5
+     Chuba Hubbard  RB  CAR    7200 30.0  23.6    42.5
+         Ted Hurst  WR   TB    3700  1.5   6.8    25.5
+    Justin Herbert  QB  LAC    5000  2.4  16.4    33.6
+      Drake London  WR  ATL    6700  4.4  12.6    29.6
+       Sam Darnold  QB  SEA    5800  3.4  13.0    29.4
+      Travis Kelce  TE   KC    5200  2.6   9.8    26.0
+
+Biggest misses (proj ≥ 12):
+              Name Pos Team  Salary  Own  Proj  Actual
+      Jahmyr Gibbs  RB  DET    9700 16.0  29.0     0.0
+     DeVonta Smith  WR  PHI    6900  4.7  20.1     0.0
+    Joe Milton III  QB  PHI    5400  2.9  20.6     3.0
+     D'Andre Swift  RB  CHI    6600  4.3  17.2     0.0
+Kenneth Walker III  RB   KC    8200 10.0  25.4    10.5
+        Mike Evans  WR   SF    6300  4.0  15.4     2.8
+      Bucky Irving  RB   TB    7900  5.9  21.3     9.8
+  Fernando Mendoza  QB   LV    5100  2.5  20.8    10.3
+    Kyren Williams  RB  LAR    5800  3.4  12.8     3.5
+     Jonah Coleman  RB  DEN    6900  4.7  19.1    10.9
+     Derrick Henry  RB  BAL    6500  4.2  16.7     8.6
+      Brock Bowers  TE   LV    6800  4.6  16.4     8.5
+
+5x+ value plays (≥4x salary/1k counted):
+            Name Pos Team  Salary  Own  Actual  Value
+        Chargers DST  LAC    2300  1.5    26.0   11.3
+   Tommy Tremble  TE  CAR    2900  1.5    25.7    8.9
+ Spencer Rattler  QB   NO    4600  1.9    35.9    7.8
+Quentin Johnston  WR  LAC    3600  1.5    27.6    7.7
+           Colts DST  IND    2400  1.5    18.0    7.5
+       Ted Hurst  WR   TB    3700  1.5    25.5    6.9
+      Cade Otton  TE   TB    3200  1.5    21.5    6.7
+  Justin Herbert  QB  LAC    5000  2.4    33.6    6.7
+  Baker Mayfield  QB   TB    5100  2.5    31.2    6.1
+   Chuba Hubbard  RB  CAR    7200 30.0    42.5    5.9
+Jameson Williams  WR  DET    6200  3.8    34.5    5.6
+         Bengals DST  CIN    2700  1.5    15.0    5.6
+ Jacoby Brissett  QB  BAL    4800  2.2    25.5    5.3
+     Bryce Young  QB  CAR    5900  3.5    31.2    5.3
+     Sam Darnold  QB  SEA    5800  3.4    29.4    5.1
+chalk ≥20%: n=3  actual/proj=1.53  hit 25+ = 100%
+mid 8–20%: n=5  actual/proj=0.68  hit 25+ = 20%
+low <8%: n=155  actual/proj=1.06  hit 25+ = 10%

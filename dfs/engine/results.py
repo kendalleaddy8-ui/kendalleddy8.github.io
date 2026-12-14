@@ -39,10 +39,11 @@ def fetch(a):
         if r.Pos == "DST": return dst.get(alt.get(r.Team, r.Team), dst.get(r.Team, np.nan))
         return pts.get((norm(r.Name), alt.get(r.Team, r.Team)), pts.get((norm(r.Name), None), np.nan))
     P["Actual"] = [actual(r) for r in P.itertuples()]
+    P["Played"] = P.Actual.notna() | (P.Pos == "DST")                                        # False = no box-score line (inactive / DNP)
     played = {t for (n, t) in pts if t} | set(dst)
     P.loc[P.Actual.isna() & P.Team.map(lambda t: alt.get(t, t) in played), "Actual"] = 0.0    # in a finished game but no stats = 0
     P["Ratio"] = P.Actual / P.Proj
-    keep = [c for c in ["Name", "Pos", "Team", "Opponent", "Salary", "Base", "Proj", "Own", "Spread", "Total", "Actual", "Ratio"] if c in P]
+    keep = [c for c in ["Name", "Pos", "Team", "Opponent", "Salary", "Base", "Proj", "Own", "Spread", "Total", "Actual", "Ratio", "Played"] if c in P]
     P[keep].to_csv(os.path.join(a.week, "actuals.csv"), index=False)
     print(f"{len(ids)} games ({states.count('post')} final) · {P.Actual.notna().sum()}/{len(P)} pool players scored -> {a.week}/actuals.csv")
 
@@ -74,8 +75,9 @@ def calibrate(a):
     if not fs: raise SystemExit("no actuals.csv yet: run `results.py fetch` after a slate")
     A = pd.concat([pd.read_csv(f).assign(Slate=os.path.basename(os.path.dirname(f))) for f in fs])
     A = A[A.Actual.notna() & (A.Proj > 0)]
+    if "Played" in A: A = A[A.Played.astype(str) != "False"]                               # inactives aren't projection error
     L = [f"# Model calibration ({len(fs)} slates, {len(A)} player-games)\n", "| Pos | n | mean proj | mean actual | actual/proj | realized CV | model CV | hit 2x proj |", "|---|---|---|---|---|---|---|---|"]
-    CV = {"QB": 0.40, "RB": 0.55, "WR": 0.65, "TE": 0.70, "DST": 0.85}
+    from sim import CV
     for p, g in A.groupby("Pos"):
         r = g.Actual / g.Proj
         L.append(f"| {p} | {len(g)} | {g.Proj.mean():.1f} | {g.Actual.mean():.1f} | {g.Actual.sum() / g.Proj.sum():.2f} | {r.std():.2f} | {CV.get(p, float('nan')):.2f} | {(r >= 2).mean():.0%} |")

@@ -5,7 +5,7 @@ overrides.csv: Name,Base,Mult,Own,Status,Tag,Note   (any blank; Tag in {rushQB, 
 """
 import argparse, os, numpy as np, pandas as pd
 EXCLUDE_ALWAYS = set()   # (Omar Cooper Jr. exclusion was one game only — removed Wk11 MNF)
-CALIB = os.environ.get("DFS_CALIB", "1") != "0"; CALIB_TE, CALIB_CHEAP = 0.90, 0.965   # TE actual/proj 0.81; <$4k 0.93
+CALIB = os.environ.get("DFS_CALIB", "1") != "0"; CALIB_TE, CALIB_CHEAP, CALIB_CHEAPQB = 0.90, 0.965, 1.06   # TE actual/proj 0.81; <$4k 0.93; QB <=$5.3k 1.13 (n=46, Wk14)
 VOL = {"QB": 1.45, "RB": 1.5, "WR": 1.65, "TE": 1.6, "DST": 2.0}
 
 def build(pool, inj, lines, ov, trenches=None, min_base=5.5):
@@ -54,6 +54,7 @@ def build(pool, inj, lines, ov, trenches=None, min_base=5.5):
         if CALIB:                                                            # results.py calibration (Wk14, 622 player-games, half-shrunk)
             if r.Pos == "TE": p *= CALIB_TE
             if r.Pos != "DST" and r.Salary < 4000: p *= CALIB_CHEAP
+            if r.Pos == "QB" and r.Salary <= 5300: p *= CALIB_CHEAPQB
         c = VOL[r.Pos] + (0.05 if r.Name in alpha or "rushQB" in tags[r.Name] else 0)
         return pd.Series({"Proj": round(p, 2), "Adj": round(p * c, 2)})
     d[["Proj", "Adj"]] = d.apply(adj, axis=1)

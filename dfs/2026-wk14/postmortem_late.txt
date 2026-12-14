@@ -1,0 +1,12 @@
+== 4 PM-only slate: 47 players scored ==
+
+Optimal #1: 219.5 pts  $46,800  sum own 27%
+   Chargers (DST LAC $2.3k 2% → 26.0), Justin Herbert (QB LAC $5.0k 2% → 33.6), Zach Charbonnet (RB SEA $6.4k 4% → 16.9), Kaelon Black (RB SF $4.6k 2% → 13.0), Isaiah Likely (TE NYG $5.9k 4% → 19.6), Jaxon Smith-Njigba (WR SEA $9.4k 8% → 45.1), Ladd McConkey (WR LAC $5.1k 2% → 18.0), Tre Tucker (WR LV $4.5k 2% → 19.7), Quentin Johnston (WR LAC $3.6k 2% → 27.6)
+Optimal #2: 219.4 pts  $48,000  sum own 28%
+   Chargers (DST LAC $2.3k 2% → 26.0), Justin Herbert (QB LAC $5.0k 2% → 33.6), Zach Charbonnet (RB SEA $6.4k 4% → 16.9), Omarion Hampton (RB LAC $5.8k 3% → 12.9), Isaiah Likely (TE NYG $5.9k 4% → 19.6), Jaxon Smith-Njigba (WR SEA $9.4k 8% → 45.1), Ladd McConkey (WR LAC $5.1k 2% → 18.0), Tre Tucker (WR LV $4.5k 2% → 19.7), Quentin Johnston (WR LAC $3.6k 2% → 27.6)
+Optimal #3: 219.0 pts  $48,100  sum own 28%
+   Chargers (DST LAC $2.3k 2% → 26.0), Justin Herbert (QB LAC $5.0k 2% → 33.6), Zach Charbonnet (RB SEA $6.4k 4% → 16.9), Ashton Jeanty (RB LV $5.9k 4% → 12.5), Isaiah Likely (TE NYG $5.9k 4% → 19.6), Jaxon Smith-Njigba (WR SEA $9.4k 8% → 45.1), Ladd McConkey (WR LAC $5.1k 2% → 18.0), Tre Tucker (WR LV $4.5k 2% → 19.7), Quentin Johnston (WR LAC $3.6k 2% → 27.6)
+
+Game environments (pool DK points by game vs Vegas total):
+         Vegas     DK
+game                 
