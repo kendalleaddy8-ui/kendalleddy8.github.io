@@ -14,3 +14,8 @@ Trap caught: the all-Jaguars build (CPT Lawrence, Tuten, Meyers, Strange, Jaguar
 Engine fixes made during this run (sim.py):
 - Per-position score caps. DST CV 1.12 had produced 195-point DST sims.
 - DST mean bias fix. The -2 shift had made a DST's mean Proj-2.
+
+## Kendall's build check (real salaries from his screenshot; pool2.csv)
+Real salaries: Jaguars DST 5,800, Cameron 6,800, Little 5,400, Meyers 8,800, Tuten 10,000, Warren 9,600.
+Kendall's build (CPT Jaguars DST, Tuten, Warren, Meyers, Cameron, Little) scored 1.3/10k, rank 37 of 38.
+Ours scored 55.6, still #1. Keeping the Jaguars DST captain but playing Boswell + Steelers DST instead of Meyers + Cameron scored 31.1 (#12).
