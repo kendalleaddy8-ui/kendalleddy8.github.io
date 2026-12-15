@@ -12,6 +12,7 @@ from pulp import LpProblem, LpMaximize, LpVariable, lpSum, PULP_CBC_CMD
 CV = {"QB": 0.47, "RB": 0.61, "WR": 0.79, "TE": 0.73, "DST": 1.12, "K": 0.55}   # sd/mean, DK scoring. Wk14 calibration (results.py,
 # 622 player-games): realized QB .44 RB .63 WR .82 DST 1.22 vs old .40/.55/.65/.85 -> moved halfway. Wk14 post-slate
 # (802 games, inactives excluded): realized QB .50 RB .63 WR .83 TE .76 DST 1.21 -> moved ~2/3 of the remaining gap. Old values: DFS_CV_OLD=1
+CAP = {"QB": 55, "RB": 55, "WR": 55, "TE": 42, "DST": 35, "K": 26}   # Wk14 MNF: DST CV 1.12 produced 195-pt DST sims
 if __import__("os").environ.get("DFS_CV_OLD"): CV = {"QB": 0.40, "RB": 0.55, "WR": 0.65, "TE": 0.70, "DST": 0.85, "K": 0.55}
 # share of each player's variance coming from: game environment, team pass/rush script, own noise
 W = {"QB": (0.30, 0.55), "WR": (0.20, 0.45), "TE": (0.20, 0.40), "RB": (0.20, 0.35), "DST": (0.25, 0.0), "K": (0.15, 0.30)}
@@ -72,8 +73,10 @@ def simulate(pool, sims=20000, seed=7, script=None):
         z = z + np.sqrt(max(1 - wg**2 - wt**2, 0.05)) * rng.standard_normal(sims)
         z = z / z.std()
         s = np.sqrt(np.log(1 + CV[r.Pos] ** 2))                       # lognormal with MEAN = Proj
-        out[:, j] = r.Proj * np.exp(s * z - s * s / 2)
+        base = r.Proj + (2.0 if r.Pos == "DST" else 0.0)                # DST: shift so the mean stays = Proj after the -2
+        out[:, j] = base * np.exp(s * z - s * s / 2)
         if r.Pos == "DST": out[:, j] -= 2.0                            # DSTs can go negative
+        out[:, j] = np.minimum(out[:, j], CAP.get(r.Pos, 60))          # lognormal tail is unbounded; real DK ceilings aren't
     return out
 
 # ---------- 2. lineup optimizer with an arbitrary objective ----------

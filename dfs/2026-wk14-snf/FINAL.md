@@ -43,3 +43,6 @@ The DST captains lead only under specific assumptions: about 1% captain ownershi
 - Kendall's draft: CPT Cook, Allen, Golden, Watson, Knox, Hawes. It has no Love, so the Golden/Watson pieces have no QB pairing.
 - Final advice: CPT Golden, Love, Allen, Cook, Knox, Hawes ($49,100). This is our graded build with Hawes in place of Lloyd.
 - Fallback if Kendall keeps Cook at CPT: swap Watson for Love ($49,600).
+
+## Outcome
+Kendall did not enter SNF.
