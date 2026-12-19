@@ -1,0 +1,43 @@
+[v3] 36 players · 508 candidates · places [3, 15, 150] weights [np.float64(40.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 140.7 · B 122.3 · C 139.1 · mean(B,C) 130.7
+start 1: A 165.4 · B 167.6 · C 176.1 · mean(B,C) 171.8
+start 2: A 139.3 · B 150.5 · C 151.9 · mean(B,C) 151.2
+start 3: A 173.3 · B 164.3 · C 213.8 · mean(B,C) 189.1
+start 4: A 111.7 · B 100.3 · C 179.2 · mean(B,C) 139.8
+start 5: A 146.7 · B 95.6 · C 124.6 · mean(B,C) 110.1
+start 6: A 111.3 · B 100.1 · C 96.3 · mean(B,C) 98.2
+start 7: A 132.0 · B 102.0 · C 151.4 · mean(B,C) 126.7
+start 8: A 148.4 · B 158.5 · C 144.3 · mean(B,C) 151.4
+start 9: A 160.5 · B 92.9 · C 107.2 · mean(B,C) 100.1
+start 10: A 128.7 · B 51.3 · C 105.0 · mean(B,C) 78.1
+start 11: A 140.7 · B 122.3 · C 139.1 · mean(B,C) 130.7
+start 12: A 155.2 · B 110.7 · C 146.1 · mean(B,C) 128.4
+start 13: A 118.8 · B 127.2 · C 110.4 · mean(B,C) 118.8
+start 14: A 153.7 · B 129.9 · C 231.6 · mean(B,C) 180.8
+start 15: A 179.7 · B 126.2 · C 214.0 · mean(B,C) 170.1
+
+PICK (best mean B,C): A 173.3 B 164.3 C 213.8
+
+L1 $49,700 proj 123.8 own 277% · top-3 16.13/10k · top-15 4.66/1k · top-150 1.74% · field dups [0, 0, 0]
+   QB   Josh Allen             BUF $7,100  24.9 own 52.0% 8:20
+   RB   Zach Charbonnet        SEA $6,500  19.9 own 40.0% 5:00
+   RB   D'Andre Swift          CHI $6,400  15.5 own 38.0% 8:20
+   WR   Jaxon Smith-Njigba     SEA $9,600  19.2 own 50.0% 5:00
+   WR   Cooper Kupp            SEA $4,100   7.2 own 10.0% 5:00
+   WR   Keon Coleman           BUF $3,100   5.8 own  8.0% 8:20
+   TE   Zach Ertz              PHI $3,100   5.3 own 14.0% 5:00
+   FLEX James Cook III         BUF $7,400  21.2 own 55.0% 8:20
+   DST  Eagles                 PHI $2,400   4.8 own 10.0% 5:00
+
+L2 $50,000 proj 119.3 own 258% · top-3 11.00/10k · top-15 2.93/1k · top-150 1.20% · field dups [0, 0, 0]
+   QB   Joe Milton III         PHI $4,900  12.2 own 10.0% 5:00
+   RB   Zach Charbonnet        SEA $6,500  19.9 own 40.0% 5:00
+   RB   D'Andre Swift          CHI $6,400  15.5 own 38.0% 8:20
+   WR   DeVonta Smith          PHI $6,600  11.5 own 22.0% 5:00
+   WR   DJ Moore               BUF $6,100  15.6 own 40.0% 8:20
+   WR   Rome Odunze            CHI $5,900  12.7 own 28.0% 8:20
+   TE   AJ Barner              SEA $3,600   7.7 own 15.0% 5:00
+   FLEX James Cook III         BUF $7,400  21.2 own 55.0% 8:20
+   DST  Bears                  CHI $2,600   3.0 own 10.0% 8:20
+exposure: James Cook III 2/2, Zach Charbonnet 2/2, D'Andre Swift 2/2
+VALIDATOR: PASS

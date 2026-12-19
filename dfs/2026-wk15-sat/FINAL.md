@@ -55,3 +55,16 @@ Lineup: Allen, Swift, E. Wilson, Coleman, Shakir, JSN, Ertz, Cook, Seahawks DST 
 
 Absolute scores differ by seed (this run vs seed 1219), but the order is the same.
 E. Wilson ($4.5k) only makes sense if Charbonnet is OUT.
+
+## Pre-lock check (1:30 PM ET) — NO CHANGE
+- Injuries (ESPN): unchanged. Charbonnet still Q (expected to play), no new OUTs.
+- Weather (Buffalo, 8:20): 30°F, cloudy, wind 8 mph, no snow. No impact.
+- Lines: SEA -11.5 / 39.5 (+1), BUF -3 / 56.5. Minor.
+- Ownership: public projections came in higher on Allen (>50%) and SEA DST (~65%), so overrides were raised to 52 / 62 and the chain re-run as v3.
+  - v3 kept L2 identical. It swapped L1's Raymond/Barner for Kupp/Ertz (lineups_v3_final.csv).
+  - Fresh-world head-to-head on the v3 field (h2h_v3.out, h2h_v3_sets.out):
+    - L1 alone, old vs new: 235.8 vs 156.5 (seed 1301), 254.7 vs 235.6 (seed 1302).
+    - Full set: 355.6 vs 367.3 (seed 1303).
+  - Old L1 wins 2 of 3 runs and has higher mean points (125.7 vs 123.8), so the original lineups stand.
+  - SEA DST chalk at ~65% is extra leverage for us, since neither lineup uses it.
+- Contingency: Charbonnet OUT at inactives -> Joe Mixon ($5,000) in both lineups.

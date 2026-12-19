@@ -1,0 +1,117 @@
+== ../2026-wk15-sat
+  $ /usr/local/bin/python3 -u run_week.py /home/user/kendalleddy8.github.io/dfs/2026-wk15-sat --n 2 --target 200 --cands 900 --shared 4 --qbs Josh Allen,Caleb Willi
+  $ /usr/local/bin/python3 -u hunch_cands.py /home/user/kendalleddy8.github.io/dfs/2026-wk15-sat --lock Caleb Williams+James Cook III+D'Andre Swift+DJ Moore+Kalif R
+  $ /usr/local/bin/python3 -u fieldprep.py /home/user/kendalleddy8.github.io/dfs/2026-wk15-sat /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15-sat_v3.npz
+  $ /usr/local/bin/python3 -u portfolio.py /home/user/kendalleddy8.github.io/dfs/2026-wk15-sat /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15-sat_v3.npz --n 
+  $ /usr/local/bin/python3 -u regrade.py /home/user/kendalleddy8.github.io/dfs/2026-wk15-sat /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15-sat_v3.npz v3
+  $ /usr/local/bin/python3 -u stress.py /home/user/kendalleddy8.github.io/dfs/2026-wk15-sat /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15-sat_v3.npz v3 --bo
+  $ /usr/local/bin/python3 -u stress.py /home/user/kendalleddy8.github.io/dfs/2026-wk15-sat /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15-sat_v3.npz v3 --bo
+  FINAL = PICK (6-world mean 174.0, worst 113.7)
+  $ /usr/local/bin/python3 -u selfeval.py /home/user/kendalleddy8.github.io/dfs/2026-wk15-sat /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15-sat_v3.npz lineu
+# Self-evaluation — lineups_FINAL.csv
+
+| Check | Result |
+|---|---|
+| validator | PASS |
+| injury_flags | [('Zach Charbonnet', 'QUESTIONABLE')] |
+| QBs | Josh Allen / Joe Milton III |
+| DSTs | Eagles / Bears |
+| exposure 2+ | {'Zach Charbonnet': 2, "D'Andre Swift": 2, 'James Cook III': 2} |
+| P(>=1 cashes) | 66.8% (cash line 118.8) |
+
+| L | $ | proj | top-3/10k | top-15/1k | top-150 % | cash % | dups |
+|---|---|---|---|---|---|---|---|
+| 1 | 49,700 | 123.8 | 16.13 | 4.66 | 1.74 | 49.5 | [0, 0, 0] |
+| 2 | 50,000 | 119.3 | 11.0 | 2.93 | 1.2 | 38.8 | [0, 0, 0] |
+
+**Warnings:** questionable players rostered (have a pivot): ['Zach Charbonnet']; L2: Bears DST faces BUF implied 30.0 (cheap-salary punt?)
+ [np.float64(40.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 140.7 · B 122.3 · C 139.1 · mean(B,C) 130.7
+start 1: A 165.4 · B 167.6 · C 176.1 · mean(B,C) 171.8
+start 2: A 139.3 · B 150.5 · C 151.9 · mean(B,C) 151.2
+start 3: A 173.3 · B 164.3 · C 213.8 · mean(B,C) 189.1
+start 4: A 111.7 · B 100.3 · C 179.2 · mean(B,C) 139.8
+start 5: A 146.7 · B 95.6 · C 124.6 · mean(B,C) 110.1
+start 6: A 111.3 · B 100.1 · C 96.3 · mean(B,C) 98.2
+start 7: A 132.0 · B 102.0 · C 151.4 · mean(B,C) 126.7
+start 8: A 148.4 · B 158.5 · C 144.3 · mean(B,C) 151.4
+start 9: A 160.5 · B 92.9 · C 107.2 · mean(B,C) 100.1
+start 10: A 128.7 · B 51.3 · C 105.0 · mean(B,C) 78.1
+start 11: A 140.7 · B 122.3 · C 139.1 · mean(B,C) 130.7
+start 12: A 155.2 · B 110.7 · C 146.1 · mean(B,C) 128.4
+start 13: A 118.8 · B 127.2 · C 110.4 · mean(B,C) 118.8
+start 14: A 153.7 · B 129.9 · C 231.6 · mean(B,C) 180.8
+start 15: A 179.7 · B 126.2 · C 214.0 · mean(B,C) 170.1
+
+PICK (best mean B,C): A 173.3 B 164.3 C 213.8
+
+L1 $49,700 proj 123.8 own 277% · top-3 16.13/10k · top-15 4.66/1k · top-150 1.74% · field dups [0, 0, 0]
+   QB   Josh Allen             BUF $7,100  24.9 own 52.0% 8:20
+   RB   Zach Charbonnet        SEA $6,500  19.9 own 40.0% 5:00
+   RB   D'Andre Swift          CHI $6,400  15.5 own 38.0% 8:20
+   WR   Jaxon Smith-Njigba     SEA $9,600  19.2 own 50.0% 5:00
+   WR   Cooper Kupp            SEA $4,100   7.2 own 10.0% 5:00
+   WR   Keon Coleman           BUF $3,100   5.8 own  8.0% 8:20
+   TE   Zach Ertz              PHI $3,100   5.3 own 14.0% 5:00
+   FLEX James Cook III         BUF $7,400  21.2 own 55.0% 8:20
+   DST  Eagles                 PHI $2,400   4.8 own 10.0% 5:00
+
+L2 $50,000 proj 119.3 own 258% · top-3 11.00/10k · top-15 2.93/1k · top-150 1.20% · field dups [0, 0, 0]
+   QB   Joe Milton III         PHI $4,900  12.2 own 10.0% 5:00
+   RB   Zach Charbonnet        SEA $6,500  19.9 own 40.0% 5:00
+   RB   D'Andre Swift          CHI $6,400  15.5 own 38.0% 8:20
+   WR   DeVonta Smith          PHI $6,600  11.5 own 22.0% 5:00
+   WR   DJ Moore               BUF $6,100  15.6 own 40.0% 8:20
+   WR   Rome Odunze            CHI $5,900  12.7 own 28.0% 8:20
+   TE   AJ Barner              SEA $3,600   7.7 own 15.0% 5:00
+   FLEX James Cook III         BUF $7,400  21.2 own 55.0% 8:20
+   DST  Bears                  CHI $2,600   3.0 own 10.0% 8:20
+exposure: James Cook III 2/2, Zach Charbonnet 2/2, D'Andre Swift 2/2
+VALIDATOR: PASS
+world N0 ready
+world N1 ready
+world N2 ready
+world N3 ready
+world N4 ready
+world N5 ready
+world N6 ready
+world N7 ready
+
+mean over 10 projection-noise worlds (± s.e.), worst:
+  PICK                                              174.0 ± 14.0 · worst 113.7 · Josh Allen / Joe Milton III
+  finalist3                                         170.4 ± 14.6 · worst 111.5 · Josh Allen / Joe Milton III
+  finalist1                                         165.0 ± 16.0 · worst  94.6 · Joe Milton III / Josh Allen
+  finalist4                                         156.3 ± 12.5 · worst  92.1 · Joe Milton III / Caleb Williams
+  finalist2                                         150.3 ± 16.9 · worst  84.0 · Caleb Williams / Joe Milton III
+  finalist5                                         145.1 ± 14.1 · worst  98.4 · Caleb Williams / Joe Milton III
+stress world: {'Joe Milton III': 1.25} (fat +0.15) — base = final set C
+  PICK                                          base  213.8 · stress  242.7
+  finalist1                                     base  231.6 · stress  220.6
+  finalist2                                     base  176.1 · stress  181.7
+  finalist3                                     base  214.0 · stress  196.2
+  finalist4                                     base  144.3 · stress  217.9
+  finalist5                                     base  151.9 · stress  199.2
+stress world: {'Caleb Williams': 1.15, 'Josh Allen': 1.15} (fat +0.15) — base = final set C
+  PICK                                          base  213.8 · stress  163.9
+  finalist1                                     base  231.6 · stress  139.8
+  finalist2                                     base  176.1 · stress  163.1
+  finalist3                                     base  214.0 · stress  172.9
+  finalist4                                     base  144.3 · stress  139.9
+  finalist5                                     base  151.9 · stress  126.9
+# Self-evaluation — lineups_FINAL.csv
+
+| Check | Result |
+|---|---|
+| validator | PASS |
+| injury_flags | [('Zach Charbonnet', 'QUESTIONABLE')] |
+| QBs | Josh Allen / Joe Milton III |
+| DSTs | Eagles / Bears |
+| exposure 2+ | {'Zach Charbonnet': 2, "D'Andre Swift": 2, 'James Cook III': 2} |
+| P(>=1 cashes) | 66.8% (cash line 118.8) |
+
+| L | $ | proj | top-3/10k | top-15/1k | top-150 % | cash % | dups |
+|---|---|---|---|---|---|---|---|
+| 1 | 49,700 | 123.8 | 16.13 | 4.66 | 1.74 | 49.5 | [0, 0, 0] |
+| 2 | 50,000 | 119.3 | 11.0 | 2.93 | 1.2 | 38.8 | [0, 0, 0] |
+
+**Warnings:** questionable players rostered (have a pivot): ['Zach Charbonnet']; L2: Bears DST faces BUF implied 30.0 (cheap-salary punt?)
