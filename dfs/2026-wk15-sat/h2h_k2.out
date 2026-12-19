@@ -1,0 +1,18 @@
+set_ours.csv             score  479.2 (worst 233.9) · P(any top-3) 30.88/10k · P(any top-15)  7.81/1k · unique lineups 2
+   L1: alone top-3 19.00/10k · mean pts 125.7
+   L2: alone top-3 11.87/10k · mean pts 118.7
+set_k1k2.csv             score   18.4 (worst  15.5) · P(any top-3)  2.75/10k · P(any top-15)  0.91/1k · unique lineups 2
+   L1: alone top-3  1.94/10k · mean pts 117.5
+   L2: alone top-3  0.81/10k · mean pts 114.5
+set_k2_L1.csv            score  304.8 (worst 141.1) · P(any top-3) 19.81/10k · P(any top-15)  4.87/1k · unique lineups 2
+   L1: alone top-3  0.81/10k · mean pts 114.5
+   L2: alone top-3 19.00/10k · mean pts 125.7
+set_k2_L2.csv            score  196.7 (worst  90.0) · P(any top-3) 12.69/10k · P(any top-15)  3.32/1k · unique lineups 2
+   L1: alone top-3  0.81/10k · mean pts 114.5
+   L2: alone top-3 11.87/10k · mean pts 118.7
+single_k2.csv            score   11.0 (worst   9.4) · P(any top-3)  0.81/10k · P(any top-15)  0.19/1k · unique lineups 1
+   L1: alone top-3  0.81/10k · mean pts 114.5
+single_L1.csv            score  293.9 (worst 131.8) · P(any top-3) 19.00/10k · P(any top-15)  4.68/1k · unique lineups 1
+   L1: alone top-3 19.00/10k · mean pts 125.7
+single_L2.csv            score  185.7 (worst  77.0) · P(any top-3) 11.88/10k · P(any top-15)  3.13/1k · unique lineups 1
+   L1: alone top-3 11.87/10k · mean pts 118.7

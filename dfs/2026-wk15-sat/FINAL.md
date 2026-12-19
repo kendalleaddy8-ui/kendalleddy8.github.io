@@ -39,3 +39,19 @@ Kendall's lineup has the same mean as ours but is heavily duplicated by the fiel
 - Charbonnet active? He plays at 5:00, so it is known at inactives (~3:30 PM). If OUT, pivot to Joe Mixon ($5,000).
 - Buffalo weather (8:20).
 - DKN Saturday articles for ownership.
+
+## Kendall's second gut lineup (fresh worlds, seed 1220; `h2h_k2.out`)
+Lineup: Allen, Swift, E. Wilson, Coleman, Shakir, JSN, Ertz, Cook, Seahawks DST ($49,900).
+
+| Set / lineup | Score | Top-3 rate | Mean pts |
+|---|---|---|---|
+| Ours (L1 + L2) | 479.2 | 30.9/10k | |
+| Kendall 1 + Kendall 2 | 18.4 | 2.75/10k | |
+| Kendall 2 + our L1 | 304.8 | | |
+| Kendall 2 + our L2 | 196.7 | | |
+| Kendall 2 alone | 11.0 | 0.81/10k | 114.5 |
+| Our L1 alone | 293.9 | 19.0/10k | |
+| Our L2 alone | 185.7 | 11.9/10k | |
+
+Absolute scores differ by seed (this run vs seed 1219), but the order is the same.
+E. Wilson ($4.5k) only makes sense if Charbonnet is OUT.
