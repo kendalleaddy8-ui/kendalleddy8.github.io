@@ -86,3 +86,8 @@ E. Wilson ($4.5k) only makes sense if Charbonnet is OUT.
   - It is tied for best in the head-to-head and has the best single run (484.6).
   - Its L1 shows up in the #2 regrade finalist and in every run.
   - L2 has been identical in all 4 engine runs.
+
+## Kendall gut pair (4:45 PM)
+- Seed 1501, 2 worlds: ours 400.2 · gut1 + our L2 154.7 · gut pair 8.9 (h2h_gut.out).
+- Gut1 has the same mean as our L1 (125.8 vs 126.3) but its top-3 rate is 3.4 vs 16.2 per 10k. Cause: chalk Seahawks DST and Roush in place of Charbonnet, Barner and Eagles.
+- Gut2 (Emanuel Wilson as backup RB, Z. Thomas) has a mean of 107.9.
