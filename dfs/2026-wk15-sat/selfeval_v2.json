@@ -1,0 +1,123 @@
+{
+ "lineups": 2,
+ "checks": {
+  "validator": "PASS",
+  "injury_flags": [
+   [
+    "Zach Charbonnet",
+    "QUESTIONABLE"
+   ]
+  ]
+ },
+ "warnings": [
+  "same cheap punt in 2+ lineups (lesson 21 says vary them): ['AJ Barner']",
+  "questionable players rostered (have a pivot): ['Zach Charbonnet']",
+  "L2: Bears DST faces BUF implied 30.0 (cheap-salary punt?)"
+ ],
+ "exposure": {
+  "Zach Charbonnet": 2,
+  "D'Andre Swift": 2,
+  "AJ Barner": 2,
+  "James Cook III": 2
+ },
+ "qbs": [
+  "Josh Allen",
+  "Joe Milton III"
+ ],
+ "dsts": [
+  "Eagles",
+  "Bears"
+ ],
+ "cash": {
+  "per_lineup_pct": [
+   49.4,
+   39.2
+  ],
+  "any_pct": 66.7,
+  "cash_line": 118.5,
+  "note": "synthetic field is softer than a real one: discount ~5-15 points"
+ },
+ "per_lineup": [
+  {
+   "lineup": 1,
+   "salary": 49800,
+   "proj": 126.8,
+   "own_sum": 272.0,
+   "top3_per10k": 11.27,
+   "top15_per1k": 3.09,
+   "top150_pct": 1.31,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Josh Allen",
+    "D'Andre Swift",
+    "Kalif Raymond",
+    "Keon Coleman",
+    "James Cook III"
+   ],
+   "cash_pct": 49.4
+  },
+  {
+   "lineup": 2,
+   "salary": 50000,
+   "proj": 119.3,
+   "own_sum": 258.0,
+   "top3_per10k": 9.73,
+   "top15_per1k": 2.71,
+   "top150_pct": 1.1,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "D'Andre Swift",
+    "DJ Moore",
+    "Rome Odunze",
+    "James Cook III",
+    "Bears"
+   ],
+   "cash_pct": 39.2
+  }
+ ],
+ "portfolio_grade": {
+  "A": 201.0,
+  "B": 179.2,
+  "C": 166.0
+ },
+ "regrade": [
+  [
+   "PICK",
+   210.4,
+   149.4
+  ],
+  [
+   "finalist1",
+   210.4,
+   149.4
+  ],
+  [
+   "finalist5",
+   157.1,
+   120.6
+  ],
+  [
+   "finalist3",
+   153.8,
+   109.0
+  ],
+  [
+   "finalist2",
+   145.2,
+   80.0
+  ],
+  [
+   "finalist4",
+   133.6,
+   94.6
+  ]
+ ]
+}

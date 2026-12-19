@@ -1,0 +1,16 @@
+36 players · 484 candidates · target 200.0 · P(>=1 hits) 2.35%
+
+LINEUP 1: $50,000 · med 121.5 · p99 217.1 · P>=200 2.35% · own~293%
+   QB  Josh Allen             BUF vs CHI $7,100 proj  24.9 8:20 
+   RB  Zach Charbonnet        SEA vs PHI $6,500 proj  19.9 5:00 QUESTIONABLE
+   RB  D'Andre Swift          CHI vs BUF $6,400 proj  15.5 8:20 
+   WR  Luther Burden III      CHI vs BUF $6,200 proj  12.4 8:20 
+   WR  DJ Moore               BUF vs CHI $6,100 proj  15.6 8:20 
+   WR  Rome Odunze            CHI vs BUF $5,900 proj  12.7 8:20 
+   WR  Khalil Shakir          BUF vs CHI $5,100 proj  11.9 8:20 
+   DST Seahawks               SEA vs PHI $3,600 proj   8.8 5:00 
+   TE  Zach Ertz              PHI vs SEA $3,100 proj   5.3 5:00 
+
+Angle table (best P>=target per QB): Josh Allen 2.35% · Caleb Williams 1.95% · Sam Darnold 0.62% · Joe Milton III 0.60%
+VALIDATOR: PASS
+Questionable in pool (have a pivot): Zach Charbonnet

@@ -1,0 +1,32 @@
+[v1] 36 players · 504 candidates · places [3, 15, 150] weights [np.float64(40.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 120.6 · B 80.3 · C 125.4 · mean(B,C) 102.9
+start 1: A 120.6 · B 80.3 · C 125.4 · mean(B,C) 102.9
+start 2: A 120.6 · B 80.3 · C 125.4 · mean(B,C) 102.9
+start 3: A 118.7 · B 74.3 · C 93.0 · mean(B,C) 83.7
+start 4: A 120.6 · B 80.3 · C 125.4 · mean(B,C) 102.9
+start 5: A 109.2 · B 54.7 · C 36.0 · mean(B,C) 45.3
+start 6: A 96.7 · B 54.5 · C 68.0 · mean(B,C) 61.3
+start 7: A 120.6 · B 80.3 · C 125.4 · mean(B,C) 102.9
+start 8: A 88.9 · B 100.7 · C 81.5 · mean(B,C) 91.1
+start 9: A 109.2 · B 54.6 · C 35.8 · mean(B,C) 45.2
+start 10: A 111.4 · B 93.6 · C 89.0 · mean(B,C) 91.3
+start 11: A 96.7 · B 54.5 · C 68.0 · mean(B,C) 61.3
+start 12: A 120.6 · B 80.3 · C 125.4 · mean(B,C) 102.9
+start 13: A 118.7 · B 74.3 · C 93.0 · mean(B,C) 83.7
+start 14: A 120.6 · B 80.3 · C 125.4 · mean(B,C) 102.9
+start 15: A 118.7 · B 74.3 · C 93.0 · mean(B,C) 83.7
+
+PICK (best mean B,C): A 120.6 B 80.3 C 125.4
+
+L1 $49,400 proj 127.2 own 266% · top-3 15.47/10k · top-15 4.33/1k · top-150 2.02% · field dups [0, 0, 0]
+   QB   Josh Allen             BUF $7,100  24.9 own 38.0% 8:20
+   RB   Zach Charbonnet        SEA $6,500  19.9 own 40.0% 5:00
+   RB   James Cook III         BUF $7,400  21.2 own 55.0% 8:20
+   WR   DeVonta Smith          PHI $6,600  11.5 own 22.0% 5:00
+   WR   Rashid Shaheed         SEA $3,300   6.0 own  8.0% 5:00
+   WR   DJ Moore               BUF $6,100  15.6 own 40.0% 8:20
+   TE   AJ Barner              SEA $3,600   7.7 own 15.0% 5:00
+   FLEX D'Andre Swift          CHI $6,400  15.5 own 38.0% 8:20
+   DST  Eagles                 PHI $2,400   4.8 own 10.0% 5:00
+exposure: 
+VALIDATOR: PASS

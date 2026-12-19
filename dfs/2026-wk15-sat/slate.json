@@ -1,0 +1,32 @@
+{
+ "n": 2,
+ "tag": "v2",
+ "cands": 900,
+ "shared": 4,
+ "starts": 16,
+ "min_base": 3.5,
+ "qbs": [
+  "Josh Allen",
+  "Caleb Williams",
+  "Sam Darnold",
+  "Joe Milton III"
+ ],
+ "locks": [
+  "Caleb Williams+James Cook III+D'Andre Swift+DJ Moore+Kalif Raymond+Jaxon Smith-Njigba+Sam Roush+Dalton Kincaid+Eagles",
+  "Caleb Williams+DJ Moore+Sam Roush",
+  "Josh Allen+Rome Odunze+DJ Moore",
+  "Sam Darnold+Jaxon Smith-Njigba+Seahawks"
+ ],
+ "hunch": [
+  "Caleb Williams+James Cook III+D'Andre Swift+DJ Moore+Kalif Raymond+Jaxon Smith-Njigba+Sam Roush+Dalton Kincaid+Eagles"
+ ],
+ "stress": [
+  [
+   "Joe Milton III:1.25"
+  ],
+  [
+   "Caleb Williams:1.15",
+   "Josh Allen:1.15"
+  ]
+ ]
+}

@@ -1,0 +1,6 @@
+== ../2026-wk15-sat
+  $ /usr/local/bin/python3 -u run_week.py /home/user/kendalleddy8.github.io/dfs/2026-wk15-sat --n 1 --target 200 --cands 900 --shared 4 --qbs Josh Allen,Caleb Willi
+  $ /usr/local/bin/python3 -u hunch_cands.py /home/user/kendalleddy8.github.io/dfs/2026-wk15-sat --lock Caleb Williams+James Cook III+D'Andre Swift+DJ Moore+Kalif R
+  $ /usr/local/bin/python3 -u fieldprep.py /home/user/kendalleddy8.github.io/dfs/2026-wk15-sat /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15-sat_v1.npz
+  $ /usr/local/bin/python3 -u portfolio.py /home/user/kendalleddy8.github.io/dfs/2026-wk15-sat /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15-sat_v1.npz --n 
+  $ /usr/local/bin/python3 -u regrade.py /home/user/kendalleddy8.github.io/dfs/2026-wk15-sat /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15-sat_v1.npz v1
