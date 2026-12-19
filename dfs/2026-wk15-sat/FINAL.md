@@ -68,3 +68,21 @@ E. Wilson ($4.5k) only makes sense if Charbonnet is OUT.
   - Old L1 wins 2 of 3 runs and has higher mean points (125.7 vs 123.8), so the original lineups stand.
   - SEA DST chalk at ~65% is extra leverage for us, since neither lineup uses it.
 - Contingency: Charbonnet OUT at inactives -> Joe Mixon ($5,000) in both lineups.
+
+## Final re-run (3:50-4:36 PM ET), all layers — NO CHANGE
+- Inactives: Charbonnet ACTIVE. SEA's DeMarcus Lawrence OUT (Seahawks DST mult 0.95).
+- v4 chain: cands 1100, 20 starts, 4 stress scripts (PHI upset, CHI-BUF shootout, SEA blowout, Allen/Cook bust).
+  - v4 PICK kept L2 again. L1 became Allen/Charbonnet/Cook/JSN/Kupp/DJ Moore/Ertz/Raymond/Eagles.
+- Regrade (10 worlds):
+  - finalist2 196.6 (Allen/D.Smith/Raymond/Barner/Eagles + Milton/JSN/Shaheed/Ertz/Bears).
+  - finalist5 185.1 (contains our original L1 exactly).
+  - v4 PICK 168.4.
+- Fresh-world head-to-head, seeds 1401/1402/1403 (h2h_v4.out):
+  - ours: 316.5 / 484.6 / 325.1 = 1126.2
+  - v3: 357.6 / 434.0 / 335.2 = 1126.8
+  - v4: 323.9 / 394.1 / 296.7 = 1014.7
+- The finalist2 head-to-head did not finish before the lock-time cutoff and was stopped.
+- Decision: original set stands.
+  - It is tied for best in the head-to-head and has the best single run (484.6).
+  - Its L1 shows up in the #2 regrade finalist and in every run.
+  - L2 has been identical in all 4 engine runs.

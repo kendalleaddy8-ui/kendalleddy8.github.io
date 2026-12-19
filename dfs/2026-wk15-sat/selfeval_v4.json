@@ -1,0 +1,120 @@
+{
+ "lineups": 2,
+ "checks": {
+  "validator": "PASS",
+  "injury_flags": [
+   [
+    "Zach Charbonnet",
+    "ACTIVE"
+   ]
+  ]
+ },
+ "warnings": [
+  "L1: Bears DST faces BUF implied 30.0 (cheap-salary punt?)"
+ ],
+ "exposure": {
+  "Zach Charbonnet": 2,
+  "D'Andre Swift": 2,
+  "DJ Moore": 2,
+  "James Cook III": 2
+ },
+ "qbs": [
+  "Joe Milton III",
+  "Josh Allen"
+ ],
+ "dsts": [
+  "Bears",
+  "Eagles"
+ ],
+ "cash": {
+  "per_lineup_pct": [
+   43.0,
+   54.5
+  ],
+  "any_pct": 70.0,
+  "cash_line": 118.5,
+  "note": "synthetic field is softer than a real one: discount ~5-15 points"
+ },
+ "per_lineup": [
+  {
+   "lineup": 1,
+   "salary": 49900,
+   "proj": 118.0,
+   "own_sum": 265.0,
+   "top3_per10k": 11.07,
+   "top15_per1k": 3.28,
+   "top150_pct": 1.48,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "D'Andre Swift",
+    "DJ Moore",
+    "James Cook III",
+    "Bears"
+   ],
+   "cash_pct": 43.0
+  },
+  {
+   "lineup": 2,
+   "salary": 49800,
+   "proj": 128.9,
+   "own_sum": 290.0,
+   "top3_per10k": 15.67,
+   "top15_per1k": 4.59,
+   "top150_pct": 2.05,
+   "field_dups": [
+    0,
+    0,
+    1
+   ],
+   "swappable_after_first_window": [
+    "Josh Allen",
+    "D'Andre Swift",
+    "DJ Moore",
+    "Kalif Raymond",
+    "James Cook III"
+   ],
+   "cash_pct": 54.5
+  }
+ ],
+ "portfolio_grade": {
+  "A": 219.3,
+  "B": 137.4,
+  "C": 210.5
+ },
+ "regrade": [
+  [
+   "finalist2",
+   196.6,
+   134.1
+  ],
+  [
+   "finalist5",
+   185.1,
+   116.6
+  ],
+  [
+   "PICK",
+   168.4,
+   96.6
+  ],
+  [
+   "finalist1",
+   163.2,
+   109.2
+  ],
+  [
+   "finalist3",
+   147.9,
+   54.0
+  ],
+  [
+   "finalist4",
+   147.9,
+   54.0
+  ]
+ ]
+}

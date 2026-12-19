@@ -1,9 +1,9 @@
 {
  "n": 2,
- "tag": "v3",
- "cands": 900,
+ "tag": "v4",
+ "cands": 1100,
  "shared": 4,
- "starts": 16,
+ "starts": 20,
  "min_base": 3.5,
  "qbs": [
   "Josh Allen",
@@ -22,11 +22,21 @@
  ],
  "stress": [
   [
-   "Joe Milton III:1.25"
+   "Joe Milton III:1.25",
+   "DeVonta Smith:1.2",
+   "Saquon Barkley:1.2"
   ],
   [
    "Caleb Williams:1.15",
    "Josh Allen:1.15"
+  ],
+  [
+   "Zach Charbonnet:1.25",
+   "Seahawks:1.3"
+  ],
+  [
+   "Josh Allen:0.8",
+   "James Cook III:0.85"
   ]
  ]
 }
