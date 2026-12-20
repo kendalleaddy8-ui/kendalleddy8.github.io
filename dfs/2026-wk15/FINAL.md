@@ -1,77 +1,86 @@
-# Week 15 Sunday main slate (11 games), 3 lineups — FINAL (v4, confirmed 3:10 AM ET Sun)
+# Week 15 Sunday main slate (11 games), 3 lineups — FINAL (v5, confirmed 6:15 AM ET Sun)
+
+v5 replaced v4. It was built on the Sunday-morning information: IND is now the 1.5-point favorite, Godwin is back (hurting Hurst), and ATL/WAS and CIN lines moved. It beat v4 on 18 of 24 fresh simulated slates.
 
 ## Lineups (lineups_FINAL.csv), in DK entry order
 
-| Slot | L1 (Ward) | L2 (Mayfield) | L3 (Richardson) |
+| Slot | L1 (Richardson) | L2 (Mayfield) | L3 (Ward) |
 |---|---|---|---|
-| QB | Cam Ward $6,100 | Baker Mayfield $5,400 | Anthony Richardson $5,500 |
-| RB | Jonathan Taylor $7,300 | Jonathan Taylor $7,300 | Tony Pollard $7,200 |
-| RB | Jonah Coleman $6,700 | Josh Jacobs $6,300 | Sean Tucker $4,200 |
-| WR | Carnell Tate $6,900 | Emeka Egbuka $5,000 | Carnell Tate $6,900 |
-| WR | KC Concepcion $5,800 | Ted Hurst $4,200 | Anthony Gould $3,500 |
-| WR | Xavier Restrepo $3,500 | CeeDee Lamb $8,800 | CeeDee Lamb $8,800 |
-| TE | Cade Otton $3,500 | Juwan Johnson $3,400 | Tyler Warren $4,300 |
-| FLEX | Blake Corum $7,000 | Blake Corum $7,000 | Jonah Coleman $6,700 |
-| DST | Bengals $2,900 | Falcons $2,300 | Giants $2,900 |
-| Total | $49,700 | $49,700 | $50,000 |
+| QB | Anthony Richardson $5,500 | Baker Mayfield $5,400 | Cam Ward $6,100 |
+| RB | Tony Pollard $7,200 | Josh Jacobs $6,300 | Jonathan Taylor $7,300 |
+| RB | Sean Tucker $4,200 | Tony Pollard $7,200 | Josh Jacobs $6,300 |
+| WR | Carnell Tate $6,900 | Chris Olave $6,600 | Carnell Tate $6,900 |
+| WR | Anthony Gould $3,500 | KC Concepcion $5,800 | Drake London $6,500 |
+| WR | CeeDee Lamb $8,800 | Emeka Egbuka $5,000 | Xavier Restrepo $3,500 |
+| TE | Tyler Warren $4,300 | Cade Otton $3,500 | Tyler Warren $4,300 |
+| FLEX | Jonah Coleman $6,700 | Jonathan Taylor $7,300 | Jonah Coleman $6,700 |
+| DST | Giants $2,900 | Bengals $2,900 | Panthers $2,400 |
+| Total | $50,000 | $50,000 | $50,000 |
 
 ## The bet, in football terms
 
-**L1, Titans stack (Ward + Tate + Restrepo, bring-back Taylor).**
-- Ward has 11 TD / 1 INT in his last 6 games.
-- Sauce Gardner is OUT for the Colts.
-- Ward is about 4% owned.
-
-**L2, Bucs stack (Mayfield + Egbuka + Hurst, bring-back Juwan Johnson).**
-- TB is a 7-point favorite, and Mayfield threw 4 TDs last week.
-- About 3% owned.
-
-**L3, Colts stack (Richardson + Gould + Warren, bring-back Pollard + Tate).**
+**L1, Colts stack (Richardson + Gould + Warren, bring-back Pollard + Tate).** Unchanged from v4's L3, and still the best single lineup.
 - Richardson's rushing floor counts big against TEN, which allows a league-worst 8.4 YPA and the most QB rush TDs.
+- Tucker is cheap volume in a 7-point favorite. Lamb gets a Rams secondary missing starters.
 
-**Shared core:**
-- Taylor and Pollard in the IND-TEN game (47.5).
-- Corum, with an 86% goal-line share against Dallas, which is last against the run.
-- Lamb, helped by the Rams' secondary injuries.
-- Coleman, the Broncos' early-down back as 7-point favorites.
+**L2, Bucs stack (Mayfield + Egbuka + Otton, bring-back Olave).** This is the main upgrade.
+- Hurst is out of the lineup: Godwin returned to full practice and takes his targets.
+- Jacobs is a 13.5-point home favorite, and Green Bay's possible rain/snow favors the run. Pollard + Taylor give two cheap-owned pieces of IND-TEN.
 
-**Deliberate fade: CIN-CAR (55.5 total, up from 47.5).**
-- That is where the field goes: Chase 33%, Hubbard 28%, Burrow 22%.
-- Burrow and Young forced in as QB tested at 94% and 89% of the set's value.
-- It is the set's weakest script and the price of leverage everywhere else.
+**L3, Titans stack (Ward + Tate + Restrepo, bring-back Taylor + Warren).**
+- Ward has 11 TD / 1 INT in his last 6 games. Sauce Gardner is OUT for the Colts. Ward is about 4% owned.
+- The Panthers DST ($2,400, about 1% owned) pays for London + Jacobs + Coleman. It is a punt against CIN's 29-point implied total and the riskiest single piece.
+
+**Exposure:** Pollard, Tate, Warren, Coleman, Jacobs and Taylor in 2 lineups each. Corum dropped out entirely.
+
+**Deliberate fade: CIN-CAR (55.5).** That is where the field goes: Chase 33%, Hubbard 28%, Burrow 22%. A CIN-CAR shootout is the set's weakest script, and in that game the Panthers DST busts too.
 
 ## Evidence
 
-**Engine v4 pick:** regrade 148.5 ± 18.8, #1 of finalists; #1 in all 4 stress worlds.
+**Fresh-world head-to-head on the v5 model, 24 seeds:**
 
-**Ultimate search:** 4 workers × 30 starts, million objective.
-- 6 of 8 best portfolios independently rebuilt L3.
-- None beat v4 on fresh slates.
+| Comparison | Mean edge | Std error | Wins |
+|---|---|---|---|
+| v5 over v4 | +15.1 | 5.8 | 18 / 24 |
+| Mix h1 (v4 Ward + v5 Mayfield + Richardson) over v4 | +14.5 | 5.1 | 15 / 20 |
+| v5 over mix h1 | +2.1 | 4.8 | 12 / 20 |
 
-**Fresh-world head-to-head:** 15 seeds/worlds. v4 vs the closest challenger (ultimate w2_1, which replaces L1 with Love/Watson/J. Smith):
+**Per lineup (12 seeds):**
 
-| Test | v4 wins | w2_1 wins |
+| Lineup | Top-3 per 10k | Mean pts |
 |---|---|---|
-| Base seeds (11) | 7 | 4 |
-| Robustness worlds (4) | 1 | 3 |
-| Scenario run (1) | 1 | 0 |
+| v5 Mayfield (Olave/Pollard) | 4.38 | 137.8 |
+| v4 Mayfield (Hurst/Lamb) | 4.03 | 135.0 |
+| v5 Ward (Jacobs/London/Panthers) | 3.79 | 136.8 |
+| v4 Ward (Corum/Bengals) | 3.73 | 136.2 |
+| Richardson (in both) | 7.10 | 145.1 |
 
-**Swap search:**
-- Without house rules, it found +25% from 4-Titans / 4-Bucs no-bring-back versions.
-- Rejected: they break the ≤3-per-team rule (lesson 6, "four Rams in a busted game") and the bring-back rule.
-- With rules enforced, no 2- or 3-swap improves v4 (it is a local optimum).
+The Mayfield lineup is a straight upgrade. The two Ward lineups are even on their own, but v5's version shares fewer players with the Mayfield lineup, so the set as a whole scores higher.
 
-**Robustness worlds** (chalk +30% owned, chalk −25%, late-news cuts, IND-TEN dud): v4 beats the v1 set in all 4.
+**Scenario worlds (one seed each):**
 
-**Self-eval:** validator PASS, no injury flags, no field duplicates, P(≥1 cashes) 82.4% at a cash line of 142.1.
+| Scenario | v4 | v5 | Mix h1 |
+|---|---|---|---|
+| Chalk owned 25% less | 378.2 | 377.5 | 372.3 |
+| Chalk owned 30% more | 307.1 | 313.7 | 310.5 |
+| CIN-CAR shootout (+10%) | 291.6 | 291.3 | 293.3 |
+| IND-TEN dud (−10%) | 215.4 | 205.6 | 209.0 |
+
+There is no scenario where v5 breaks down. The IND-TEN dud costs it the most, which is expected since that game is its core.
+
+**Self-eval:** validator PASS, no injury flags, no field duplicates, P(≥1 cashes) 83.5% at a cash line of 142.1.
 
 | L | proj | top-3 per 10k | top-15 per 1k | cash % |
 |---|---|---|---|---|
-| 1 | 138.2 | 7.3 | 2.7 | 51% |
-| 2 | 137.9 | 3.8 | 1.2 | 40% |
-| 3 | 147.6 | 16.3 | 5.8 | 62% |
+| 1 | 147.3 | 15.0 | 5.3 | 62% |
+| 2 | 138.5 | 8.9 | 3.0 | 49% |
+| 3 | 137.6 | 3.6 | 1.5 | 46% |
 
-## Kendall's gut lineups (graded on the same fresh worlds)
+## Late swap
+
+Coleman (L1, L3) and Lamb (L1) are in 4:25 games, so their inactives post about 2:55 PM, after the 1:00 lock. If either is ruled out, swap only to another 4:25 player at the same or lower salary.
+
+## Kendall's gut lineups (graded against v4 on the v4 worlds; v5 grades higher still)
 
 | Set | Score (mean of seeds) | Top-3 per 10k |
 |---|---|---|

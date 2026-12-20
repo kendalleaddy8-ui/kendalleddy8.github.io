@@ -4,81 +4,46 @@
   "validator": "PASS",
   "injury_flags": "none"
  },
- "warnings": [],
+ "warnings": [
+  "L3: Panthers DST faces CIN implied 29.2 (cheap-salary punt?)"
+ ],
  "exposure": {
-  "Jonathan Taylor": 2,
-  "Jonah Coleman": 2,
+  "Tony Pollard": 2,
   "Carnell Tate": 2,
-  "Blake Corum": 2,
-  "CeeDee Lamb": 2
+  "Tyler Warren": 2,
+  "Jonah Coleman": 2,
+  "Josh Jacobs": 2,
+  "Jonathan Taylor": 2
  },
  "qbs": [
-  "Cam Ward",
+  "Anthony Richardson",
   "Baker Mayfield",
-  "Anthony Richardson"
+  "Cam Ward"
  ],
  "dsts": [
+  "Giants",
   "Bengals",
-  "Falcons",
-  "Giants"
+  "Panthers"
  ],
  "cash": {
   "per_lineup_pct": [
-   51.3,
-   39.5,
-   62.0
+   61.7,
+   49.0,
+   46.0
   ],
-  "any_pct": 82.4,
+  "any_pct": 83.5,
   "cash_line": 142.1,
   "note": "synthetic field is softer than a real one: discount ~5-15 points"
  },
  "per_lineup": [
   {
    "lineup": 1,
-   "salary": 49700,
-   "proj": 138.2,
-   "own_sum": 101.0,
-   "top3_per10k": 7.33,
-   "top15_per1k": 2.67,
-   "top150_pct": 1.53,
-   "field_dups": [
-    0,
-    0,
-    0
-   ],
-   "swappable_after_first_window": [
-    "Jonah Coleman",
-    "Blake Corum"
-   ],
-   "cash_pct": 51.3
-  },
-  {
-   "lineup": 2,
-   "salary": 49700,
-   "proj": 137.9,
-   "own_sum": 92.0,
-   "top3_per10k": 3.8,
-   "top15_per1k": 1.23,
-   "top150_pct": 0.73,
-   "field_dups": [
-    0,
-    0,
-    0
-   ],
-   "swappable_after_first_window": [
-    "CeeDee Lamb",
-    "Blake Corum"
-   ],
-   "cash_pct": 39.5
-  },
-  {
-   "lineup": 3,
    "salary": 50000,
-   "proj": 147.6,
-   "own_sum": 116.0,
-   "top3_per10k": 16.27,
-   "top15_per1k": 5.75,
-   "top150_pct": 2.92,
+   "proj": 147.3,
+   "own_sum": 121.0,
+   "top3_per10k": 15.0,
+   "top15_per1k": 5.29,
+   "top150_pct": 2.75,
    "field_dups": [
     0,
     0,
@@ -88,12 +53,46 @@
     "CeeDee Lamb",
     "Jonah Coleman"
    ],
-   "cash_pct": 62.0
+   "cash_pct": 61.7
+  },
+  {
+   "lineup": 2,
+   "salary": 50000,
+   "proj": 138.5,
+   "own_sum": 90.0,
+   "top3_per10k": 8.87,
+   "top15_per1k": 2.97,
+   "top150_pct": 1.56,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [],
+   "cash_pct": 49.0
+  },
+  {
+   "lineup": 3,
+   "salary": 50000,
+   "proj": 137.6,
+   "own_sum": 81.0,
+   "top3_per10k": 3.6,
+   "top15_per1k": 1.47,
+   "top150_pct": 1.1,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Jonah Coleman"
+   ],
+   "cash_pct": 46.0
   }
  ],
  "portfolio_grade": {
-  "A": 173.0,
-  "B": 169.1,
-  "C": 256.5
+  "A": 152.0,
+  "B": 132.6,
+  "C": 258.5
  }
 }

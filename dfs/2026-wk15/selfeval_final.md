@@ -4,15 +4,15 @@
 |---|---|
 | validator | PASS |
 | injury_flags | none |
-| QBs | Cam Ward / Baker Mayfield / Anthony Richardson |
-| DSTs | Bengals / Falcons / Giants |
-| exposure 2+ | {'Jonathan Taylor': 2, 'Jonah Coleman': 2, 'Carnell Tate': 2, 'Blake Corum': 2, 'CeeDee Lamb': 2} |
-| P(>=1 cashes) | 82.4% (cash line 142.1) |
+| QBs | Anthony Richardson / Baker Mayfield / Cam Ward |
+| DSTs | Giants / Bengals / Panthers |
+| exposure 2+ | {'Tony Pollard': 2, 'Carnell Tate': 2, 'Tyler Warren': 2, 'Jonah Coleman': 2, 'Josh Jacobs': 2, 'Jonathan Taylor': 2} |
+| P(>=1 cashes) | 83.5% (cash line 142.1) |
 
 | L | $ | proj | top-3/10k | top-15/1k | top-150 % | cash % | dups |
 |---|---|---|---|---|---|---|---|
-| 1 | 49,700 | 138.2 | 7.33 | 2.67 | 1.53 | 51.3 | [0, 0, 0] |
-| 2 | 49,700 | 137.9 | 3.8 | 1.23 | 0.73 | 39.5 | [0, 0, 0] |
-| 3 | 50,000 | 147.6 | 16.27 | 5.75 | 2.92 | 62.0 | [0, 0, 0] |
+| 1 | 50,000 | 147.3 | 15.0 | 5.29 | 2.75 | 61.7 | [0, 0, 0] |
+| 2 | 50,000 | 138.5 | 8.87 | 2.97 | 1.56 | 49.0 | [0, 0, 0] |
+| 3 | 50,000 | 137.6 | 3.6 | 1.47 | 1.1 | 46.0 | [0, 0, 0] |
 
-**Warnings:** none
+**Warnings:** L3: Panthers DST faces CIN implied 29.2 (cheap-salary punt?)
