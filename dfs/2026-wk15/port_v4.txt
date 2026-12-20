@@ -1,0 +1,65 @@
+[v4] 167 players · 1653 candidates · places [3, 15, 150] weights [np.float64(40.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 144.5 · B 146.8 · C 175.0 · mean(B,C) 160.9
+start 1: A 126.8 · B 85.9 · C 154.7 · mean(B,C) 120.3
+start 2: A 104.9 · B 109.7 · C 100.0 · mean(B,C) 104.8
+start 3: A 122.7 · B 133.5 · C 125.7 · mean(B,C) 129.6
+start 4: A 109.5 · B 124.4 · C 127.9 · mean(B,C) 126.2
+start 5: A 116.0 · B 83.4 · C 168.7 · mean(B,C) 126.0
+start 6: A 108.0 · B 80.1 · C 91.2 · mean(B,C) 85.6
+start 7: A 135.2 · B 161.4 · C 138.1 · mean(B,C) 149.7
+start 8: A 131.5 · B 84.5 · C 185.3 · mean(B,C) 134.9
+start 9: A 113.2 · B 60.0 · C 180.3 · mean(B,C) 120.2
+start 10: A 101.7 · B 75.9 · C 170.3 · mean(B,C) 123.1
+start 11: A 132.4 · B 174.0 · C 149.5 · mean(B,C) 161.7
+start 12: A 112.6 · B 57.8 · C 206.5 · mean(B,C) 132.2
+start 13: A 173.0 · B 169.1 · C 256.5 · mean(B,C) 212.8
+start 14: A 113.1 · B 96.2 · C 115.6 · mean(B,C) 105.9
+start 15: A 104.0 · B 77.5 · C 137.5 · mean(B,C) 107.5
+start 16: A 117.3 · B 167.1 · C 160.1 · mean(B,C) 163.6
+start 17: A 107.8 · B 85.9 · C 130.5 · mean(B,C) 108.2
+start 18: A 114.8 · B 91.6 · C 169.6 · mean(B,C) 130.6
+start 19: A 123.9 · B 142.4 · C 129.5 · mean(B,C) 136.0
+start 20: A 120.3 · B 60.7 · C 124.4 · mean(B,C) 92.6
+start 21: A 155.3 · B 166.1 · C 127.1 · mean(B,C) 146.6
+start 22: A 131.3 · B 124.9 · C 136.1 · mean(B,C) 130.5
+start 23: A 85.2 · B 71.9 · C 61.9 · mean(B,C) 66.9
+
+PICK (best mean B,C): A 173.0 B 169.1 C 256.5
+TEST Joe Burrow+Ja'Marr Chase: A 146.0 B 140.2 C 245.8 · mean(B,C) 193.0 vs pick 212.8
+TEST Bryce Young+Tetairoa McMillan: A 137.7 B 152.7 C 226.5 · mean(B,C) 189.6 vs pick 212.8
+TEST Ja'Marr Chase+Matthew Golden+Tony Pollard+Jonathan Taylor: A 137.5 B 145.6 C 240.4 · mean(B,C) 193.0 vs pick 212.8
+
+L1 $50,000 proj 147.6 own 116% · top-3 16.27/10k · top-15 5.75/1k · top-150 2.92% · field dups [0, 0, 0]
+   QB   Anthony Richardson     IND $5,500  23.7 own 18.0% 1:00
+   RB   Tony Pollard           TEN $7,200  22.5 own 16.0% 1:00
+   RB   Sean Tucker            TB $4,200  15.4 own 30.0% 1:00
+   WR   Carnell Tate           TEN $6,900  18.6 own 15.0% 1:00
+   WR   Anthony Gould          IND $3,500   8.3 own  4.0% 1:00
+   WR   CeeDee Lamb            DAL $8,800  22.2 own 10.0% 4:25
+   TE   Tyler Warren           IND $4,300  10.2 own  8.0% 1:00
+   FLEX Jonah Coleman          DEN $6,700  20.1 own 12.0% 4:25
+   DST  Giants                 NYG $2,900   6.6 own  3.5% 1:00
+
+L2 $49,700 proj 138.2 own 101% · top-3 7.33/10k · top-15 2.67/1k · top-150 1.53% · field dups [0, 0, 0]
+   QB   Cam Ward               TEN $6,100  20.0 own  4.0% 1:00
+   RB   Jonathan Taylor        IND $7,300  21.6 own 14.0% 1:00
+   RB   Jonah Coleman          DEN $6,700  20.1 own 12.0% 4:25
+   WR   Carnell Tate           TEN $6,900  18.6 own 15.0% 1:00
+   WR   KC Concepcion          CLE $5,800  13.8 own  9.0% 1:00
+   WR   Xavier Restrepo        TEN $3,500   7.6 own  3.6% 1:00
+   TE   Cade Otton             TB $3,500   8.1 own  8.2% 1:00
+   FLEX Blake Corum            LAR $7,000  21.8 own 32.0% 4:25
+   DST  Bengals                CIN $2,900   6.6 own  3.6% 1:00
+
+L3 $49,700 proj 137.9 own 92% · top-3 3.80/10k · top-15 1.23/1k · top-150 0.73% · field dups [0, 0, 0]
+   QB   Baker Mayfield         TB $5,400  19.4 own  3.0% 1:00
+   RB   Jonathan Taylor        IND $7,300  21.6 own 14.0% 1:00
+   RB   Josh Jacobs            GB $6,300  20.1 own 15.0% 1:00
+   WR   Emeka Egbuka           TB $5,000  12.6 own  9.0% 1:00
+   WR   Ted Hurst              TB $4,200   9.3 own  5.5% 1:00
+   WR   CeeDee Lamb            DAL $8,800  22.2 own 10.0% 4:25
+   TE   Juwan Johnson          NO $3,400   5.5 own  1.3% 1:00
+   FLEX Blake Corum            LAR $7,000  21.8 own 32.0% 4:25
+   DST  Falcons                ATL $2,300   5.3 own  2.1% 1:00
+exposure: Jonathan Taylor 2/3, Blake Corum 2/3, Jonah Coleman 2/3, Carnell Tate 2/3, CeeDee Lamb 2/3
+VALIDATOR: PASS
