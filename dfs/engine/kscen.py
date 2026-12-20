@@ -18,18 +18,18 @@ def scenarios(S):
     sc = {}
     T = {t: pct(tsum(S, t)) for t in set(team)}
     g = lambda t: T.get(t, np.full(len(S), .5))
-    sc["DET smash (top 20%)"] = g("DET") > .8
-    sc["TEN-DET shootout (both top 30%)"] = (g("DET") > .7) & (g("TEN") > .7)
-    sc["DET dud (bottom 30%)"] = g("DET") < .3
-    sc["CHI rout in wind (CHI top 25%, MIA bottom 35%)"] = (g("CHI") > .75) & (g("MIA") < .35)
-    sc["KC-CIN shootout (both top 30%)"] = (g("KC") > .7) & (g("CIN") > .7)
-    sc["PHI-IND shootout (both top 30%)"] = (g("PHI") > .7) & (g("IND") > .7)
-    sc["CAR smash (top 20%)"] = g("CAR") > .8
-    late = sum(g(t) for t in ["LV", "LAC", "SF", "LAR", "SEA", "NYG"]) / 6
+    sc["CIN-CAR shootout (both top 30%)"] = (g("CIN") > .7) & (g("CAR") > .7)
+    sc["CIN dud (bottom 30%)"] = g("CIN") < .3
+    sc["IND-TEN shootout (both top 30%)"] = (g("IND") > .7) & (g("TEN") > .7)
+    sc["GB rout (GB top 25%, MIA bottom 35%)"] = (g("GB") > .75) & (g("MIA") < .35)
+    sc["DAL-LAR shootout (both top 30%)"] = (g("DAL") > .7) & (g("LAR") > .7)
+    sc["DEN smash (top 20%)"] = g("DEN") > .8
+    sc["CLE smash (top 20%)"] = g("CLE") > .8
+    late = sum(g(t) for t in ["NYJ", "ARI", "DAL", "LAR", "DEN", "LV"]) / 6
     sc["Late games explode (top 20%)"] = pct(late) > .8
-    chalk = [n for n in ["Sione Vaki", "Chuba Hubbard", "Carnell Tate", "Kyle Monangai", "Zach Charbonnet"] if n in ix]
+    chalk = [n for n in ["Ja'Marr Chase", "Blake Corum", "Sean Tucker", "Chuba Hubbard", "Joe Burrow"] if n in ix]
     cs = pct(S[:, [ix[n] for n in chalk]].sum(1))
-    sc["Chalk busts (Vaki/Hubbard/Tate/Monangai/Charbonnet bottom 30%)"] = cs < .3
+    sc["Chalk busts (Chase/Corum/Tucker/Hubbard/Burrow bottom 30%)"] = cs < .3
     sc["Chalk hits (top 30%)"] = cs > .7
     return sc
 

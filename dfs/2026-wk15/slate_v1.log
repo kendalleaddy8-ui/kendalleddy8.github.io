@@ -4,32 +4,31 @@
   $ /usr/local/bin/python3 -u fieldprep.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v1.npz
   $ /usr/local/bin/python3 -u portfolio.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v1.npz --n 3 --tag 
   $ /usr/local/bin/python3 -u regrade.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v1.npz v1
-EN $3,500 proj   8.3 1:00 
-   DST Buccaneers             TB  vs NO  $3,400 proj   8.7 1:00 
+  $ /usr/local/bin/python3 -u stress.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v1.npz v1 --boost Shed
+  $ /usr/local/bin/python3 -u stress.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v1.npz v1 --boost Joe 
+  $ /usr/local/bin/python3 -u stress.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v1.npz v1 --boost Anth
+  $ /usr/local/bin/python3 -u stress.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v1.npz v1 --boost Blak
+  FINAL = PICK (6-world mean 159.1, worst 87.7)
+  $ /usr/local/bin/python3 -u selfeval.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v1.npz lineups_FINAL
+# Self-evaluation — lineups_FINAL.csv
 
-LINEUP 2: $50,000 · med 137.1 · p99 230.8 · P>=200 5.07% · own~128%
-   WR  Ja'Marr Chase          CIN vs CAR $8,100 proj  23.1 1:00 
-   RB  Jonah Coleman          DEN vs LV  $6,700 proj  22.8 4:25 
-   WR  Tetairoa McMillan      CAR vs CIN $6,400 proj  15.7 1:00 
-   QB  Bryce Young            CAR vs CIN $6,300 proj  19.4 1:00 
-   RB  Josh Jacobs            GB  vs MIA $6,300 proj  20.7 1:00 
-   WR  Jalen Coker            CAR vs CIN $5,400 proj  13.5 1:00 
-   RB  Sean Tucker            TB  vs NO  $4,200 proj  15.4 1:00 
-   DST Broncos                DEN vs LV  $3,500 proj   7.3 4:25 
-   TE  Gunnar Helm            TEN vs IND $3,100 proj   5.6 1:00 
+| Check | Result |
+|---|---|
+| validator | PASS |
+| injury_flags | none |
+| QBs | Kedon Slovis / Anthony Richardson / Cam Ward |
+| DSTs | Broncos / Giants / Bengals |
+| exposure 2+ | {'Jonathan Taylor': 2, 'Josh Jacobs': 2, 'Jonah Coleman': 2, 'Sean Tucker': 2, 'Carnell Tate': 2, 'CeeDee Lamb': 2} |
+| P(>=1 cashes) | 83.1% (cash line 142.2) |
 
-LINEUP 3: $49,600 · med 132.7 · p99 220.1 · P>=200 3.20% · own~110%
-   WR  Matthew Golden         GB  vs MIA $7,600 proj  18.0 1:00 
-   RB  Tony Pollard           TEN vs IND $7,200 proj  22.5 1:00 
-   RB  Blake Corum            LAR vs DAL $7,000 proj  21.8 4:25 
-   WR  Carnell Tate           TEN vs IND $6,900 proj  18.1 1:00 
-   QB  Jordan Love            GB  vs MIA $6,000 proj  21.9 1:00 
-   RB  Ollie Gordon II        MIA vs GB  $5,400 proj  13.5 1:00 QUESTIONABLE
-   WR  Marvin Harrison Jr.    HOU vs JAC $4,000 proj   9.0 1:00 
-   TE  Jonnu Smith            GB  vs MIA $2,800 proj   6.1 1:00 
-   DST Browns                 CLE vs NYG $2,700 proj   7.2 1:00 
+| L | $ | proj | top-3/10k | top-15/1k | top-150 % | cash % | dups |
+|---|---|---|---|---|---|---|---|
+| 1 | 50,000 | 137.5 | 4.87 | 1.95 | 1.01 | 44.2 | [0, 0, 0] |
+| 2 | 50,000 | 148.6 | 17.73 | 6.38 | 3.18 | 63.6 | [0, 0, 0] |
+| 3 | 49,800 | 138.5 | 5.33 | 2.16 | 1.22 | 48.3 | [0, 0, 0] |
 
-Angle table (best P>=target per QB): Anthony Richardson 6.78% · Bryce Young 5.07% · Joe Burrow 5.01% · Jordan Love 4.60% · Spencer Rattler 4.07% · Geno Smith 3.91% · Baker Mayfield 3.76% · Cam Ward 3.72% · Shedeur Sanders 3.52% · Bo Nix 3.44% · Matthew Stafford 3.05% · Jayden Daniels 3.00%
+**Warnings:** none
+Geno Smith 3.91% · Baker Mayfield 3.76% · Cam Ward 3.72% · Shedeur Sanders 3.52% · Bo Nix 3.44% · Matthew Stafford 3.05% · Jayden Daniels 3.00%
 VALIDATOR: PASS
 Questionable in pool (have a pivot): Malik Willis, Ollie Gordon II, Samaje Perine, Jake Ferguson
 1413 -> 1493 candidates
@@ -96,3 +95,70 @@ L3 $50,000 proj 137.5 own 80% · top-3 4.87/10k · top-15 1.95/1k · top-150 1.0
    DST  Broncos                DEN $3,500   7.3 own  3.7% 4:25
 exposure: Jonathan Taylor 2/3, Jonah Coleman 2/3, Josh Jacobs 2/3, CeeDee Lamb 2/3, Carnell Tate 2/3, Sean Tucker 2/3
 VALIDATOR: PASS
+world N0 ready
+world N1 ready
+world N2 ready
+world N3 ready
+world N4 ready
+world N5 ready
+world N6 ready
+world N7 ready
+
+mean over 10 projection-noise worlds (± s.e.), worst:
+  PICK                                              159.1 ± 19.3 · worst  87.7 · Kedon Slovis / Anthony Richardson / Cam Ward
+  finalist1                                         145.8 ± 13.8 · worst  77.9 · Anthony Richardson / Baker Mayfield / Cam Ward
+  TEST Ja'Marr Chase+Matthew Golden+Tony Pollard+Jonathan Taylor  125.4 ± 14.1 · worst  68.1 · Anthony Richardson / Cam Ward / Jordan Love
+  finalist5                                         123.8 ± 12.3 · worst  72.2 · Bo Nix / Anthony Richardson / Jordan Love
+  finalist2                                         123.2 ± 11.9 · worst  62.0 · Anthony Richardson / Cam Ward / J.J. McCarthy
+  finalist3                                         115.1 ± 17.7 · worst  54.1 · Jordan Love / Spencer Rattler / Bo Nix
+  finalist4                                         114.4 ± 11.4 · worst  71.9 · Anthony Richardson / Jordan Love / Cam Ward
+stress world: {'Shedeur Sanders': 1.15} (fat +0.15) — base = final set C
+  PICK                                          base  267.9 · stress  140.4
+  finalist1                                     base  200.8 · stress  139.5
+  finalist2                                     base  208.0 · stress  109.6
+  finalist3                                     base  264.1 · stress  108.0
+  finalist4                                     base  197.4 · stress   96.1
+  finalist5                                     base  182.2 · stress  123.8
+  TEST Ja'Marr Chase+Matthew Golden+Tony Pollard+Jonathan Taylor base  227.8 · stress  111.6
+stress world: {'Joe Burrow': 1.15, 'Bryce Young': 1.15} (fat +0.15) — base = final set C
+  PICK                                          base  267.9 · stress  138.5
+  finalist1                                     base  200.8 · stress  137.9
+  finalist2                                     base  208.0 · stress  105.3
+  finalist3                                     base  264.1 · stress  103.5
+  finalist4                                     base  197.4 · stress   95.2
+  finalist5                                     base  182.2 · stress  121.0
+  TEST Ja'Marr Chase+Matthew Golden+Tony Pollard+Jonathan Taylor base  227.8 · stress  108.4
+stress world: {'Anthony Richardson': 1.15, 'Jonathan Taylor': 1.15} (fat +0.15) — base = final set C
+  PICK                                          base  267.9 · stress  167.4
+  finalist1                                     base  200.8 · stress  157.3
+  finalist2                                     base  208.0 · stress  125.2
+  finalist3                                     base  264.1 · stress  116.4
+  finalist4                                     base  197.4 · stress  122.3
+  finalist5                                     base  182.2 · stress  143.1
+  TEST Ja'Marr Chase+Matthew Golden+Tony Pollard+Jonathan Taylor base  227.8 · stress  130.1
+stress world: {'Blake Corum': 0.8, "Ja'Marr Chase": 0.85} (fat +0.15) — base = final set C
+  PICK                                          base  267.9 · stress  165.7
+  finalist1                                     base  200.8 · stress  168.5
+  finalist2                                     base  208.0 · stress  130.7
+  finalist3                                     base  264.1 · stress  130.4
+  finalist4                                     base  197.4 · stress  112.3
+  finalist5                                     base  182.2 · stress   96.9
+  TEST Ja'Marr Chase+Matthew Golden+Tony Pollard+Jonathan Taylor base  227.8 · stress  127.5
+# Self-evaluation — lineups_FINAL.csv
+
+| Check | Result |
+|---|---|
+| validator | PASS |
+| injury_flags | none |
+| QBs | Kedon Slovis / Anthony Richardson / Cam Ward |
+| DSTs | Broncos / Giants / Bengals |
+| exposure 2+ | {'Jonathan Taylor': 2, 'Josh Jacobs': 2, 'Jonah Coleman': 2, 'Sean Tucker': 2, 'Carnell Tate': 2, 'CeeDee Lamb': 2} |
+| P(>=1 cashes) | 83.1% (cash line 142.2) |
+
+| L | $ | proj | top-3/10k | top-15/1k | top-150 % | cash % | dups |
+|---|---|---|---|---|---|---|---|
+| 1 | 50,000 | 137.5 | 4.87 | 1.95 | 1.01 | 44.2 | [0, 0, 0] |
+| 2 | 50,000 | 148.6 | 17.73 | 6.38 | 3.18 | 63.6 | [0, 0, 0] |
+| 3 | 49,800 | 138.5 | 5.33 | 2.16 | 1.22 | 48.3 | [0, 0, 0] |
+
+**Warnings:** none

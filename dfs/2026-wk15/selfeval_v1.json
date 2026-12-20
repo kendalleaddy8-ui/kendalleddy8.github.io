@@ -1,0 +1,135 @@
+{
+ "lineups": 3,
+ "checks": {
+  "validator": "PASS",
+  "injury_flags": "none"
+ },
+ "warnings": [],
+ "exposure": {
+  "Jonathan Taylor": 2,
+  "Josh Jacobs": 2,
+  "Jonah Coleman": 2,
+  "Sean Tucker": 2,
+  "Carnell Tate": 2,
+  "CeeDee Lamb": 2
+ },
+ "qbs": [
+  "Kedon Slovis",
+  "Anthony Richardson",
+  "Cam Ward"
+ ],
+ "dsts": [
+  "Broncos",
+  "Giants",
+  "Bengals"
+ ],
+ "cash": {
+  "per_lineup_pct": [
+   44.2,
+   63.6,
+   48.3
+  ],
+  "any_pct": 83.1,
+  "cash_line": 142.2,
+  "note": "synthetic field is softer than a real one: discount ~5-15 points"
+ },
+ "per_lineup": [
+  {
+   "lineup": 1,
+   "salary": 50000,
+   "proj": 137.5,
+   "own_sum": 80.0,
+   "top3_per10k": 4.87,
+   "top15_per1k": 1.95,
+   "top150_pct": 1.01,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Kedon Slovis",
+    "Adonai Mitchell",
+    "Harrison Wallace III",
+    "Trey McBride",
+    "Jonah Coleman",
+    "Broncos"
+   ],
+   "cash_pct": 44.2
+  },
+  {
+   "lineup": 2,
+   "salary": 50000,
+   "proj": 148.6,
+   "own_sum": 116.0,
+   "top3_per10k": 17.73,
+   "top15_per1k": 6.38,
+   "top150_pct": 3.18,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "CeeDee Lamb",
+    "Jonah Coleman"
+   ],
+   "cash_pct": 63.6
+  },
+  {
+   "lineup": 3,
+   "salary": 49800,
+   "proj": 138.5,
+   "own_sum": 99.0,
+   "top3_per10k": 5.33,
+   "top15_per1k": 2.16,
+   "top150_pct": 1.22,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "CeeDee Lamb"
+   ],
+   "cash_pct": 48.3
+  }
+ ],
+ "portfolio_grade": {
+  "A": 163.2,
+  "B": 163.4,
+  "C": 267.9
+ },
+ "regrade": [
+  [
+   "PICK",
+   159.1,
+   87.7
+  ],
+  [
+   "finalist1",
+   145.8,
+   77.9
+  ],
+  [
+   "TEST Ja'Marr Chase+Matthew Golden+Tony Pollard+Jonathan Taylor",
+   125.4,
+   68.1
+  ],
+  [
+   "finalist5",
+   123.8,
+   72.2
+  ],
+  [
+   "finalist2",
+   123.2,
+   62.0
+  ],
+  [
+   "finalist3",
+   115.1,
+   54.1
+  ]
+ ]
+}
