@@ -1,0 +1,30 @@
+unforced set: A 173.0 B 169.1 C 256.5 · mean(B,C) 212.8
+
+Joe Burrow           slot L2 · mean(B,C)  199.2 (94% of unforced) · A 138.4
+   QB Joe Burrow · RB Jonathan Taylor · RB Sean Tucker · WR CeeDee Lamb · WR Ja'Marr Chase · WR Jalen Coker · TE Mason Taylor · TE Mike Gesicki · DST Browns · $50000
+
+Bryce Young          slot L2 · mean(B,C)  189.6 (89% of unforced) · A 137.7
+   QB Bryce Young · RB Chase Brown · RB Josh Jacobs · RB Sean Tucker · WR Ja'Marr Chase · WR Tetairoa McMillan · WR Jalen Coker · TE Jonnu Smith · DST Broncos · $49600
+
+Jordan Love          slot L1 · mean(B,C)  210.6 (99% of unforced) · A 170.6
+   QB Jordan Love · RB Bijan Robinson · RB Jonathan Taylor · RB Sean Tucker · WR Christian Watson · WR Carnell Tate · WR Caleb Douglas · TE Jonnu Smith · DST Bengals · $50000
+
+Shedeur Sanders      slot L2 · mean(B,C)  210.2 (99% of unforced) · A 148.6
+   QB Shedeur Sanders · RB Blake Corum · RB Josh Jacobs · RB Sean Tucker · WR CeeDee Lamb · WR KC Concepcion · WR Jerry Jeudy · TE Isaiah Likely · DST Commanders · $49900
+
+Bo Nix               slot L2 · mean(B,C)  194.2 (91% of unforced) · A 149.0
+   QB Bo Nix · RB Jonathan Taylor · RB Blake Corum · RB Sean Tucker · WR KC Concepcion · WR Pat Bryant · WR Courtland Sutton · TE Brock Bowers · DST Buccaneers · $49500
+
+Dak Prescott         slot L2 · mean(B,C)  199.0 (94% of unforced) · A 150.6
+   QB Dak Prescott · RB Jonathan Taylor · RB Blake Corum · RB Sean Tucker · WR CeeDee Lamb · WR George Pickens · WR Reggie Virgil · TE Mitchell Evans · DST Colts · $50000
+
+Jayden Daniels       slot L2 · mean(B,C)  223.5 (105% of unforced) · A 156.4
+   QB Jayden Daniels · RB Jonathan Taylor · RB Josh Jacobs · WR CeeDee Lamb · WR Drake London · RB Sean Tucker · WR Treylon Burks · TE Chig Okonkwo · DST Colts · $50000
+
+Fernando Mendoza     slot L2 · mean(B,C)  234.8 (110% of unforced) · A 157.7
+   QB Fernando Mendoza · RB Tony Pollard · RB RJ Harvey · RB Sean Tucker · WR CeeDee Lamb · WR Jalen Coker · WR Konata Mumpfield · TE Brock Bowers · DST Jaguars · $50000
+Traceback (most recent call last):
+  File "/home/user/kendalleddy8.github.io/dfs/engine/qbslot.py", line 12, in <module>
+    lk = {P.ix[q]} | {P.ix[e] for e in extra if e in P.ix}
+          ~~~~^^^
+KeyError: 'Matt Stafford'

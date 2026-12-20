@@ -1,0 +1,28 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Pace,PROE,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Anthony Richardson,Great,IND,TEN,QB,21.9,5500,1.5,47.5,47.5,1:00,,,,,,,23.73,35.59,23.0,18.0,QB,1
+Tony Pollard,Great,TEN,IND,RB,21.6,7200,-1.5,47.5,47.5,1:00,,,,,,,22.46,33.7,24.5,16.0,RB,1
+Sean Tucker,Great,TB,NO,RB,15.0,4200,-7.0,42.5,45.5,1:00,,,,,,,15.43,23.14,24.75,30.0,RB,1
+Carnell Tate,Great,TEN,IND,WR,18.0,6900,-1.5,47.5,47.5,1:00,,,,,,,18.62,31.65,24.5,15.0,WR,1
+Anthony Gould,Good,IND,TEN,WR,8.3,3500,1.5,47.5,47.5,1:00,,,,,,,8.26,13.63,23.0,4.0,WR,1
+CeeDee Lamb,Great,DAL,LAR,WR,21.7,8800,3.5,51.5,52.5,4:25,,,,,,,22.22,37.77,24.0,10.0,WR,1
+Tyler Warren,Good,IND,TEN,TE,10.5,4300,1.5,47.5,47.5,1:00,,,,,,,10.23,16.37,23.0,8.0,TE,1
+Jonah Coleman,Good,DEN,LV,RB,17.0,6700,-7.0,45.5,41.5,4:25,,,,,,,20.05,30.07,26.25,12.0,FLEX,1
+Giants,Average,NYG,CLE,DST,6.2,2900,-2.5,41.5,40.5,1:00,,,,,,,6.59,13.18,22.0,1.5,DST,1
+Bo Nix,Good,DEN,LV,QB,20.4,5800,-7.0,45.5,41.5,4:25,,,,,,,21.1,31.65,26.25,8.0,QB,2
+Jonathan Taylor,Great,IND,TEN,RB,21.4,7300,1.5,47.5,47.5,1:00,,,,,,,21.55,32.32,23.0,14.0,RB,2
+Tony Pollard,Great,TEN,IND,RB,21.6,7200,-1.5,47.5,47.5,1:00,,,,,,,22.46,33.7,24.5,16.0,RB,2
+Drake London,Great,ATL,WAS,WR,16.0,6500,5.5,41.5,46.5,1:00,,,,,,,16.05,27.29,18.0,9.0,WR,2
+Pat Bryant,Average,DEN,LV,WR,12.0,5300,-7.0,45.5,41.5,4:25,,,,,,,12.41,20.48,26.25,10.0,WR,2
+Courtland Sutton,Average,DEN,LV,WR,8.3,4100,-7.0,45.5,41.5,4:25,,,,,,,8.59,14.17,26.25,1.5,WR,2
+Brock Bowers,Shaky,LV,DEN,TE,14.0,6600,7.0,45.5,41.5,4:25,,,,,,,12.53,20.05,19.25,8.0,TE,2
+Sean Tucker,Great,TB,NO,RB,15.0,4200,-7.0,42.5,45.5,1:00,,,,,,,15.43,23.14,24.75,30.0,FLEX,2
+Bengals,Average,CIN,CAR,DST,6.4,2900,-3.5,55.5,47.5,1:00,,,,,,,6.64,13.28,29.5,1.5,DST,2
+Jayden Daniels,Average,WAS,ATL,QB,20.2,6500,-5.5,41.5,46.5,1:00,,,,,,,19.84,29.75,23.5,8.0,QB,3
+Jonathan Taylor,Great,IND,TEN,RB,21.4,7300,1.5,47.5,47.5,1:00,,,,,,,21.55,32.32,23.0,14.0,RB,3
+Jonah Coleman,Good,DEN,LV,RB,17.0,6700,-7.0,45.5,41.5,4:25,,,,,,,20.05,30.07,26.25,12.0,RB,3
+Brandon Aiyuk,Average,WAS,ATL,WR,6.5,3500,-5.5,41.5,46.5,1:00,,,,,,,6.16,10.16,23.5,1.5,WR,3
+Jahan Dotson,Average,ATL,WAS,WR,7.1,3500,5.5,41.5,46.5,1:00,,,,,,,6.52,10.75,18.0,1.5,WR,3
+CeeDee Lamb,Great,DAL,LAR,WR,21.7,8800,3.5,51.5,52.5,4:25,,,,,,,22.22,37.77,24.0,10.0,WR,3
+Chig Okonkwo,Good,WAS,ATL,TE,9.5,4100,-5.5,41.5,46.5,1:00,,,,,,,8.4,13.43,23.5,1.5,TE,3
+Blake Corum,Great,LAR,DAL,RB,20.8,7000,-3.5,51.5,52.5,4:25,,,,,,,21.82,32.74,27.5,32.0,FLEX,3
+Colts,Average,IND,TEN,DST,5.1,2500,1.5,47.5,47.5,1:00,,,,,,,5.06,10.11,23.0,1.5,DST,3
