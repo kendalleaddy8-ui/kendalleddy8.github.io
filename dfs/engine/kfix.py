@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from portfolio import Port
 W, npz, f, K = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]); fq = sys.argv[sys.argv.index("--force-qb") + 1] if "--force-qb" in sys.argv else None
 P = Port(W, npz); D = pd.read_csv(f); Ls = [[P.ix[n] for n in d.Name] for _, d in D.groupby("Lineup")]
-P.ok = lambda Ls: True  # user's own set: skip our house style rules (stack/bring-back); DK salary/slots still enforced by search
+if os.environ.get("KF_RULES") != "1": P.ok = lambda Ls: True  # KF_RULES=1 keeps house rules · user's own set: skip our house style rules (stack/bring-back); DK salary/slots still enforced by search
 show = lambda L: " · ".join(P.names[i] for i in L) + f" (${int(P.sal[L].sum()):,})"
 g = P.grade(Ls); print(f"AS-IS  A {g['A']:.1f} B {g['B']:.1f} C {g['C']:.1f} · mean(B,C) {(g['B']+g['C'])/2:.1f}")
 def run(start, locks, tag):

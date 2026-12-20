@@ -1,0 +1,32 @@
+set_v4.csv               score  298.1 (worst 155.3) · P(any top-3) 16.64/10k · P(any top-15)  6.42/1k · unique lineups 3
+   L1: alone top-3  3.36/10k · mean pts 136.3
+   L2: alone top-3  5.08/10k · mean pts 139.9
+   L3: alone top-3  8.22/10k · mean pts 148.6
+set_ult_w2_1.csv         score  338.1 (worst 142.4) · P(any top-3) 18.89/10k · P(any top-15)  7.26/1k · unique lineups 3
+   L1: alone top-3  5.69/10k · mean pts 142.9
+   L2: alone top-3  5.08/10k · mean pts 139.9
+   L3: alone top-3  8.22/10k · mean pts 148.6
+set_kfix.csv             score  361.9 (worst 204.1) · P(any top-3) 20.50/10k · P(any top-15)  7.59/1k · unique lineups 3
+   L1: alone top-3  4.53/10k · mean pts 136.0
+   L2: alone top-3  7.89/10k · mean pts 142.5
+   L3: alone top-3  8.22/10k · mean pts 148.6
+set_kfixA.csv            score  317.1 (worst 148.3) · P(any top-3) 17.69/10k · P(any top-15)  6.84/1k · unique lineups 3
+   L1: alone top-3  4.53/10k · mean pts 136.0
+   L2: alone top-3  5.08/10k · mean pts 139.9
+   L3: alone top-3  8.22/10k · mean pts 148.6
+set_kfixB.csv            score  342.4 (worst 211.1) · P(any top-3) 19.42/10k · P(any top-15)  7.16/1k · unique lineups 3
+   L1: alone top-3  3.36/10k · mean pts 136.3
+   L2: alone top-3  7.89/10k · mean pts 142.5
+   L3: alone top-3  8.22/10k · mean pts 148.6
+set_v4_mend.csv          score  305.6 (worst 135.8) · P(any top-3) 17.19/10k · P(any top-15)  6.53/1k · unique lineups 3
+   L1: alone top-3  3.36/10k · mean pts 136.3
+   L2: alone top-3  5.61/10k · mean pts 140.5
+   L3: alone top-3  8.22/10k · mean pts 148.6
+set_v4_dan.csv           score  241.1 (worst 105.4) · P(any top-3) 13.22/10k · P(any top-15)  5.34/1k · unique lineups 3
+   L1: alone top-3  3.36/10k · mean pts 136.3
+   L2: alone top-3  1.64/10k · mean pts 131.9
+   L3: alone top-3  8.22/10k · mean pts 148.6
+set_ult_w0_0.csv         score  264.6 (worst 115.4) · P(any top-3) 14.42/10k · P(any top-15)  5.91/1k · unique lineups 3
+   L1: alone top-3  2.83/10k · mean pts 139.6
+   L2: alone top-3  8.22/10k · mean pts 148.6
+   L3: alone top-3  3.36/10k · mean pts 136.3
