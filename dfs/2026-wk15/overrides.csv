@@ -21,25 +21,25 @@ Bryce Young,,1.026,12.0,,,FP ens x1.026
 Tetairoa McMillan,,,15.0,,,
 Jalen Coker,,,8.0,,,
 Tommy Tremble,,1.03,16.0,,,Waller doubtful -> TE1; DKN TE value
-Sean Tucker,,0.97,30.0,,leadRB,Irving OUT; most-cited value RB | SUN-AM early-down split w/ Josh Williams; season high 7 car
+Sean Tucker,,0.98,30.0,,leadRB,Irving OUT; most-cited value RB | SUN-AM x0.98 J. Williams passing downs
 Baker Mayfield,,,3.0,,,fantasyalarm 2%
-Emeka Egbuka,,0.98,9.0,,alphaWR,Mike Evans OUT -> WR1 | SUN-AM <50 yds in 5 of 6 despite WR1 role
-Anthony Richardson,,1.0506,23.0,,rushQB,"TEN last in pass DVOA, most QB rush TDs allowed; DKN rising buzz; TEN 8.4 YPA allowed (worst), 7 QB rush TD allowed | SUN-AM Featured in DKN Millionaire/GPP/picks articles -> own up"
-Jonathan Taylor,,1.02,14.0,,leadRB,SUN-AM 31 car vs PHI
-Tony Pollard,,1.025,16.0,,leadRB,no designation after full Fri practice | SUN-AM Daboll runs inside the 10; 37 car wk13
+Emeka Egbuka,,0.9776,9.0,,alphaWR,Mike Evans OUT -> WR1 | SUN-AM x0.94 Godwin back; <50 yds 5 of 6
+Anthony Richardson,,1.0506,23.0,,rushQB,"TEN last in pass DVOA, most QB rush TDs allowed; DKN rising buzz; TEN 8.4 YPA allowed (worst), 7 QB rush TD allowed"
+Jonathan Taylor,,,14.0,,leadRB,
+Tony Pollard,,1.025,16.0,,leadRB,no designation after full Fri practice | SUN-AM x1.025 Daboll runs inside 10; 37 car wk13
 Cam Ward,,1.02,4.0,,,FantasyLabs <5%; Gardner OUT
 Carnell Tate,,1.03,15.0,,alphaWR,two TEN WRs lost for season; IND CB Sauce Gardner OUT
-Anthony Gould,,,4.0,,,FantasyLabs <5%
-Tyler Warren,,1.02,8.0,,,FP ens x1.05 | SUN-AM no TD since wk2; IND RZ looks spread out
+Anthony Gould,,0.95,4.0,,,"FantasyLabs <5% | SUN-AM x0.95 snaps 56%, Burks/Dulin"
+Tyler Warren,,1.05,8.0,,,FP ens x1.05
 Laquon Treadwell,,,6.0,,,
 Jordan Love,,0.991,16.0,,,FantasyLabs >16%; FP ens x0.991
-Josh Jacobs,,0.99,15.0,,leadRB,"GB last in rush yds (73/g, 3.3 ypc) but 19 car/73% share wk14; GB -13.5; FP ens x1.022 only | SUN-AM finger/quad/illness, missed Thu practice; pass-first GB"
+Josh Jacobs,,0.9913,15.0,,leadRB,"GB last in rush yds (73/g, 3.3 ypc) but 19 car/73% share wk14; GB -13.5; FP ens x1.022 only | SUN-AM x0.97 finger/quad/illness, missed Thu"
 Matthew Golden,,,14.0,,alphaWR,
 Christian Watson,,1.021,9.0,,,FP ens x1.021
 Packers,,,12.0,,,"vs MIA, 1-12"
 Shedeur Sanders,,1.015,8.0,,rushQB,
 Harold Fannin Jr.,,0.971,15.0,,,NYG 5 TE TDs allowed; DKN TE value; FP ens x0.952
-KC Concepcion,,,9.0,,,
+KC Concepcion,,1.02,9.0,,,"SUN-AM x1.02 10 tgt wk14, Judkins OUT"
 Dylan Sampson,,1.04,6.0,,,Judkins OUT; NYG 154 rush yds/g since wk12; 49% snaps + receiving role
 Raheim Sanders,,1.03,6.0,,,Judkins OUT; NYG run D; 51% snaps
 Browns,,,9.0,,,
@@ -56,7 +56,7 @@ Bijan Robinson,,,12.0,,leadRB,
 Drake London,,1.0546,9.0,,alphaWR,FP ens x1.014; 29% TS / 32% air yds with Dalton; WAS 31st pass yds (DKN)
 Jayden Daniels,,,8.0,,rushQB,
 Bo Nix,,,8.0,,rushQB,
-Jonah Coleman,17.0,1.015,12.0,,leadRB,"Wk14: 14 car/39 yds; Harvey back from IR has 12 targets to Coleman's 2 over 2 games; keeps GL work | SUN-AM 5 rush TD in last 4, 3 vs LV wk11"
+Jonah Coleman,17.0,,12.0,,leadRB,Wk14: 14 car/39 yds; Harvey back from IR has 12 targets to Coleman's 2 over 2 games; keeps GL work
 Pat Bryant,,,10.0,,,
 Ashton Jeanty,,,7.0,,,
 Brock Bowers,,,8.0,,,Mendoza starting
@@ -76,6 +76,9 @@ Elic Ayomanor,,1.03,,,,Gardner OUT
 Tre Tucker,,,,,,Mendoza starting
 Broncos,,,,,,DEN -6.5; Mendoza starting
 RJ Harvey,13.5,,8.0,,,"receiving back since IR return (12 tgts in 2 gms), 15.1 DK pts wk14"
-Xavier Restrepo,,0.92,,,,SUN-AM <35 yds in 5 of last 6 (FP news)
-Ted Hurst,,1.03,,,,SUN-AM 4 TD in last 4
-Cade Otton,,1.03,,,,SUN-AM leads TEs in rec last 3 wks
+Xavier Restrepo,,0.92,,,,SUN-AM x0.92 <35 yds in 5 of 6
+Ted Hurst,,0.92,,,,SUN-AM x0.92 Godwin back (full Fri); wk13 w/ Godwin 3 tgt 2-37
+Cade Otton,,1.02,,,,SUN-AM x1.02 leads TEs in rec last 3; Godwin back offsets
+Giants,,0.98,,,,SUN-AM x0.98 Burns/Edmunds/Newsome out
+Bengals,,1.02,,,,"SUN-AM x1.02 CAR RT Moton out, Ekwonu Q"
+Falcons,,1.02,,,,"SUN-AM x1.02 WAS LT Tunsil IR, WRs thin"
