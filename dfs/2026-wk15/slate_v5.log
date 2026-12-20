@@ -1,0 +1,2 @@
+== ../2026-wk15
+  $ /usr/local/bin/python3 -u run_week.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 --n 3 --target 200 --cands 1100 --shared 4 --qbs Joe Burrow,Dak Prescott,J
