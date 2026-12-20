@@ -1,0 +1,60 @@
+{
+ "n": 3,
+ "tag": "v1",
+ "cands": 1100,
+ "shared": 4,
+ "starts": 20,
+ "min_base": 3.5,
+ "qbs": [
+  "Joe Burrow",
+  "Dak Prescott",
+  "Jayden Daniels",
+  "C.J. Stroud",
+  "Bryce Young",
+  "Cam Ward",
+  "Jordan Love",
+  "Bo Nix",
+  "Matthew Stafford",
+  "Anthony Richardson",
+  "Baker Mayfield",
+  "Geno Smith",
+  "Shedeur Sanders",
+  "J.J. McCarthy",
+  "Fernando Mendoza",
+  "Mason Rudolph",
+  "Spencer Rattler",
+  "Malik Willis",
+  "Jacoby Brissett",
+  "Kedon Slovis",
+  "Andy Dalton"
+ ],
+ "locks": [
+  "Shedeur Sanders+Tony Pollard+Jonathan Taylor+Pat Bryant+Ja'Marr Chase+Matthew Golden+Tommy Tremble+Zachariah Branch+Texans",
+  "Shedeur Sanders+Harold Fannin Jr.",
+  "Joe Burrow+Ja'Marr Chase+Tetairoa McMillan",
+  "Anthony Richardson+Jonathan Taylor",
+  "Jordan Love+Matthew Golden+Josh Jacobs",
+  "Baker Mayfield+Emeka Egbuka+Sean Tucker"
+ ],
+ "hunch": [
+  "Shedeur Sanders+Tony Pollard+Jonathan Taylor+Pat Bryant+Ja'Marr Chase+Matthew Golden+Tommy Tremble+Zachariah Branch+Texans",
+  "Ja'Marr Chase+Matthew Golden+Tony Pollard+Jonathan Taylor"
+ ],
+ "stress": [
+  [
+   "Shedeur Sanders:1.15"
+  ],
+  [
+   "Joe Burrow:1.15",
+   "Bryce Young:1.15"
+  ],
+  [
+   "Anthony Richardson:1.15",
+   "Jonathan Taylor:1.15"
+  ],
+  [
+   "Blake Corum:0.8",
+   "Ja'Marr Chase:0.85"
+  ]
+ ]
+}

@@ -1,0 +1,174 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary
+Joe Burrow,Good,CIN,CAR,QB,23.9,7200
+Dak Prescott,Poor,DAL,LAR,QB,18.3,6700
+Jayden Daniels,Average,WAS,ATL,QB,20.2,6500
+C.J. Stroud,Poor,HOU,JAC,QB,16.9,6400
+Bryce Young,Shaky,CAR,CIN,QB,18.7,6300
+Trevor Lawrence,Shaky,JAC,HOU,QB,18.3,6200
+Cam Ward,Average,TEN,IND,QB,19.5,6100
+Jordan Love,Great,GB,MIA,QB,22.5,6000
+Bo Nix,Good,DEN,LV,QB,20.4,5800
+Matthew Stafford,Average,LAR,DAL,QB,17.4,5700
+Anthony Richardson,Great,IND,TEN,QB,21.9,5500
+Baker Mayfield,Great,TB,NO,QB,19.6,5400
+Geno Smith,Good,NYJ,ARI,QB,18.3,5300
+Shedeur Sanders,Good,CLE,NYG,QB,18.2,5200
+J.J. McCarthy,Average,NYG,CLE,QB,16.0,5100
+Fernando Mendoza,Average,LV,DEN,QB,15.7,5000
+Mason Rudolph,Shaky,PIT,BAL,QB,15.3,4900
+Spencer Rattler,Average,NO,TB,QB,16.2,4800
+Malik Willis,Average,MIA,GB,QB,15.2,4700
+Jacoby Brissett,Poor,BAL,PIT,QB,11.7,4700
+Kedon Slovis,Average,ARI,NYJ,QB,16.0,4600
+Andy Dalton,Shaky,ATL,WAS,QB,13.9,4300
+Chuba Hubbard,Great,CAR,CIN,RB,23.4,8000
+Bijan Robinson,Good,ATL,WAS,RB,20.7,7700
+Jonathan Taylor,Great,IND,TEN,RB,21.4,7300
+Tony Pollard,Great,TEN,IND,RB,21.6,7200
+Blake Corum,Great,LAR,DAL,RB,20.8,7000
+Bhayshul Tuten,Average,JAC,HOU,RB,15.9,6900
+Javonte Williams,Average,DAL,LAR,RB,16.3,6800
+Jonah Coleman,Good,DEN,LV,RB,19.3,6700
+Chase Brown,Average,CIN,CAR,RB,15.8,6600
+Josh Jacobs,Great,GB,MIA,RB,18.4,6300
+Derrick Henry,Average,BAL,PIT,RB,14.0,6200
+Jaylen Warren,Good,PIT,BAL,RB,16.5,6100
+Breece Hall,Average,NYJ,ARI,RB,14.3,6000
+Cam Skattebo,Shaky,NYG,CLE,RB,10.5,5800
+Ashton Jeanty,Good,LV,DEN,RB,15.7,5700
+Woody Marks,Shaky,HOU,JAC,RB,9.3,5600
+Jacory Croskey-Merritt,Average,WAS,ATL,RB,14.4,5600
+Braelon Allen,Average,NYJ,ARI,RB,11.6,5500
+Kyren Williams,Good,LAR,DAL,RB,14.8,5500
+Ollie Gordon II,Good,MIA,GB,RB,14.5,5400
+Dylan Sampson,Average,CLE,NYG,RB,11.9,5400
+Jeremiyah Love,Average,ARI,NYJ,RB,11.4,5300
+Travis Etienne Jr.,Average,NO,TB,RB,13.2,5300
+RJ Harvey,Average,DEN,LV,RB,12.3,5200
+Tyler Allgeier,Average,ARI,NYJ,RB,10.2,5100
+Rico Dowdle,Shaky,PIT,BAL,RB,8.0,5100
+Tyrone Tracy Jr.,Shaky,NYG,CLE,RB,6.8,5000
+Jonathon Brooks,Poor,CAR,CIN,RB,5.9,5000
+Raheim Sanders,Good,CLE,NYG,RB,13.0,4900
+Ameer Abdullah,Poor,JAC,HOU,RB,0.0,4900
+Jaylen Wright,Poor,MIA,GB,RB,4.3,4900
+Seth McGowan,Poor,IND,TEN,RB,3.5,4800
+Justice Hill,Average,BAL,PIT,RB,8.3,4700
+Mike Washington Jr.,Shaky,LV,DEN,RB,5.5,4700
+Austin Ekeler,Average,WAS,ATL,RB,7.9,4600
+Jawhar Jordan,Shaky,HOU,JAC,RB,7.6,4600
+Kaleb Johnson,Poor,GB,MIA,RB,0.7,4600
+Alvin Kamara,Poor,NO,TB,RB,1.8,4500
+Sean Tucker,Great,TB,NO,RB,15.0,4200
+Samaje Perine,Average,CIN,CAR,RB,9.0,4100
+Josh Williams,Average,TB,NO,RB,6.7,4000
+CeeDee Lamb,Great,DAL,LAR,WR,21.7,8800
+Ja'Marr Chase,Great,CIN,CAR,WR,22.9,8100
+Matthew Golden,Great,GB,MIA,WR,19.1,7600
+Christian Watson,Good,GB,MIA,WR,17.5,7500
+Zay Flowers,Shaky,BAL,PIT,WR,14.9,7400
+George Pickens,Shaky,DAL,LAR,WR,14.7,7300
+Parker Washington,Average,JAC,HOU,WR,15.6,7200
+Tee Higgins,Average,CIN,CAR,WR,15.7,7100
+Malik Nabers,Shaky,NYG,CLE,WR,14.4,7000
+Carnell Tate,Great,TEN,IND,WR,18.0,6900
+Nico Collins,Poor,HOU,JAC,WR,12.7,6700
+Chris Olave,Good,NO,TB,WR,15.6,6600
+Drake London,Great,ATL,WAS,WR,16.0,6500
+Tetairoa McMillan,Good,CAR,CIN,WR,15.5,6400
+Garrett Wilson,Average,NYJ,ARI,WR,13.8,6200
+Jakobi Meyers,Poor,JAC,HOU,WR,10.5,5900
+KC Concepcion,Great,CLE,NYG,WR,14.3,5800
+DK Metcalf,Average,PIT,BAL,WR,11.9,5700
+Stefon Diggs,Shaky,WAS,ATL,WR,11.4,5600
+Jalen Coker,Great,CAR,CIN,WR,13.4,5400
+Pat Bryant,Average,DEN,LV,WR,12.0,5300
+Omar Cooper Jr.,Poor,NYJ,ARI,WR,9.0,5200
+Jaylen Waddle,Shaky,DEN,LV,WR,9.5,5100
+Emeka Egbuka,Great,TB,NO,WR,12.2,5000
+Jordyn Tyson,Poor,NO,TB,WR,8.4,4900
+Josh Cameron,Poor,JAC,HOU,WR,5.5,4900
+Caleb Douglas,Good,MIA,GB,WR,11.4,4700
+Adonai Mitchell,Average,NYJ,ARI,WR,10.4,4700
+Tre Tucker,Poor,LV,DEN,WR,7.5,4600
+Konata Mumpfield,Good,LAR,DAL,WR,11.1,4600
+Elic Ayomanor,Shaky,TEN,IND,WR,7.6,4500
+Xavier Hutchinson,Shaky,HOU,JAC,WR,8.4,4500
+Devaughn Vele,Shaky,NO,TB,WR,7.9,4400
+Germie Bernard,Poor,PIT,BAL,WR,7.0,4400
+Harrison Wallace III,Average,ARI,NYJ,WR,9.6,4300
+Malachi Fields,Average,NYG,CLE,WR,8.6,4300
+Ted Hurst,Average,TB,NO,WR,9.4,4200
+Tank Dell,Poor,HOU,JAC,WR,6.4,4200
+Courtland Sutton,Average,DEN,LV,WR,8.3,4100
+Chris Godwin Jr.,Good,TB,NO,WR,9.0,4000
+Marvin Harrison Jr.,Good,HOU,JAC,WR,9.2,4000
+Chris Bell,Shaky,MIA,GB,WR,7.1,3900
+Treylon Burks,Average,WAS,ATL,WR,7.3,3800
+Ryan Flournoy,Average,DAL,LAR,WR,7.6,3800
+Laquon Treadwell,Average,IND,TEN,WR,8.0,3800
+Jerry Jeudy,Average,CLE,NYG,WR,7.6,3600
+Savion Williams,Average,GB,MIA,WR,8.0,3600
+Xavier Restrepo,Good,TEN,IND,WR,7.8,3500
+Brandon Aiyuk,Average,WAS,ATL,WR,6.5,3500
+Anthony Gould,Good,IND,TEN,WR,8.3,3500
+Jahan Dotson,Average,ATL,WAS,WR,7.1,3500
+Reggie Virgil,Good,ARI,NYJ,WR,8.4,3500
+Kevin Coleman Jr.,Average,MIA,GB,WR,6.3,3400
+Darnell Mooney,Shaky,NYG,CLE,WR,5.8,3300
+Simi Fehoko,Average,ARI,NYJ,WR,6.6,3300
+Tylan Wallace,Average,CLE,NYG,WR,5.7,3000
+Zachariah Branch,Average,ATL,WAS,WR,6.0,3000
+Xavier Smith,Average,LAR,DAL,WR,5.5,3000
+Trey McBride,Good,ARI,NYJ,TE,15.8,6800
+Brock Bowers,Shaky,LV,DEN,TE,14.0,6600
+Isaiah Likely,Average,NYG,CLE,TE,12.9,5800
+Harold Fannin Jr.,Great,CLE,NYG,TE,13.6,5300
+Tyler Warren,Good,IND,TEN,TE,10.5,4300
+Chig Okonkwo,Good,WAS,ATL,TE,9.5,4100
+Tyler Higbee,Average,LAR,DAL,TE,8.5,4000
+Brenton Strange,Shaky,JAC,HOU,TE,6.8,3900
+Kyle Pitts Sr.,Average,ATL,WAS,TE,8.0,3800
+Pat Freiermuth,Average,PIT,BAL,TE,7.7,3700
+Tommy Tremble,Great,CAR,CIN,TE,9.1,3700
+Greg Dulcich,Average,MIA,GB,TE,7.0,3600
+Mark Andrews,Poor,BAL,PIT,TE,4.5,3600
+Cade Otton,Great,TB,NO,TE,9.4,3500
+Colby Parkinson,Good,LAR,DAL,TE,8.3,3500
+Juwan Johnson,Average,NO,TB,TE,6.8,3400
+Jake Ferguson,Poor,DAL,LAR,TE,4.7,3300
+Mike Gesicki,Average,CIN,CAR,TE,6.9,3300
+Dalton Schultz,Average,HOU,JAC,TE,6.0,3200
+Darnell Washington,Poor,PIT,BAL,TE,4.7,3200
+Michael Mayer,Average,LV,DEN,TE,6.0,3100
+Gunnar Helm,Average,TEN,IND,TE,6.4,3100
+Max Klare,Poor,LAR,DAL,TE,4.3,3000
+Mason Taylor,Good,NYJ,ARI,TE,7.2,3000
+Noah Fant,Shaky,NO,TB,TE,5.0,2900
+Kenyon Sadiq,Shaky,NYJ,ARI,TE,4.6,2800
+Jonnu Smith,Great,GB,MIA,TE,7.2,2800
+Evan Engram,Average,DEN,LV,TE,5.1,2700
+Mitchell Evans,Shaky,CAR,CIN,TE,4.6,2700
+Matthew Hibner,Average,BAL,PIT,TE,4.3,2500
+Packers,Shaky,GB,MIA,DST,7.4,3700
+Broncos,Average,DEN,LV,DST,7.7,3500
+Buccaneers,Good,TB,NO,DST,8.2,3400
+Rams,Poor,LAR,DAL,DST,5.8,3300
+Commanders,Average,WAS,ATL,DST,6.9,3200
+Jets,Great,NYJ,ARI,DST,7.5,3100
+Jaguars,Average,JAC,HOU,DST,6.8,3000
+Giants,Average,NYG,CLE,DST,6.2,2900
+Bengals,Average,CIN,CAR,DST,6.4,2900
+Steelers,Great,PIT,BAL,DST,7.0,2800
+Titans,Poor,TEN,IND,DST,4.1,2800
+Ravens,Shaky,BAL,PIT,DST,5.3,2700
+Browns,Great,CLE,NYG,DST,7.1,2700
+Texans,Average,HOU,JAC,DST,5.7,2600
+Raiders,Poor,LV,DEN,DST,4.2,2600
+Colts,Average,IND,TEN,DST,5.1,2500
+Cardinals,Shaky,ARI,NYJ,DST,4.0,2500
+Panthers,Shaky,CAR,CIN,DST,4.6,2400
+Falcons,Good,ATL,WAS,DST,5.3,2300
+Saints,Good,NO,TB,DST,5.3,2200
+Cowboys,Average,DAL,LAR,DST,4.5,2100
+Dolphins,Good,MIA,GB,DST,4.4,2000
