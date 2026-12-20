@@ -170,3 +170,9 @@ Coleman (L1, L3) and Lamb (L1) are in 4:25 games, so their inactives post about 
 - Coleman (DEN) and Lamb (DAL) are not on the injury report and carry no designation.
 - The 1:00 games' inactives are posted; the 4:25 inactives are not yet on ESPN.
 - Re-check scheduled for 3:20 PM ET. No swap for now.
+
+## 3:20 PM ET late-swap re-check
+
+- The 4:25 inactives are posted: Ferguson (DAL TE), Bech (LV) and Ehlinger (DEN, emergency QB) are inactive.
+- Coleman and Lamb are not on the inactive list: both active, no swap.
+- Ferguson out means more targets for Lamb (L1).
