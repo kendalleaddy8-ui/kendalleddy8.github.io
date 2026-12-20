@@ -1,9 +1,9 @@
 {
  "n": 3,
- "tag": "v1",
+ "tag": "v2",
  "cands": 1100,
  "shared": 4,
- "starts": 20,
+ "starts": 24,
  "min_base": 3.5,
  "qbs": [
   "Joe Burrow",
@@ -34,10 +34,17 @@
   "Joe Burrow+Ja'Marr Chase+Tetairoa McMillan",
   "Anthony Richardson+Jonathan Taylor",
   "Jordan Love+Matthew Golden+Josh Jacobs",
-  "Baker Mayfield+Emeka Egbuka+Sean Tucker"
+  "Baker Mayfield+Emeka Egbuka+Sean Tucker",
+  "Bryce Young+Tetairoa McMillan+Ja'Marr Chase",
+  "Joe Burrow+Chase Brown+Tee Higgins",
+  "Dak Prescott+CeeDee Lamb+George Pickens+Blake Corum",
+  "Andy Dalton+Drake London",
+  "Spencer Rattler+Juwan Johnson+Chris Olave"
  ],
  "hunch": [
   "Shedeur Sanders+Tony Pollard+Jonathan Taylor+Pat Bryant+Ja'Marr Chase+Matthew Golden+Tommy Tremble+Zachariah Branch+Texans",
+  "Joe Burrow+Ja'Marr Chase",
+  "Bryce Young+Tetairoa McMillan",
   "Ja'Marr Chase+Matthew Golden+Tony Pollard+Jonathan Taylor"
  ],
  "stress": [
