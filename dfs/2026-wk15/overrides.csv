@@ -1,78 +1,81 @@
 Name,Base,Mult,Own,Status,Tag,Note
 Trevor Lawrence,,,,OUT,,"Ruled out (concussion); Quinn Ewers starts, not in ESPN salary table -> excluded"
-Parker Washington,,0.88,6,,,Ewers at QB (Lawrence OUT)
-Jakobi Meyers,,0.88,3,,,Ewers at QB
-Brenton Strange,,0.88,2,,,Ewers at QB
-Josh Cameron,,0.88,1,,,Ewers at QB
-Bhayshul Tuten,,0.95,8,,,Ewers at QB; JAC +4.5
-Texans,,1.10,15,,,vs Ewers (3 career starts); DKN tournament DST pick
-Jaguars,,,4,,,
+Parker Washington,,0.88,6.0,,,Ewers at QB (Lawrence OUT)
+Jakobi Meyers,,0.88,3.0,,,Ewers at QB
+Brenton Strange,,0.88,2.0,,,Ewers at QB
+Josh Cameron,,0.88,1.0,,,Ewers at QB
+Bhayshul Tuten,,0.95,8.0,,,Ewers at QB; JAC +4.5
+Texans,,1.1,15.0,,,vs Ewers (3 career starts); DKN tournament DST pick
+Jaguars,,,4.0,,,
 Jeremiyah Love,,,,OUT,,not activated from IR
-Tyler Allgeier,,1.05,6,,,lead RB with Love not activated
-Kyren Williams,10.0,,5,,,10 carries over last 2 weeks; Corum has taken over
-Blake Corum,,1.0187,32,,leadRB,"11+ carries 7 straight, 86% GL share; DAL last in rush yds allowed; fantasyalarm ~34.5%; FP ens x0.989"
-Ja'Marr Chase,,0.9850,33,,alphaWR,fantasyalarm 33.6% / DWD 32%; FP ens x0.985
-Joe Burrow,,1.0090,22,,,"23-31% public; ribs, no designation; FP ens x1.009"
-Tee Higgins,,1.0340,16,,,TD in 6 of last 6 weeks per DKN; FP ens x1.034
-Chase Brown,,1.05,12,,leadRB,"80% snaps last week; CAR allowed most RB FP, RB TD 10 straight games"
-Samaje Perine,,,2,QUESTIONABLE,,hip
-Chuba Hubbard,,,28,,leadRB,DKN red-hot buzz
-Bryce Young,,1.0260,12,,,FP ens x1.026
-Tetairoa McMillan,,,15,,,
-Jalen Coker,,,8,,,
-Tommy Tremble,,1.03,16,,,Waller doubtful -> TE1; DKN TE value
-Sean Tucker,,,30,,leadRB,Irving OUT; most-cited value RB
-Baker Mayfield,,,3,,,fantasyalarm 2%
-Emeka Egbuka,,1.04,9,,alphaWR,Mike Evans OUT -> WR1
-Anthony Richardson,,1.0506,18,,rushQB,"TEN last in pass DVOA, most QB rush TDs allowed; DKN rising buzz; TEN 8.4 YPA allowed (worst), 7 QB rush TD allowed"
-Jonathan Taylor,,,14,,leadRB,
-Tony Pollard,,,16,,leadRB,no designation after full Fri practice
-Cam Ward,,1.0200,4,,,FantasyLabs <5%; Gardner OUT
-Carnell Tate,,1.0300,15,,alphaWR,two TEN WRs lost for season; IND CB Sauce Gardner OUT
-Anthony Gould,,,4,,,FantasyLabs <5%
-Tyler Warren,,1.0500,8,,,FP ens x1.05
-Laquon Treadwell,,,6,,,
-Jordan Love,,0.9910,16,,,FantasyLabs >16%; FP ens x0.991
-Josh Jacobs,,1.022,15,,leadRB,"GB last in rush yds (73/g, 3.3 ypc) but 19 car/73% share wk14; GB -13.5; FP ens x1.022 only"
-Matthew Golden,,,14,,alphaWR,
-Christian Watson,,1.0210,9,,,FP ens x1.021
-Packers,,,12,,,"vs MIA, 1-12"
-Shedeur Sanders,,1.015,8,,rushQB,
-Harold Fannin Jr.,,0.9710,15,,,NYG 5 TE TDs allowed; DKN TE value; FP ens x0.952
-KC Concepcion,,,9,,,
-Dylan Sampson,,1.0400,6,,,Judkins OUT; NYG 154 rush yds/g since wk12; 49% snaps + receiving role
-Raheim Sanders,,1.0300,6,,,Judkins OUT; NYG run D; 51% snaps
-Browns,,,9,,,
-Derrick Henry,,0.95,6,,,PIT 5th-fewest RB rush yds; Clay: no longer a lock; wind
-Nico Collins,,0.95,6,,,Clay: moderate downgrade (shadowed)
-Jets,,,10,,,vs Slovis
-Braelon Allen,,,8,,,
-Breece Hall,,,8,,,
-Harrison Wallace III,,,7,,,Slovis starting; DKN tournament pick
-Trey McBride,,1.0090,10,,,FP ens x1.009
-Steelers,,,9,,,
-Jaylen Warren,,,9,,leadRB,
-Bijan Robinson,,,12,,leadRB,
-Drake London,,1.0546,9,,alphaWR,FP ens x1.014; 29% TS / 32% air yds with Dalton; WAS 31st pass yds (DKN)
-Jayden Daniels,,,8,,rushQB,
-Bo Nix,,,8,,rushQB,
-Jonah Coleman,17.0,,12,,leadRB,Wk14: 14 car/39 yds; Harvey back from IR has 12 targets to Coleman's 2 over 2 games; keeps GL work
-Pat Bryant,,,10,,,
-Ashton Jeanty,,,7,,,
-Brock Bowers,,,8,,,Mendoza starting
-Dak Prescott,,1.0200,7,,,DKN contrarian DAL-LAR stack; LAR secondary injuries; road dog pass volume
-CeeDee Lamb,,1.0238,10,,alphaWR,FP ens x0.994; LAR CBs Watson/Wallace hurt; Lamb+Pickens 62% TS
-George Pickens,,1.0300,7,,,LAR secondary injuries
-Matthew Stafford,,,4,,,
-Fernando Mendoza,,,2,,rushQB,Mendoza is the starter; O'Connell only mopped up in a blowout (Kendall)
-Malik Willis,,,3,QUESTIONABLE,rushQB,activated from IR
-Ollie Gordon II,,,5,QUESTIONABLE,,"elbow, inactive wk14"
-Zachariah Branch,,,3,,,
-Isaiah Likely,,0.9840,,,,FP ens x0.984
-Tyler Higbee,,1.0330,,,,FP ens x1.033
-Juwan Johnson,,1.0400,,,,"TB 26th vs TE, 2nd-most TE pts last 5; 70% routes (DKN)"
-Gunnar Helm,,1.0200,,,,Gardner OUT
-Elic Ayomanor,,1.0300,,,,Gardner OUT
+Tyler Allgeier,,1.05,6.0,,,lead RB with Love not activated
+Kyren Williams,10.0,,5.0,,,10 carries over last 2 weeks; Corum has taken over
+Blake Corum,,1.0187,32.0,,leadRB,"11+ carries 7 straight, 86% GL share; DAL last in rush yds allowed; fantasyalarm ~34.5%; FP ens x0.989"
+Ja'Marr Chase,,0.985,33.0,,alphaWR,fantasyalarm 33.6% / DWD 32%; FP ens x0.985
+Joe Burrow,,1.009,22.0,,,"23-31% public; ribs, no designation; FP ens x1.009"
+Tee Higgins,,1.034,16.0,,,TD in 6 of last 6 weeks per DKN; FP ens x1.034
+Chase Brown,,1.05,12.0,,leadRB,"80% snaps last week; CAR allowed most RB FP, RB TD 10 straight games"
+Samaje Perine,,,2.0,QUESTIONABLE,,hip
+Chuba Hubbard,,,28.0,,leadRB,DKN red-hot buzz
+Bryce Young,,1.026,12.0,,,FP ens x1.026
+Tetairoa McMillan,,,15.0,,,
+Jalen Coker,,,8.0,,,
+Tommy Tremble,,1.03,16.0,,,Waller doubtful -> TE1; DKN TE value
+Sean Tucker,,0.97,30.0,,leadRB,Irving OUT; most-cited value RB | SUN-AM early-down split w/ Josh Williams; season high 7 car
+Baker Mayfield,,,3.0,,,fantasyalarm 2%
+Emeka Egbuka,,0.98,9.0,,alphaWR,Mike Evans OUT -> WR1 | SUN-AM <50 yds in 5 of 6 despite WR1 role
+Anthony Richardson,,1.0506,23.0,,rushQB,"TEN last in pass DVOA, most QB rush TDs allowed; DKN rising buzz; TEN 8.4 YPA allowed (worst), 7 QB rush TD allowed | SUN-AM Featured in DKN Millionaire/GPP/picks articles -> own up"
+Jonathan Taylor,,1.02,14.0,,leadRB,SUN-AM 31 car vs PHI
+Tony Pollard,,1.025,16.0,,leadRB,no designation after full Fri practice | SUN-AM Daboll runs inside the 10; 37 car wk13
+Cam Ward,,1.02,4.0,,,FantasyLabs <5%; Gardner OUT
+Carnell Tate,,1.03,15.0,,alphaWR,two TEN WRs lost for season; IND CB Sauce Gardner OUT
+Anthony Gould,,,4.0,,,FantasyLabs <5%
+Tyler Warren,,1.02,8.0,,,FP ens x1.05 | SUN-AM no TD since wk2; IND RZ looks spread out
+Laquon Treadwell,,,6.0,,,
+Jordan Love,,0.991,16.0,,,FantasyLabs >16%; FP ens x0.991
+Josh Jacobs,,0.99,15.0,,leadRB,"GB last in rush yds (73/g, 3.3 ypc) but 19 car/73% share wk14; GB -13.5; FP ens x1.022 only | SUN-AM finger/quad/illness, missed Thu practice; pass-first GB"
+Matthew Golden,,,14.0,,alphaWR,
+Christian Watson,,1.021,9.0,,,FP ens x1.021
+Packers,,,12.0,,,"vs MIA, 1-12"
+Shedeur Sanders,,1.015,8.0,,rushQB,
+Harold Fannin Jr.,,0.971,15.0,,,NYG 5 TE TDs allowed; DKN TE value; FP ens x0.952
+KC Concepcion,,,9.0,,,
+Dylan Sampson,,1.04,6.0,,,Judkins OUT; NYG 154 rush yds/g since wk12; 49% snaps + receiving role
+Raheim Sanders,,1.03,6.0,,,Judkins OUT; NYG run D; 51% snaps
+Browns,,,9.0,,,
+Derrick Henry,,0.95,6.0,,,PIT 5th-fewest RB rush yds; Clay: no longer a lock; wind
+Nico Collins,,0.95,6.0,,,Clay: moderate downgrade (shadowed)
+Jets,,,10.0,,,vs Slovis
+Braelon Allen,,,8.0,,,
+Breece Hall,,,8.0,,,
+Harrison Wallace III,,,7.0,,,Slovis starting; DKN tournament pick
+Trey McBride,,1.009,10.0,,,FP ens x1.009
+Steelers,,,9.0,,,
+Jaylen Warren,,,9.0,,leadRB,
+Bijan Robinson,,,12.0,,leadRB,
+Drake London,,1.0546,9.0,,alphaWR,FP ens x1.014; 29% TS / 32% air yds with Dalton; WAS 31st pass yds (DKN)
+Jayden Daniels,,,8.0,,rushQB,
+Bo Nix,,,8.0,,rushQB,
+Jonah Coleman,17.0,1.015,12.0,,leadRB,"Wk14: 14 car/39 yds; Harvey back from IR has 12 targets to Coleman's 2 over 2 games; keeps GL work | SUN-AM 5 rush TD in last 4, 3 vs LV wk11"
+Pat Bryant,,,10.0,,,
+Ashton Jeanty,,,7.0,,,
+Brock Bowers,,,8.0,,,Mendoza starting
+Dak Prescott,,1.02,7.0,,,DKN contrarian DAL-LAR stack; LAR secondary injuries; road dog pass volume
+CeeDee Lamb,,1.0238,10.0,,alphaWR,FP ens x0.994; LAR CBs Watson/Wallace hurt; Lamb+Pickens 62% TS
+George Pickens,,1.03,7.0,,,LAR secondary injuries
+Matthew Stafford,,,4.0,,,
+Fernando Mendoza,,,2.0,,rushQB,Mendoza is the starter; O'Connell only mopped up in a blowout (Kendall)
+Malik Willis,,,3.0,QUESTIONABLE,rushQB,activated from IR
+Ollie Gordon II,,,5.0,QUESTIONABLE,,"elbow, inactive wk14"
+Zachariah Branch,,,3.0,,,
+Isaiah Likely,,0.984,,,,FP ens x0.984
+Tyler Higbee,,1.033,,,,FP ens x1.033
+Juwan Johnson,,1.04,,,,"TB 26th vs TE, 2nd-most TE pts last 5; 70% routes (DKN)"
+Gunnar Helm,,1.02,,,,Gardner OUT
+Elic Ayomanor,,1.03,,,,Gardner OUT
 Tre Tucker,,,,,,Mendoza starting
 Broncos,,,,,,DEN -6.5; Mendoza starting
-RJ Harvey,13.5,,8,,,"receiving back since IR return (12 tgts in 2 gms), 15.1 DK pts wk14"
+RJ Harvey,13.5,,8.0,,,"receiving back since IR return (12 tgts in 2 gms), 15.1 DK pts wk14"
+Xavier Restrepo,,0.92,,,,SUN-AM <35 yds in 5 of last 6 (FP news)
+Ted Hurst,,1.03,,,,SUN-AM 4 TD in last 4
+Cade Otton,,1.03,,,,SUN-AM leads TEs in rec last 3 wks
