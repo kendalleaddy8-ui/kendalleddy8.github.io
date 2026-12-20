@@ -164,3 +164,9 @@ Coleman (L1, L3) and Lamb (L1) are in 4:25 games, so their inactives post about 
 - **9:40 AM:** DKN injury report, insider game-time decisions, weather, line moves.
 - **10:15 AM:** confirmed final.
 - **11:30 AM:** inactives, with swap instructions only if one of our players is ruled out.
+
+## 2:55 PM ET late-swap check
+
+- Coleman (DEN) and Lamb (DAL) are not on the injury report and carry no designation.
+- The 1:00 games' inactives are posted; the 4:25 inactives are not yet on ESPN.
+- Re-check scheduled for 3:20 PM ET. No swap for now.
