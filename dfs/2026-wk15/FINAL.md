@@ -98,6 +98,33 @@ There is no scenario where v5 breaks down. The IND-TEN dud costs it the most, wh
 - **Lines:** TEN back to −1.5 over IND, a pick'em coin flip, and we hold both sides. CIN −3.5, NYG −3. Totals are unchanged from 7:30.
 - **Verdict:** nothing material. No re-run; v5 stands.
 
+## 10:30 AM ET: CIN-CAR shootout layer + expert sites (Kendall's request)
+
+**Shootout world:** every CIN-CAR skill player projected 20% higher, both defenses −20%, field ownership unchanged. I ran a warm ultimate search in that world (4 workers × 6 starts) and built hedges that swap a CIN-CAR lineup into v5, then graded everything on both worlds (2 seeds each).
+
+| Set | Normal slate | Shootout | 75/25 blend |
+|---|---|---|---|
+| **v5 (final)** | **218.1** | 133.6 | **196.9** |
+| H: v5 with Mayfield/Chase Brown/Corum/Bengals as L2 | 206.2 | 145.8 | 191.1 |
+| H2: v5 with Ward/McMillan as L3 | 203.3 | 131.4 | 185.3 |
+| H3: both swaps | 191.4 | 143.7 | 179.5 |
+| Best shootout-only set (u30) | 158.7 | 159.7 | 158.9 |
+
+- The hedge gives up 12 points in normal slates to gain 12 in the shootout. It only wins if the shootout chance is over about 50%.
+- The 55.5 total is already in the base projections; this world is the tail above that.
+- v5 doesn't collapse in the shootout (134 vs the best possible 160).
+- Verdict: keep v5.
+
+**Expert sites:**
+- **FantasyLabs leverage article:** names Ward + Tate + Gould (Ward and Gould under 5% owned), Concepcion (about 5%), and Mayfield + Otton (very low owned). Every one of those is in v5.
+- **Fantasy Life:** Richardson (TEN allows the most QB fantasy points and the most QB rush TDs), Tucker (a "free square," popular), London (Washington blitzes, and London is targeted on 38% of routes against the blitz).
+- **RotoBaller:** Taylor is the #2 RB.
+- **CBS:** McClure is on Tate.
+- **Corum and CIN-CAR:** Corum is the experts' #1 RB, and CIN-CAR (Chase, Hubbard, Higgins, Tremble) is the experts' top game. Both are deliberate chalk fades in v5. In the hedge test, adding Corum + Chase Brown lost on the normal slate.
+- **New facts:**
+  - Carolina has 50°F and no rain, and Jaycee Horn is likely out, which nudges the shootout odds up but nowhere near 50%.
+  - Boston (CLE) is now expected to play per ESPN, newer than Labs' "unlikely." That's neutral for Concepcion, already priced in.
+
 ## Late swap
 
 Coleman (L1, L3) and Lamb (L1) are in 4:25 games, so their inactives post about 2:55 PM, after the 1:00 lock. If either is ruled out, swap only to another 4:25 player at the same or lower salary.
