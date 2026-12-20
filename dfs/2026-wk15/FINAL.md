@@ -88,6 +88,16 @@ There is no scenario where v5 breaks down. The IND-TEN dud costs it the most, wh
   - The IND-TEN drop is about 2% of team scoring, well inside the IND-TEN dud scenario v5 already handled.
 - **Verdict:** no change.
 
+## 9:40 AM ET check
+
+- **Injury report:** still none of our 18 players listed.
+- **New Sunday notes:**
+  - Ferguson (DAL TE) is "not a slam dunk" to play (Fowler). If he sits, Lamb (L1) gets more targets.
+  - Perine (CIN) is trending positively. Gordon (MIA RB) isn't expected to play. Antonio Williams (WAS) is likely to play.
+  - None touches our lineups negatively.
+- **Lines:** TEN back to −1.5 over IND, a pick'em coin flip, and we hold both sides. CIN −3.5, NYG −3. Totals are unchanged from 7:30.
+- **Verdict:** nothing material. No re-run; v5 stands.
+
 ## Late swap
 
 Coleman (L1, L3) and Lamb (L1) are in 4:25 games, so their inactives post about 2:55 PM, after the 1:00 lock. If either is ruled out, swap only to another 4:25 player at the same or lower salary.
