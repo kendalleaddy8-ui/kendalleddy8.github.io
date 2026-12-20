@@ -1,0 +1,28 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,Pace,PROE,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Anthony Richardson,Great,IND,TEN,QB,21.9,5500,1.5,47.5,47.5,1:00,,,,,,,23.26,34.89,23.0,18.0,QB,1
+Tony Pollard,Great,TEN,IND,RB,21.6,7200,-1.5,47.5,47.5,1:00,,,,,,,22.46,33.7,24.5,16.0,RB,1
+Sean Tucker,Great,TB,NO,RB,15.0,4200,-7.0,42.5,45.5,1:00,,,,,,,15.43,23.14,24.75,30.0,RB,1
+Carnell Tate,Great,TEN,IND,WR,18.0,6900,-1.5,47.5,47.5,1:00,,,,,,,18.08,30.73,24.5,15.0,WR,1
+Anthony Gould,Good,IND,TEN,WR,8.3,3500,1.5,47.5,47.5,1:00,,,,,,,8.26,13.63,23.0,4.0,WR,1
+CeeDee Lamb,Great,DAL,LAR,WR,21.7,8800,3.5,51.5,52.5,4:25,,,,,,,21.57,36.67,24.0,10.0,WR,1
+Tyler Warren,Good,IND,TEN,TE,10.5,4300,1.5,47.5,47.5,1:00,,,,,,,10.23,16.37,23.0,8.0,TE,1
+Jonah Coleman,Good,DEN,LV,RB,19.3,6700,-7.0,45.5,41.5,4:25,,,,,,,22.76,34.14,26.25,12.0,FLEX,1
+Giants,Average,NYG,CLE,DST,6.2,2900,-2.5,41.5,40.5,1:00,,,,,,,6.59,13.18,22.0,3.5,DST,1
+Cam Ward,Average,TEN,IND,QB,19.5,6100,-1.5,47.5,47.5,1:00,,,,,,,19.58,28.4,24.5,4.0,QB,2
+Jonathan Taylor,Great,IND,TEN,RB,21.4,7300,1.5,47.5,47.5,1:00,,,,,,,21.55,32.32,23.0,14.0,RB,2
+Sean Tucker,Great,TB,NO,RB,15.0,4200,-7.0,42.5,45.5,1:00,,,,,,,15.43,23.14,24.75,30.0,RB,2
+Carnell Tate,Great,TEN,IND,WR,18.0,6900,-1.5,47.5,47.5,1:00,,,,,,,18.08,30.73,24.5,15.0,WR,2
+Ted Hurst,Average,TB,NO,WR,9.4,4200,-7.0,42.5,45.5,1:00,,,,,,,9.33,15.39,24.75,5.5,WR,2
+CeeDee Lamb,Great,DAL,LAR,WR,21.7,8800,3.5,51.5,52.5,4:25,,,,,,,21.57,36.67,24.0,10.0,WR,2
+Gunnar Helm,Average,TEN,IND,TE,6.4,3100,-1.5,47.5,47.5,1:00,,,,,,,5.58,8.93,24.5,1.8,TE,2
+Josh Jacobs,Great,GB,MIA,RB,18.4,6300,-13.5,43.5,45.5,1:00,,,0.98,1.01,1.02,,20.74,31.11,28.5,15.0,FLEX,2
+Bengals,Average,CIN,CAR,DST,6.4,2900,-3.5,55.5,47.5,1:00,,,,,,,6.64,13.28,29.5,3.6,DST,2
+Kedon Slovis,Average,ARI,NYJ,QB,16.0,4600,4.5,43.5,41.5,4:05,,,,,,,16.96,24.59,19.5,3.1,QB,3
+Jonathan Taylor,Great,IND,TEN,RB,21.4,7300,1.5,47.5,47.5,1:00,,,,,,,21.55,32.32,23.0,14.0,RB,3
+Josh Jacobs,Great,GB,MIA,RB,18.4,6300,-13.5,43.5,45.5,1:00,,,0.98,1.01,1.02,,20.74,31.11,28.5,15.0,RB,3
+KC Concepcion,Great,CLE,NYG,WR,14.3,5800,2.5,41.5,40.5,1:00,,,,,,,13.85,22.86,19.5,9.0,WR,3
+Adonai Mitchell,Average,NYJ,ARI,WR,10.4,4700,-4.5,43.5,41.5,4:05,,,,,,,10.4,17.16,24.0,6.6,WR,3
+Harrison Wallace III,Average,ARI,NYJ,WR,9.6,4300,4.5,43.5,41.5,4:05,,,,,,,9.6,15.84,19.5,7.0,WR,3
+Trey McBride,Good,ARI,NYJ,TE,15.8,6800,4.5,43.5,41.5,4:05,,,,,,,14.35,22.96,19.5,10.0,TE,3
+Jonah Coleman,Good,DEN,LV,RB,19.3,6700,-7.0,45.5,41.5,4:25,,,,,,,22.76,34.14,26.25,12.0,FLEX,3
+Broncos,Average,DEN,LV,DST,7.7,3500,-7.0,45.5,41.5,4:25,,,,,,,7.28,14.57,26.25,3.7,DST,3

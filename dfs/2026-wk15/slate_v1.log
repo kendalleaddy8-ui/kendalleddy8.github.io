@@ -3,9 +3,8 @@
   $ /usr/local/bin/python3 -u hunch_cands.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 --lock Shedeur Sanders+Tony Pollard+Jonathan Taylor+Pat Bryant+Ja'Marr 
   $ /usr/local/bin/python3 -u fieldprep.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v1.npz
   $ /usr/local/bin/python3 -u portfolio.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v1.npz --n 3 --tag 
-rren           IND vs TEN $4,300 proj  10.2 1:00 
-   RB  Sean Tucker            TB  vs NO  $4,200 proj  15.4 1:00 
-   WR  Anthony Gould          IND vs TEN $3,500 proj   8.3 1:00 
+  $ /usr/local/bin/python3 -u regrade.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v1.npz v1
+EN $3,500 proj   8.3 1:00 
    DST Buccaneers             TB  vs NO  $3,400 proj   8.7 1:00 
 
 LINEUP 2: $50,000 · med 137.1 · p99 230.8 · P>=200 5.07% · own~128%
@@ -61,3 +60,39 @@ start 18: A 123.9 · B 73.4 · C 264.1 · mean(B,C) 168.8
 start 19: A 136.3 · B 96.0 · C 220.6 · mean(B,C) 158.3
 
 PICK (best mean B,C): A 163.2 B 163.4 C 267.9
+TEST Ja'Marr Chase+Matthew Golden+Tony Pollard+Jonathan Taylor: A 138.3 B 144.5 C 227.8 · mean(B,C) 186.1 vs pick 215.7
+
+L1 $50,000 proj 148.6 own 116% · top-3 17.73/10k · top-15 6.38/1k · top-150 3.18% · field dups [0, 0, 0]
+   QB   Anthony Richardson     IND $5,500  23.3 own 18.0% 1:00
+   RB   Tony Pollard           TEN $7,200  22.5 own 16.0% 1:00
+   RB   Sean Tucker            TB $4,200  15.4 own 30.0% 1:00
+   WR   Carnell Tate           TEN $6,900  18.1 own 15.0% 1:00
+   WR   Anthony Gould          IND $3,500   8.3 own  4.0% 1:00
+   WR   CeeDee Lamb            DAL $8,800  21.6 own 10.0% 4:25
+   TE   Tyler Warren           IND $4,300  10.2 own  8.0% 1:00
+   FLEX Jonah Coleman          DEN $6,700  22.8 own 12.0% 4:25
+   DST  Giants                 NYG $2,900   6.6 own  3.5% 1:00
+
+L2 $49,800 proj 138.5 own 99% · top-3 5.33/10k · top-15 2.16/1k · top-150 1.22% · field dups [0, 0, 0]
+   QB   Cam Ward               TEN $6,100  19.6 own  4.0% 1:00
+   RB   Jonathan Taylor        IND $7,300  21.6 own 14.0% 1:00
+   RB   Sean Tucker            TB $4,200  15.4 own 30.0% 1:00
+   WR   Carnell Tate           TEN $6,900  18.1 own 15.0% 1:00
+   WR   Ted Hurst              TB $4,200   9.3 own  5.5% 1:00
+   WR   CeeDee Lamb            DAL $8,800  21.6 own 10.0% 4:25
+   TE   Gunnar Helm            TEN $3,100   5.6 own  1.8% 1:00
+   FLEX Josh Jacobs            GB $6,300  20.7 own 15.0% 1:00
+   DST  Bengals                CIN $2,900   6.6 own  3.6% 1:00
+
+L3 $50,000 proj 137.5 own 80% · top-3 4.87/10k · top-15 1.95/1k · top-150 1.01% · field dups [0, 0, 0]
+   QB   Kedon Slovis           ARI $4,600  17.0 own  3.1% 4:05
+   RB   Jonathan Taylor        IND $7,300  21.6 own 14.0% 1:00
+   RB   Josh Jacobs            GB $6,300  20.7 own 15.0% 1:00
+   WR   KC Concepcion          CLE $5,800  13.8 own  9.0% 1:00
+   WR   Adonai Mitchell        NYJ $4,700  10.4 own  6.6% 4:05
+   WR   Harrison Wallace III   ARI $4,300   9.6 own  7.0% 4:05
+   TE   Trey McBride           ARI $6,800  14.3 own 10.0% 4:05
+   FLEX Jonah Coleman          DEN $6,700  22.8 own 12.0% 4:25
+   DST  Broncos                DEN $3,500   7.3 own  3.7% 4:25
+exposure: Jonathan Taylor 2/3, Jonah Coleman 2/3, Josh Jacobs 2/3, CeeDee Lamb 2/3, Carnell Tate 2/3, Sean Tucker 2/3
+VALIDATOR: PASS
