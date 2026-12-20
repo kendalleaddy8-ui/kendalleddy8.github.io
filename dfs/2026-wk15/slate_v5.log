@@ -1,2 +1,174 @@
 == ../2026-wk15
   $ /usr/local/bin/python3 -u run_week.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 --n 3 --target 200 --cands 1100 --shared 4 --qbs Joe Burrow,Dak Prescott,J
+  $ /usr/local/bin/python3 -u hunch_cands.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 --lock Shedeur Sanders+Tony Pollard+Jonathan Taylor+Pat Bryant+Ja'Marr 
+  $ /usr/local/bin/python3 -u fieldprep.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v5.npz
+  $ /usr/local/bin/python3 -u portfolio.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v5.npz --n 3 --tag 
+  $ /usr/local/bin/python3 -u regrade.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v5.npz v5
+  $ /usr/local/bin/python3 -u stress.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v5.npz v5 --boost Joe 
+  $ /usr/local/bin/python3 -u stress.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v5.npz v5 --boost Blak
+  $ /usr/local/bin/python3 -u stress.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v5.npz v5 --boost Cam 
+  $ /usr/local/bin/python3 -u stress.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v5.npz v5 --boost Blak
+  FINAL = finalist1 (6-world mean 148.5, worst 68.3)
+  $ /usr/local/bin/python3 -u selfeval.py /home/user/kendalleddy8.github.io/dfs/2026-wk15 /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v5.npz lineups_FINAL
+# Self-evaluation — lineups_FINAL.csv
+
+| Check | Result |
+|---|---|
+| validator | PASS |
+| injury_flags | none |
+| QBs | Anthony Richardson / Baker Mayfield / Cam Ward |
+| DSTs | Giants / Bengals / Panthers |
+| exposure 2+ | {'Tony Pollard': 2, 'Carnell Tate': 2, 'Tyler Warren': 2, 'Jonah Coleman': 2, 'Josh Jacobs': 2, 'Jonathan Taylor': 2} |
+| P(>=1 cashes) | 83.5% (cash line 142.1) |
+
+| L | $ | proj | top-3/10k | top-15/1k | top-150 % | cash % | dups |
+|---|---|---|---|---|---|---|---|
+| 1 | 50,000 | 147.3 | 15.0 | 5.29 | 2.75 | 61.7 | [0, 0, 0] |
+| 2 | 50,000 | 138.5 | 8.87 | 2.97 | 1.56 | 49.0 | [0, 0, 0] |
+| 3 | 50,000 | 137.6 | 3.6 | 1.47 | 1.1 | 46.0 | [0, 0, 0] |
+
+**Warnings:** L3: Panthers DST faces CIN implied 29.2 (cheap-salary punt?)
+· Matthew Stafford 3.08% · Kedon Slovis 3.04% · Jayden Daniels 3.03%
+VALIDATOR: PASS
+Questionable in pool (have a pivot): Malik Willis, Ollie Gordon II, Samaje Perine, Jake Ferguson
+1414 -> 1658 candidates
+f1 155s median top-3/15/150: [245.  233.1 214. ]
+f2 303s median top-3/15/150: [244.9 233.  214. ]
+f3 463s median top-3/15/150: [245.6 233.8 214.8]
+saved /tmp/claude-0/s/635137505604/scratchpad/npz/2026-wk15_v5.npz
+[v5] 167 players · 1658 candidates · places [3, 15, 150] weights [np.float64(40.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 154.4 · B 154.5 · C 231.0 · mean(B,C) 192.8
+start 1: A 121.2 · B 140.2 · C 168.4 · mean(B,C) 154.3
+start 2: A 127.6 · B 108.2 · C 191.8 · mean(B,C) 150.0
+start 3: A 140.2 · B 132.0 · C 287.8 · mean(B,C) 209.9
+start 4: A 97.5 · B 86.7 · C 148.0 · mean(B,C) 117.3
+start 5: A 104.1 · B 80.6 · C 124.8 · mean(B,C) 102.7
+start 6: A 113.3 · B 91.9 · C 219.0 · mean(B,C) 155.5
+start 7: A 152.0 · B 132.6 · C 258.5 · mean(B,C) 195.5
+start 8: A 116.0 · B 173.8 · C 159.9 · mean(B,C) 166.9
+start 9: A 99.8 · B 53.7 · C 118.2 · mean(B,C) 85.9
+start 10: A 110.4 · B 88.5 · C 180.0 · mean(B,C) 134.2
+start 11: A 107.8 · B 95.7 · C 89.2 · mean(B,C) 92.4
+start 12: A 111.7 · B 106.0 · C 149.4 · mean(B,C) 127.7
+start 13: A 114.3 · B 94.8 · C 160.4 · mean(B,C) 127.6
+start 14: A 120.5 · B 71.0 · C 142.9 · mean(B,C) 107.0
+start 15: A 101.3 · B 70.1 · C 143.6 · mean(B,C) 106.9
+start 16: A 88.3 · B 66.1 · C 130.5 · mean(B,C) 98.3
+start 17: A 117.8 · B 111.9 · C 184.2 · mean(B,C) 148.1
+start 18: A 106.5 · B 82.8 · C 123.1 · mean(B,C) 103.0
+start 19: A 116.7 · B 86.3 · C 167.0 · mean(B,C) 126.7
+start 20: A 112.1 · B 111.7 · C 102.7 · mean(B,C) 107.2
+start 21: A 118.2 · B 73.2 · C 177.8 · mean(B,C) 125.5
+start 22: A 107.5 · B 79.1 · C 68.5 · mean(B,C) 73.8
+start 23: A 128.6 · B 171.6 · C 212.4 · mean(B,C) 192.0
+
+PICK (best mean B,C): A 140.2 B 132.0 C 287.8
+TEST Chase Brown+Chuba Hubbard: A 143.6 B 143.7 C 235.3 · mean(B,C) 189.5 vs pick 209.9
+TEST Joe Burrow+Ja'Marr Chase+Chuba Hubbard: A 127.8 B 122.6 C 232.7 · mean(B,C) 177.6 vs pick 209.9
+
+L1 $50,000 proj 147.3 own 121% · top-3 15.00/10k · top-15 5.29/1k · top-150 2.75% · field dups [0, 0, 0]
+   QB   Anthony Richardson     IND $5,500  23.7 own 23.0% 1:00
+   RB   Tony Pollard           TEN $7,200  23.0 own 16.0% 1:00
+   RB   Sean Tucker            TB $4,200  15.1 own 30.0% 1:00
+   WR   Carnell Tate           TEN $6,900  18.6 own 15.0% 1:00
+   WR   Anthony Gould          IND $3,500   7.8 own  4.0% 1:00
+   WR   CeeDee Lamb            DAL $8,800  22.2 own 10.0% 4:25
+   TE   Tyler Warren           IND $4,300  10.2 own  8.0% 1:00
+   FLEX Jonah Coleman          DEN $6,700  20.1 own 12.0% 4:25
+   DST  Giants                 NYG $2,900   6.5 own  3.1% 1:00
+
+L2 $50,000 proj 134.1 own 84% · top-3 8.87/10k · top-15 2.88/1k · top-150 1.47% · field dups [0, 0, 0]
+   QB   Jordan Love            GB $6,000  21.9 own 16.0% 1:00
+   RB   Jonathan Taylor        IND $7,300  21.6 own 14.0% 1:00
+   RB   Ollie Gordon II        MIA $5,400  13.5 own  5.0% 1:00
+   WR   Christian Watson       GB $7,500  16.8 own  9.0% 1:00
+   WR   Tetairoa McMillan      CAR $6,400  15.7 own 15.0% 1:00
+   WR   Jalen Coker            CAR $5,400  13.5 own  8.0% 1:00
+   TE   Jonnu Smith            GB $2,800   6.1 own  3.7% 1:00
+   FLEX Jonah Coleman          DEN $6,700  20.1 own 12.0% 4:25
+   DST  Colts                  IND $2,500   5.1 own  1.4% 1:00
+
+L3 $49,900 proj 136.1 own 99% · top-3 7.73/10k · top-15 2.54/1k · top-150 1.34% · field dups [0, 0, 0]
+   QB   Baker Mayfield         TB $5,400  19.4 own  3.0% 1:00
+   RB   Chuba Hubbard          CAR $8,000  23.0 own 28.0% 1:00
+   RB   Jonathan Taylor        IND $7,300  21.6 own 14.0% 1:00
+   WR   Carnell Tate           TEN $6,900  18.6 own 15.0% 1:00
+   WR   Chris Olave            NO $6,600  13.9 own 11.1% 1:00
+   WR   Emeka Egbuka           TB $5,000  11.8 own  9.0% 1:00
+   TE   Cade Otton             TB $3,500   8.3 own  9.1% 1:00
+   FLEX RJ Harvey              DEN $5,200  15.0 own  8.0% 4:25
+   DST  Dolphins               MIA $2,000   4.5 own  1.5% 1:00
+exposure: Carnell Tate 2/3, Jonathan Taylor 2/3, Jonah Coleman 2/3
+VALIDATOR: PASS
+world N0 ready
+world N1 ready
+world N2 ready
+world N3 ready
+world N4 ready
+world N5 ready
+world N6 ready
+world N7 ready
+
+mean over 10 projection-noise worlds (± s.e.), worst:
+  finalist1                                         148.5 ± 21.3 · worst  68.3 · Anthony Richardson / Baker Mayfield / Cam Ward
+  TEST Chase Brown+Chuba Hubbard                    136.5 ± 15.7 · worst  73.2 · Kedon Slovis / Anthony Richardson / Baker Mayfield
+  PICK                                              134.9 ± 18.1 · worst  68.0 · Baker Mayfield / Jordan Love / Anthony Richardson
+  finalist2                                         134.5 ± 15.3 · worst  62.9 · Anthony Richardson / Cam Ward / Baker Mayfield
+  finalist3                                         120.7 ± 15.5 · worst  58.4 · Anthony Richardson / Matthew Stafford / Baker Mayfield
+  TEST Joe Burrow+Ja'Marr Chase+Chuba Hubbard       109.3 ± 14.5 · worst  59.2 · Jordan Love / Anthony Richardson / Joe Burrow
+  finalist4                                          98.3 ± 13.2 · worst  45.8 · Dak Prescott / Anthony Richardson / Cam Ward
+  finalist5                                          87.0 ± 16.4 · worst  36.9 · Matthew Stafford / Jayden Daniels / Geno Smith
+stress world: {'Joe Burrow': 1.15, "Ja'Marr Chase": 1.15, 'Chase Brown': 1.15, 'Chuba Hubbard': 1.15, 'Bryce Young': 1.15} (fat +0.15) — base = final set C
+  PICK                                          base  287.8 · stress   91.1
+  finalist1                                     base  258.5 · stress  108.1
+  finalist2                                     base  231.0 · stress   91.4
+  finalist3                                     base  212.4 · stress   86.6
+  finalist4                                     base  159.9 · stress   68.7
+  finalist5                                     base  219.0 · stress   57.0
+  TEST Chase Brown+Chuba Hubbard                base  235.3 · stress  112.4
+  TEST Joe Burrow+Ja'Marr Chase+Chuba Hubbard   base  232.7 · stress   89.3
+stress world: {'Blake Corum': 1.12} (fat +0.15) — base = final set C
+  PICK                                          base  287.8 · stress   99.3
+  finalist1                                     base  258.5 · stress  121.8
+  finalist2                                     base  231.0 · stress  108.4
+  finalist3                                     base  212.4 · stress  108.1
+  finalist4                                     base  159.9 · stress   93.1
+  finalist5                                     base  219.0 · stress   64.1
+  TEST Chase Brown+Chuba Hubbard                base  235.3 · stress  117.7
+  TEST Joe Burrow+Ja'Marr Chase+Chuba Hubbard   base  232.7 · stress   86.0
+stress world: {'Cam Ward': 0.88, 'Anthony Richardson': 0.88, 'Tony Pollard': 0.9, 'Jonathan Taylor': 0.9, 'Carnell Tate': 0.9} (fat +0.15) — base = final set C
+  PICK                                          base  287.8 · stress   80.6
+  finalist1                                     base  258.5 · stress   94.1
+  finalist2                                     base  231.0 · stress   84.5
+  finalist3                                     base  212.4 · stress   92.2
+  finalist4                                     base  159.9 · stress   77.6
+  finalist5                                     base  219.0 · stress   67.1
+  TEST Chase Brown+Chuba Hubbard                base  235.3 · stress   97.3
+  TEST Joe Burrow+Ja'Marr Chase+Chuba Hubbard   base  232.7 · stress   69.7
+stress world: {'Blake Corum': 0.8, 'Sean Tucker': 0.85} (fat +0.15) — base = final set C
+  PICK                                          base  287.8 · stress  109.0
+  finalist1                                     base  258.5 · stress  136.2
+  finalist2                                     base  231.0 · stress  102.0
+  finalist3                                     base  212.4 · stress  105.0
+  finalist4                                     base  159.9 · stress   75.3
+  finalist5                                     base  219.0 · stress   69.3
+  TEST Chase Brown+Chuba Hubbard                base  235.3 · stress  104.3
+  TEST Joe Burrow+Ja'Marr Chase+Chuba Hubbard   base  232.7 · stress   87.4
+# Self-evaluation — lineups_FINAL.csv
+
+| Check | Result |
+|---|---|
+| validator | PASS |
+| injury_flags | none |
+| QBs | Anthony Richardson / Baker Mayfield / Cam Ward |
+| DSTs | Giants / Bengals / Panthers |
+| exposure 2+ | {'Tony Pollard': 2, 'Carnell Tate': 2, 'Tyler Warren': 2, 'Jonah Coleman': 2, 'Josh Jacobs': 2, 'Jonathan Taylor': 2} |
+| P(>=1 cashes) | 83.5% (cash line 142.1) |
+
+| L | $ | proj | top-3/10k | top-15/1k | top-150 % | cash % | dups |
+|---|---|---|---|---|---|---|---|
+| 1 | 50,000 | 147.3 | 15.0 | 5.29 | 2.75 | 61.7 | [0, 0, 0] |
+| 2 | 50,000 | 138.5 | 8.87 | 2.97 | 1.56 | 49.0 | [0, 0, 0] |
+| 3 | 50,000 | 137.6 | 3.6 | 1.47 | 1.1 | 46.0 | [0, 0, 0] |
+
+**Warnings:** L3: Panthers DST faces CIN implied 29.2 (cheap-salary punt?)

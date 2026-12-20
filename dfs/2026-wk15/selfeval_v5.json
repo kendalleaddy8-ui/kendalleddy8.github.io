@@ -1,0 +1,130 @@
+{
+ "lineups": 3,
+ "checks": {
+  "validator": "PASS",
+  "injury_flags": "none"
+ },
+ "warnings": [
+  "L3: Panthers DST faces CIN implied 29.2 (cheap-salary punt?)"
+ ],
+ "exposure": {
+  "Tony Pollard": 2,
+  "Carnell Tate": 2,
+  "Tyler Warren": 2,
+  "Jonah Coleman": 2,
+  "Josh Jacobs": 2,
+  "Jonathan Taylor": 2
+ },
+ "qbs": [
+  "Anthony Richardson",
+  "Baker Mayfield",
+  "Cam Ward"
+ ],
+ "dsts": [
+  "Giants",
+  "Bengals",
+  "Panthers"
+ ],
+ "cash": {
+  "per_lineup_pct": [
+   61.7,
+   49.0,
+   46.0
+  ],
+  "any_pct": 83.5,
+  "cash_line": 142.1,
+  "note": "synthetic field is softer than a real one: discount ~5-15 points"
+ },
+ "per_lineup": [
+  {
+   "lineup": 1,
+   "salary": 50000,
+   "proj": 147.3,
+   "own_sum": 121.0,
+   "top3_per10k": 15.0,
+   "top15_per1k": 5.29,
+   "top150_pct": 2.75,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "CeeDee Lamb",
+    "Jonah Coleman"
+   ],
+   "cash_pct": 61.7
+  },
+  {
+   "lineup": 2,
+   "salary": 50000,
+   "proj": 138.5,
+   "own_sum": 90.0,
+   "top3_per10k": 8.87,
+   "top15_per1k": 2.97,
+   "top150_pct": 1.56,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [],
+   "cash_pct": 49.0
+  },
+  {
+   "lineup": 3,
+   "salary": 50000,
+   "proj": 137.6,
+   "own_sum": 81.0,
+   "top3_per10k": 3.6,
+   "top15_per1k": 1.47,
+   "top150_pct": 1.1,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Jonah Coleman"
+   ],
+   "cash_pct": 46.0
+  }
+ ],
+ "portfolio_grade": {
+  "A": 152.0,
+  "B": 132.6,
+  "C": 258.5
+ },
+ "regrade": [
+  [
+   "finalist1",
+   148.5,
+   68.3
+  ],
+  [
+   "TEST Chase Brown+Chuba Hubbard",
+   136.5,
+   73.2
+  ],
+  [
+   "PICK",
+   134.9,
+   68.0
+  ],
+  [
+   "finalist2",
+   134.5,
+   62.9
+  ],
+  [
+   "finalist3",
+   120.7,
+   58.4
+  ],
+  [
+   "TEST Joe Burrow+Ja'Marr Chase+Chuba Hubbard",
+   109.3,
+   59.2
+  ]
+ ]
+}

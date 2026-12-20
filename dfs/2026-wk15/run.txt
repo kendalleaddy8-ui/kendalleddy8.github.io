@@ -1,38 +1,38 @@
-167 players · 1413 candidates · target 200.0 · P(>=1 hits) 12.99%
+167 players · 1414 candidates · target 200.0 · P(>=1 hits) 12.38%
 
-LINEUP 1: $49,900 · med 142.3 · p99 232.4 · P>=200 6.00% · own~118%
+LINEUP 1: $49,900 · med 141.6 · p99 231.1 · P>=200 5.73% · own~122%
    WR  CeeDee Lamb            DAL vs LAR $8,800 proj  22.2 4:25 
-   RB  Tony Pollard           TEN vs IND $7,200 proj  22.5 1:00 
+   RB  Tony Pollard           TEN vs IND $7,200 proj  23.0 1:00 
    WR  Carnell Tate           TEN vs IND $6,900 proj  18.6 1:00 
-   RB  Josh Jacobs            GB  vs MIA $6,300 proj  20.1 1:00 
+   RB  Josh Jacobs            GB  vs MIA $6,300 proj  19.5 1:00 
    QB  Anthony Richardson     IND vs TEN $5,500 proj  23.7 1:00 
    TE  Tyler Warren           IND vs TEN $4,300 proj  10.2 1:00 
-   RB  Sean Tucker            TB  vs NO  $4,200 proj  15.4 1:00 
-   WR  Anthony Gould          IND vs TEN $3,500 proj   8.3 1:00 
+   RB  Sean Tucker            TB  vs NO  $4,200 proj  15.1 1:00 
+   WR  Anthony Gould          IND vs TEN $3,500 proj   7.8 1:00 
    DST Commanders             WAS vs ATL $3,200 proj   7.3 1:00 
 
-LINEUP 2: $50,000 · med 138.0 · p99 227.4 · P>=200 4.90% · own~150%
+LINEUP 2: $50,000 · med 134.4 · p99 228.4 · P>=200 4.83% · own~174%
    WR  Ja'Marr Chase          CIN vs CAR $8,100 proj  23.1 1:00 
-   RB  Chuba Hubbard          CAR vs CIN $8,000 proj  23.0 1:00 
    QB  Joe Burrow             CIN vs CAR $7,200 proj  24.7 1:00 
-   RB  Tony Pollard           TEN vs IND $7,200 proj  22.5 1:00 
-   WR  Emeka Egbuka           TB  vs NO  $5,000 proj  12.6 1:00 
-   RB  Sean Tucker            TB  vs NO  $4,200 proj  15.4 1:00 
-   WR  Ted Hurst              TB  vs NO  $4,200 proj   9.3 1:00 
-   TE  Mike Gesicki           CIN vs CAR $3,300 proj   6.2 1:00 
-   DST Steelers               PIT vs BAL $2,800 proj   7.3 1:00 
-
-LINEUP 3: $49,900 · med 134.9 · p99 221.0 · P>=200 3.72% · own~127%
-   WR  Ja'Marr Chase          CIN vs CAR $8,100 proj  23.1 1:00 
-   RB  Chuba Hubbard          CAR vs CIN $8,000 proj  23.0 1:00 
+   WR  Tee Higgins            CIN vs CAR $7,100 proj  16.6 1:00 
    RB  Blake Corum            LAR vs DAL $7,000 proj  21.8 4:25 
-   RB  Josh Jacobs            GB  vs MIA $6,300 proj  20.1 1:00 
-   WR  Garrett Wilson         NYJ vs ARI $6,200 proj  13.8 4:05 
-   QB  Geno Smith             NYJ vs ARI $5,300 proj  19.4 4:05 
-   WR  Simi Fehoko            ARI vs NYJ $3,300 proj   6.4 4:05 
-   TE  Mason Taylor           NYJ vs ARI $3,000 proj   6.2 4:05 
+   WR  Carnell Tate           TEN vs IND $6,900 proj  18.6 1:00 
+   RB  Sean Tucker            TB  vs NO  $4,200 proj  15.1 1:00 
+   TE  Tommy Tremble          CAR vs CIN $3,700 proj   8.2 1:00 
+   TE  Gunnar Helm            TEN vs IND $3,100 proj   5.7 1:00 
    DST Browns                 CLE vs NYG $2,700 proj   7.2 1:00 
 
-Angle table (best P>=target per QB): Anthony Richardson 6.00% · Joe Burrow 4.91% · Jordan Love 4.20% · Bryce Young 4.11% · Geno Smith 3.77% · Shedeur Sanders 3.69% · Spencer Rattler 3.63% · Cam Ward 3.52% · Bo Nix 3.48% · Matthew Stafford 3.19% · Jayden Daniels 3.12% · Kedon Slovis 2.96%
+LINEUP 3: $49,600 · med 133.9 · p99 219.0 · P>=200 3.12% · own~95%
+   RB  Jonathan Taylor        IND vs TEN $7,300 proj  21.6 1:00 
+   RB  Tony Pollard           TEN vs IND $7,200 proj  23.0 1:00 
+   RB  Blake Corum            LAR vs DAL $7,000 proj  21.8 4:25 
+   WR  Drake London           ATL vs WAS $6,500 proj  16.1 1:00 
+   WR  Garrett Wilson         NYJ vs ARI $6,200 proj  13.8 4:05 
+   QB  Geno Smith             NYJ vs ARI $5,300 proj  19.4 4:05 
+   WR  Harrison Wallace III   ARI vs NYJ $4,300 proj   9.6 4:05 
+   TE  Mason Taylor           NYJ vs ARI $3,000 proj   6.2 4:05 
+   DST Steelers               PIT vs BAL $2,800 proj   7.3 1:00 
+
+Angle table (best P>=target per QB): Anthony Richardson 5.73% · Joe Burrow 4.83% · Jordan Love 4.12% · Bryce Young 3.80% · Cam Ward 3.72% · Shedeur Sanders 3.56% · Geno Smith 3.54% · Bo Nix 3.51% · Spencer Rattler 3.50% · Matthew Stafford 3.08% · Kedon Slovis 3.04% · Jayden Daniels 3.03%
 VALIDATOR: PASS
 Questionable in pool (have a pivot): Malik Willis, Ollie Gordon II, Samaje Perine, Jake Ferguson
