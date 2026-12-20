@@ -33,7 +33,7 @@ Anthony Gould,,,4,,,FantasyLabs <5%
 Tyler Warren,,1.0500,8,,,FP ens x1.05
 Laquon Treadwell,,,6,,,
 Jordan Love,,0.9910,16,,,FantasyLabs >16%; FP ens x0.991
-Josh Jacobs,,1.0527,15,,leadRB,GB -13.5; MIA 6th-most RB FP allowed; FP ens x1.022
+Josh Jacobs,,1.022,15,,leadRB,"GB last in rush yds (73/g, 3.3 ypc) but 19 car/73% share wk14; GB -13.5; FP ens x1.022 only"
 Matthew Golden,,,14,,alphaWR,
 Christian Watson,,1.0210,9,,,FP ens x1.021
 Packers,,,12,,,"vs MIA, 1-12"
@@ -56,7 +56,7 @@ Bijan Robinson,,,12,,leadRB,
 Drake London,,1.0546,9,,alphaWR,FP ens x1.014; 29% TS / 32% air yds with Dalton; WAS 31st pass yds (DKN)
 Jayden Daniels,,,8,,rushQB,
 Bo Nix,,,8,,rushQB,
-Jonah Coleman,,,12,,leadRB,
+Jonah Coleman,17.0,,12,,leadRB,Wk14: 14 car/39 yds; Harvey back from IR has 12 targets to Coleman's 2 over 2 games; keeps GL work
 Pat Bryant,,,10,,,
 Ashton Jeanty,,,7,,,
 Brock Bowers,,0.9600,8,,,LV QB uncertainty
@@ -75,3 +75,4 @@ Gunnar Helm,,1.0200,,,,Gardner OUT
 Elic Ayomanor,,1.0300,,,,Gardner OUT
 Tre Tucker,,0.9500,,,,LV QB uncertainty
 Broncos,,1.0500,,,,LV QB uncertainty; DEN -6.5
+RJ Harvey,13.5,,8,,,"receiving back since IR return (12 tgts in 2 gms), 15.1 DK pts wk14"
