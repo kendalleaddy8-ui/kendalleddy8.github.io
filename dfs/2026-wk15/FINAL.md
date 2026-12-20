@@ -1,4 +1,4 @@
-# Week 15 Sunday main slate (11 games), 3 lineups — FINAL (v5, confirmed 6:15 AM ET Sun)
+# Week 15 Sunday main slate (11 games), 3 lineups — CONFIRMED FINAL (v5, 10:15 AM ET Sun; 10:00 injury re-pull showed no changes)
 
 v5 replaced v4. It was built on the Sunday-morning information: IND is now the 1.5-point favorite, Godwin is back (hurting Hurst), and ATL/WAS and CIN lines moved. It beat v4 on 18 of 24 fresh simulated slates.
 
