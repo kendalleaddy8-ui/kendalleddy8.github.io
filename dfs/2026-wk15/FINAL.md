@@ -78,6 +78,16 @@ There is no scenario where v5 breaks down. The IND-TEN dud costs it the most, wh
 | 2 | 138.5 | 8.9 | 3.0 | 49% |
 | 3 | 137.6 | 3.6 | 1.5 | 46% |
 
+## 7:30 AM ET news sweep
+
+- **Injury report (ESPN, 485 entries):** none of our 18 players is listed. Godwin and Kyren Williams aren't listed either, so both are active.
+- **Notes that touch our players:**
+  - Denzel Boston (CLE, quad) is expected to play, a small cap on Concepcion that was already in the projections.
+  - Ferguson and Turpin (DAL) are both questionable; if either sits, Lamb gets a few more targets.
+- **Line moves (small):** IND-TEN total 47.5 → 46.5, BAL-PIT 40.5 → 39.5, ATL-WAS 42.5 → 43.5, TB −7 → −6.5, HOU −4.5 → −3.5, DEN −7 → −6.5.
+  - The IND-TEN drop is about 2% of team scoring, well inside the IND-TEN dud scenario v5 already handled.
+- **Verdict:** no change.
+
 ## Late swap
 
 Coleman (L1, L3) and Lamb (L1) are in 4:25 games, so their inactives post about 2:55 PM, after the 1:00 lock. If either is ruled out, swap only to another 4:25 player at the same or lower salary.
