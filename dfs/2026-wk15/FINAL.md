@@ -68,6 +68,8 @@ The Mayfield lineup is a straight upgrade. The two Ward lineups are even on thei
 
 There is no scenario where v5 breaks down. The IND-TEN dud costs it the most, which is expected since that game is its core.
 
+**Swap search (house rules on):** no 2- or 3-player swap improves v5; it is a local optimum.
+
 **Self-eval:** validator PASS, no injury flags, no field duplicates, P(≥1 cashes) 83.5% at a cash line of 142.1.
 
 | L | proj | top-3 per 10k | top-15 per 1k | cash % |
