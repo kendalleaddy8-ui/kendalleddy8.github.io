@@ -18,13 +18,16 @@ def scenarios(S):
     sc = {}
     T = {t: pct(tsum(S, t)) for t in set(team)}
     g = lambda t: T.get(t, np.full(len(S), .5))
-    sc["CIN-CAR shootout (both top 30%)"] = (g("CIN") > .7) & (g("CAR") > .7)
-    sc["CIN dud (bottom 30%)"] = g("CIN") < .3
-    sc["IND-TEN shootout (both top 30%)"] = (g("IND") > .7) & (g("TEN") > .7)
-    sc["GB rout (GB top 25%, MIA bottom 35%)"] = (g("GB") > .75) & (g("MIA") < .35)
-    sc["DAL-LAR shootout (both top 30%)"] = (g("DAL") > .7) & (g("LAR") > .7)
-    sc["DEN smash (top 20%)"] = g("DEN") > .8
-    sc["CLE smash (top 20%)"] = g("CLE") > .8
+    if os.environ.get("KS_GENERIC", "1") == "1" and os.path.exists(os.path.join(W, "lines.csv")):
+        Ln = pd.read_csv(os.path.join(W, "lines.csv")); done = set()
+        for _, r in Ln.iterrows():
+            k = tuple(sorted((r.Team, r.Opponent)))
+            if k in done: continue
+            done.add(k); A, B = k
+            sc[f"{A}-{B} shootout (both top 30%)"] = (g(A) > .7) & (g(B) > .7)
+        for _, r in Ln.sort_values("Spread").iterrows():
+            if r.Spread <= -3: sc[f"{r.Team} rout ({r.Team} top 25%, {r.Opponent} bottom 35%)"] = (g(r.Team) > .75) & (g(r.Opponent) < .35)
+            if r.Spread >= 3: sc[f"{r.Team} upset-smash (top 20%)"] = g(r.Team) > .8
     late = sum(g(t) for t in ["NYJ", "ARI", "DAL", "LAR", "DEN", "LV"]) / 6
     sc["Late games explode (top 20%)"] = pct(late) > .8
     chalk = [n for n in ["Ja'Marr Chase", "Blake Corum", "Sean Tucker", "Chuba Hubbard", "Joe Burrow"] if n in ix]
