@@ -139,3 +139,21 @@ Re-run on the props pool with these real salaries.
 - Kelce at $8,600 and Douglas at $6,600 are now too expensive.
 
 **FINAL:** Kendall's original lineup, with Kyle Williams swapped for Eli Raridon if Raridon is ≤ $2,300.
+
+## VERIFIED-salary run (7:50 PM ET)
+
+**Salaries** come from Fantasy Life, DKN, RotoBaller and Kendall's screen. Emmett Johnson's is corrected to $4,000; I had estimated $1,400.
+
+**Projections** are calibrated to DK Sportsbook props, which already price in the 20 mph wind.
+
+**Scripts:** base, blowout and close, each run at targets 130 and 145, using verified-salary players only.
+
+| Script | Best lineup |
+|---|---|
+| Base 130 / 145 | Kendall's original (Walker CPT · Mahomes · Downs · Rice · Chiefs · K. Williams): 3.31% / 1.21% |
+| Blowout 130 / 145 | Kendall's original: 5.47% / 2.04% |
+| Close 130 / 145 | Mahomes-CPT variant; Walker-CPT builds are within 0.05 |
+
+The one possible upgrade is Raridon in place of K. Williams (3.78% vs 3.31% at 130). His showdown salary is unverified, and his classic salary is $3,300.
+
+**FINAL:** Kendall's original lineup.
