@@ -25,3 +25,21 @@
 **SNF result:** 98.88, 23,100th, $0.
 - Chalk build: Gibbs CPT 69% owned, Jefferson 72%, Cousins 65%. St. Brown busted (6.4).
 - Lesson: four studs with min-salary punts in a showdown gets heavily duplicated. Differentiate on the punts or the CPT.
+
+## Correction (re-evaluated against ESPN depth charts)
+
+- **KC kicker:** the starter is **Justin Tucker**; Butker is #2. The earlier Butker pick was wrong.
+- **NE kicker:** Andy Borregales.
+- **Other depth-chart facts:**
+  - KC's backup RB is Emmett Johnson. KC WRs: Rice, Downs, Worthy.
+  - NE WRs: Doubs, Hollins / K. Williams (WR3 depth), Douglas. Kyle Williams is behind Hollins, and his projection was cut to 2.8.
+- **Wording fix:** "Walker 8.0%" was the chance a Walker-CPT *lineup* reaches 125, not Walker scoring 125 himself.
+
+**Re-run** (267 lineups, target 125):
+
+| Lineup | Chance of 125+ |
+|---|---|
+| CPT Walker · Mahomes · Downs · Chiefs DST · Doubs · Tucker ($49,700 est.) | 7.96% |
+| Kendall's lineup | 6.69% |
+
+**Recommendation:** swap Rice + K. Williams for Doubs + Tucker if their real salaries total ≤ $9,700.
