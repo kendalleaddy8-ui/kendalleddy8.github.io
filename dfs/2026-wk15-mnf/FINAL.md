@@ -92,3 +92,31 @@
 - Walker is the best captain in all 6 cells.
 
 **FINAL:** CPT Walker · Mahomes · Downs · Chiefs DST · Doubs · Justin Tucker, if Tucker ≤ $5,100. Otherwise use Cyrus Allen in place of Tucker.
+
+## Football/props layer (7:27 PM ET): DK Sportsbook props + DKN notes
+
+**What the props and DKN notes say:**
+- **Mahomes:** knee and hamstring injuries (no designation); passing-attempt line 32.5, with the money on the under.
+- **Walker:** 87.5 rushing yards, anytime TD −170.
+- **Kelce:** 3.5 catches / 43.5 yards, ATD +215; leads KC in every receiving stat.
+- **Downs:** 41.5 yards. **Rice:** 34.5 yards. **Worthy:** only 14.5 yards.
+- **Doubs:** 2.5 catches (70% on the under), 28.5 yards. **His 8.5 projection was too high; it's now 5.6.**
+- **Hollins:** 9 targets last week, 28.5 yards.
+- **Douglas:** leads NE in targets (63), 2.5 catches (money on the over).
+- **Stevenson:** 3.5 catches, 12 catches on 15 targets in DeVito's three starts (the checkdown back). Projection raised to 12.8.
+- **DeVito:** 161.5 yards, 0.5 TD, chest injury. KC allows the fewest passing TDs in the league.
+
+**Re-run with prop-calibrated projections** (chance of 125+, by target):
+
+| Lineup | 115 | 130 |
+|---|---|---|
+| Walker CPT · Mahomes · Downs · Kelce · Tucker · Douglas | — | **4.30 (best)** |
+| Same with Rice in place of Downs | **9.43 (best)** | — |
+| Walker CPT · Mahomes · Downs · Chiefs DST · Douglas · Tucker | 8.16 | 3.48 |
+| Walker CPT · Mahomes · Downs · Chiefs DST · Doubs · Tucker | 7.90 | 3.44 |
+| Kendall's original | 7.76 | 3.40 |
+
+**FINAL rule** (Kelce, Tucker and Douglas salaries are estimates):
+1. If Kelce + Tucker + Douglas ≤ $14,700, play Walker CPT · Mahomes · Downs · Kelce · Tucker · Douglas.
+2. Otherwise, if Douglas + Tucker ≤ $9,700, play Walker CPT · Mahomes · Downs · Chiefs DST · Douglas · Tucker.
+3. Otherwise, keep the original.
