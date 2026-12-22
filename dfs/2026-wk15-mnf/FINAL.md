@@ -43,3 +43,29 @@
 | Kendall's lineup | 6.69% |
 
 **Recommendation:** swap Rice + K. Williams for Doubs + Tucker if their real salaries total ≤ $9,700.
+
+## Real salaries found (DK Network, RotoBaller)
+
+**Found:**
+
+| Player | DK salary |
+|---|---|
+| Romeo Doubs | $4,600 FLEX ($6,900 CPT) |
+| Chiefs DST | $5,000 |
+| Hunter Henry | $5,400 |
+| DeVito / Morton | $8,800 / $8,400 |
+| Stevenson | $9,800 FLEX ($14.7K CPT) |
+| Mack Hollins | $5,800 |
+| Cyrus Allen | $3,400 |
+| Rice | $7,400 |
+| Mahomes | $10,000 ($15K CPT) |
+
+**Not published anywhere I can reach:** Justin Tucker. It must be ≤ $5,100 for the swap.
+
+**Scores** (same Walker CPT / Mahomes / Downs / Chiefs DST core; chance of 125+):
+
+| Last two FLEX spots | Salary | Chance |
+|---|---|---|
+| Doubs + Tucker | $49,500 if Tucker costs $4,600 | 7.81% |
+| Doubs + Cyrus Allen | $48,300, fits for sure | 6.62% |
+| Rice + K. Williams (Kendall's) | $49,500 | 6.23% |
