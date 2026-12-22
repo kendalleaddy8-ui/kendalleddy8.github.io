@@ -157,3 +157,17 @@ Re-run on the props pool with these real salaries.
 The one possible upgrade is Raridon in place of K. Williams (3.78% vs 3.31% at 130). His showdown salary is unverified, and his classic salary is $3,300.
 
 **FINAL:** Kendall's original lineup.
+
+## Mini run (7:56 PM ET)
+
+Eight builds were scored across three scripts, weighted blowout 45% / base 35% / close 20%, at a target of 130.
+
+| Build | Weighted chance of 130+ |
+|---|---|
+| Raridon variant (needs Raridon at or under $2,300) | 4.57% |
+| Original | **4.17%** |
+| Next valid build | 3.05% |
+
+The two Kelce builds came out at $50,500 and $50,700, both over the cap, so they are invalid.
+
+**FINAL:** the original lineup.
