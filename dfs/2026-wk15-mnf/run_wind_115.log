@@ -1,0 +1,31 @@
+249 unique showdown lineups · target 115.0
+Best P(>=target) by CAPTAIN: Kenneth Walker III 12.21% · Patrick Mahomes 8.88% · Chiefs 8.45% · Josh Downs 8.23% · Travis Kelce 8.22% · Rashee Rice 7.77% · Romeo Doubs 7.38% · Xavier Worthy 6.21% · Justin Tucker 5.92% · Hunter Henry 5.73% · Tommy DeVito 5.47% · Mack Hollins 4.78% · Rhamondre Stevenson 4.70% · Cyrus Allen 4.62% · Andy Borregales 4.29% · DeMario Douglas 3.52% · Noah Gray 3.38% · Kyle Williams 3.32% · Emmett Johnson 3.23% · Patriots 1.54%
+
+LINEUP 1: $48,500 · median 79.8 · p99 153.4 · P>=115 12.21%
+   CPT  Kenneth Walker III   KC $17,700
+   FLEX Patrick Mahomes      KC $10,000
+   FLEX Travis Kelce         KC $6,600
+   FLEX Chiefs               KC $5,000
+   FLEX Justin Tucker        KC $4,600
+   FLEX Romeo Doubs          NE $4,600
+
+LINEUP 2: $49,800 · median 72.8 · p99 151.1 · P>=115 7.74%
+   CPT  Patrick Mahomes      KC $15,000
+   FLEX Kenneth Walker III   KC $11,800
+   FLEX Josh Downs           KC $7,600
+   FLEX Rashee Rice          KC $7,400
+   FLEX Romeo Doubs          NE $4,600
+   FLEX Cyrus Allen          KC $3,400
+
+LINEUP 3: $49,800 · median 71.8 · p99 147.2 · P>=115 6.57%
+   CPT  Josh Downs           KC $11,400
+   FLEX Kenneth Walker III   KC $11,800
+   FLEX Patrick Mahomes      KC $10,000
+   FLEX Travis Kelce         KC $6,600
+   FLEX Hunter Henry         NE $5,400
+   FLEX Justin Tucker        KC $4,600
+
+Portfolio P(>=1 hits) = 16.21%
+[Kenneth Walker III|Patrick Mahomes|Josh Downs|Chiefs|Romeo Doubs|Justin Tucker] SCORED (yours): $49,500 · median 79.3 · p99 153.9 · P>=115 12.16%
+[Kenneth Walker III|Patrick Mahomes|Josh Downs|Chiefs|Romeo Doubs|Cyrus Allen] SCORED (yours): $48,300 · median 76.2 · p99 152.1 · P>=115 10.58%
+[Kenneth Walker III|Chiefs|Josh Downs|Patrick Mahomes|Rashee Rice|Kyle Williams] SCORED (yours): $49,500 · median 74.9 · p99 152.4 · P>=115 10.18%

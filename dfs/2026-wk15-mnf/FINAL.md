@@ -69,3 +69,26 @@
 | Doubs + Tucker | $49,500 if Tucker costs $4,600 | 7.81% |
 | Doubs + Cyrus Allen | $48,300, fits for sure | 6.62% |
 | Rice + K. Williams (Kendall's) | $49,500 | 6.23% |
+
+## All-layers run (7:20 PM ET)
+
+**Weather:** a 20 mph S wind all game (DKN forecast), 60°F, dry. Wind adjustment: passing ×0.94, kickers ×0.90, RBs ×1.04, DSTs ×1.06.
+
+**Scripts:**
+- **wind:** the base case.
+- **blowout:** KC RB ×1.15, Chiefs DST ×1.3, K ×1.1, E. Johnson ×1.6; NE ×0.85 except Doubs and Henry.
+- **close:** NE ×1.15; KC RB ×0.9, Chiefs DST ×0.7.
+
+**Chance of reaching the target, by script:**
+
+| Lineup | wind 115 | wind 130 | blowout 115 | blowout 130 | close 115 | close 130 |
+|---|---|---|---|---|---|---|
+| Walker CPT · Mahomes · Downs · Chiefs · Doubs · Tucker | 12.16 | 5.50 | 18.63 | 9.20 | 9.90 | 4.30 |
+| Same with Cyrus Allen in place of Tucker | 10.58 | 4.71 | 16.03 | 7.66 | 8.61 | 3.62 |
+| Kendall's (Rice + K. Williams) | 10.18 | 4.49 | 14.83 | 7.19 | 7.92 | 3.48 |
+| Engine best in that cell | 12.21 | 5.54 | 18.79 | 9.38 | 11.23 | 5.36 |
+
+- The engine's best uses Kelce (estimated $6,600) in place of Downs, which is a wash.
+- Walker is the best captain in all 6 cells.
+
+**FINAL:** CPT Walker · Mahomes · Downs · Chiefs DST · Doubs · Justin Tucker, if Tucker ≤ $5,100. Otherwise use Cyrus Allen in place of Tucker.
