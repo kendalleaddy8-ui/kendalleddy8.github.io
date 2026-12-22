@@ -1,0 +1,74 @@
+== Main slate: 167 players scored ==
+
+Optimal #1: 228.0 pts  $49,500  sum own 154%
+   Saints (DST NO $2.2k 2% → 14.0), Bryce Young (QB CAR $6.3k 12% → 33.5), Chuba Hubbard (RB CAR $8.0k 28% → 29.0), Blake Corum (RB LAR $7.0k 32% → 26.4), Sean Tucker (RB TB $4.2k 30% → 21.3), Kyle Pitts Sr. (TE ATL $3.8k 2% → 17.7), Ja'Marr Chase (WR CIN $8.1k 33% → 30.1), Tetairoa McMillan (WR CAR $6.4k 15% → 37.1), Reggie Virgil (WR ARI $3.5k 2% → 18.9)
+Optimal #2: 227.8 pts  $49,700  sum own 143%
+   Saints (DST NO $2.2k 2% → 14.0), Bryce Young (QB CAR $6.3k 12% → 33.5), Chuba Hubbard (RB CAR $8.0k 28% → 29.0), Ashton Jeanty (RB LV $5.7k 7% → 22.5), Sean Tucker (RB TB $4.2k 30% → 21.3), Harold Fannin Jr. (TE CLE $5.3k 15% → 21.4), Ja'Marr Chase (WR CIN $8.1k 33% → 30.1), Tetairoa McMillan (WR CAR $6.4k 15% → 37.1), Reggie Virgil (WR ARI $3.5k 2% → 18.9)
+Optimal #3: 227.5 pts  $49,800  sum own 141%
+   Saints (DST NO $2.2k 2% → 14.0), Bryce Young (QB CAR $6.3k 12% → 33.5), Chuba Hubbard (RB CAR $8.0k 28% → 29.0), Blake Corum (RB LAR $7.0k 32% → 26.4), Harold Fannin Jr. (TE CLE $5.3k 15% → 21.4), Ja'Marr Chase (WR CIN $8.1k 33% → 30.1), Tetairoa McMillan (WR CAR $6.4k 15% → 37.1), Reggie Virgil (WR ARI $3.5k 2% → 18.9), Zachariah Branch (WR ATL $3.0k 3% → 17.1)
+
+Game environments (pool DK points by game vs Vegas total):
+         Vegas     DK
+game                 
+CAR-CIN   55.5  214.4
+DEN-LV    45.5  190.5
+DAL-LAR   51.5  166.1
+ARI-NYJ   43.5  161.0
+IND-TEN   47.5  152.1
+ATL-WAS   42.5  139.9
+CLE-NYG   41.5  128.0
+GB-MIA    43.5  127.1
+NO-TB     42.5  124.2
+BAL-PIT   40.5  112.1
+HOU-JAC   40.5  100.5
+
+Biggest beats vs projection:
+             Name Pos Team  Salary  Own  Proj  Actual
+Tetairoa McMillan  WR  CAR    6400 15.0  15.7    37.1
+      Bryce Young  QB  CAR    6300 12.0  19.4    33.5
+      Andy Dalton  QB  ATL    4300  1.6  14.0    26.3
+     Cam Skattebo  RB  NYG    5800  3.4  10.3    22.2
+ Zachariah Branch  WR  ATL    3000  3.0   5.5    17.1
+     Jahan Dotson  WR  ATL    3500  1.5   6.5    18.0
+ Fernando Mendoza  QB   LV    5000  2.0  17.6    29.0
+    Elic Ayomanor  WR  TEN    4500  1.8   7.9    19.0
+   Kyle Pitts Sr.  TE  ATL    3800  1.5   6.6    17.7
+     Kenyon Sadiq  TE  NYJ    2800  1.5   4.0    14.8
+    Reggie Virgil  WR  ARI    3500  1.5   8.1    18.9
+     Brock Bowers  TE   LV    6600  8.0  12.5    23.0
+
+Biggest misses (proj ≥ 12):
+                  Name Pos Team  Salary  Own  Proj  Actual
+           CeeDee Lamb  WR  DAL    8800 10.0  22.2     4.1
+          Drake London  WR  ATL    6500  9.0  16.0     0.0
+          Carnell Tate  WR  TEN    6900 15.0  18.6     5.1
+       Ollie Gordon II  RB  MIA    5400  5.0  13.5     0.0
+          Kedon Slovis  QB  ARI    4600  1.9  17.0     3.7
+        Baker Mayfield  QB   TB    5400  3.0  19.4     6.9
+       Jonathan Taylor  RB  IND    7300 14.0  21.6     9.6
+         Jaylen Warren  RB  PIT    6100  9.0  16.5     4.9
+       Shedeur Sanders  QB  CLE    5200  8.0  19.0     7.5
+Jacory Croskey-Merritt  RB  WAS    5600  3.1  13.4     2.4
+        Matthew Golden  WR   GB    7600 14.0  18.0     8.4
+           Breece Hall  RB  NYJ    6000  8.0  14.7     5.9
+
+5x+ value plays (≥4x salary/1k counted):
+             Name Pos Team  Salary  Own  Actual  Value
+           Saints DST   NO    2200  1.5    14.0    6.4
+      Andy Dalton  QB  ATL    4300  1.6    26.3    6.1
+Tetairoa McMillan  WR  CAR    6400 15.0    37.1    5.8
+ Fernando Mendoza  QB   LV    5000  2.0    29.0    5.8
+ Zachariah Branch  WR  ATL    3000  3.0    17.1    5.7
+    Reggie Virgil  WR  ARI    3500  1.5    18.9    5.4
+      Bryce Young  QB  CAR    6300 12.0    33.5    5.3
+     Kenyon Sadiq  TE  NYJ    2800  1.5    14.8    5.3
+     Jahan Dotson  WR  ATL    3500  1.5    18.0    5.1
+      Sean Tucker  RB   TB    4200 30.0    21.3    5.1
+      Gunnar Helm  TE  TEN    3100  1.5    15.6    5.0
+   Kyle Pitts Sr.  TE  ATL    3800  1.5    17.7    4.7
+    Tommy Tremble  TE  CAR    3700 16.0    17.0    4.6
+     Mason Taylor  TE  NYJ    3000  1.5    13.7    4.6
+      Jordan Love  QB   GB    6000 16.0    27.3    4.6
+chalk ≥20%: n=6  actual/proj=1.07  hit 25+ = 50%
+mid 8–20%: n=32  actual/proj=0.89  hit 25+ = 12%
+low <8%: n=107  actual/proj=1.01  hit 25+ = 3%

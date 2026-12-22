@@ -521,3 +521,42 @@ DFS GPPs are long shots even with optimal lineups. Week 9's best 3-lineup portfo
     (d) **Ownership model is too flat at the bottom.** DK ownership vs model: Tremble 7.3 vs 1.5, Giants 7.8 vs 1.5, Ward 15.6 vs 3.6, McMillan 14.5 vs 3.7, Tate 38.9 vs 22 (`own_check.csv`). The field concentrates on narrative stacks (TEN-DET), and the model underestimates them by 1.3-5x. Until `own_est` is refit, blend 50/50 with site consensus for every player above $4k, and floor viable starters at 4%, not 1.5%.
     (e) **Calibration rerun with inactives excluded** (`Played` column in actuals; 802 games). Realized CV: QB .50, RB .63, WR .83, TE .76, DST 1.21. `sim.py` CVs are moved ~2/3 of the way to QB .47, RB .61, WR .79, TE .73, DST 1.12, so there are more blowup outcomes in every sim.
     (f) **Winning-score context.** The Wk13 Milly was won with 213.3 (DKN breakdown). Wk14's optimal was 294 and Kendall's 170.04 placed 17,020th. Check DKN's Wk14 breakdown on Monday for the actual winning score.
+42. (Wk15 main, post-slate) **When Kendall flags a game and it's the highest total, one lineup must stack it.**
+    - **What happened:** CAR-CIN (55.5, the slate-high total) produced 214 DK points, the most on the slate. The optimal lineup (228) was built on Bryce Young 33.5 + McMillan 37.1 + Hubbard 29.0, with Chase 30.1 on the other side. Kendall asked us to "add in if CAR vs CIN is a shootout."
+    - **What we did:** we kept v5 because the hedge only won if P(shootout) > 50%. v5 scored 116.4 / 89.1 / 101.3. Kendall's gut lineups scored about 119.6 (gut #1: Hubbard, Chase, Tremble, Helm) and about 135.0 (gut #2: Chase, Olave, Pollard, Tremble). Both beat all three of ours.
+    - **Rule:** in a 3-lineup set, when the slate-high total is ≥ 7 points above the next game, or Kendall names a game, at least one lineup carries a 3+ player stack from that game with a bring-back, regardless of the blended EV.
+    - **Misses:** Lamb 4.1 (proj 22.2), Tate 5.1, Taylor 9.6, Mayfield 6.9, London 0. Our IND-TEN and TB builds were the miss.
+    - **Kendall's head-to-head questions, scored:**
+
+      | Question | Result |
+      |---|---|
+      | Taylor vs Corum | Wrong (Corum 26.4) |
+      | Pollard vs Corum | Wrong |
+      | London vs Taylor | Right |
+      | Brown vs Hubbard | Right |
+      | Burrow vs Young | Wrong (Young 33.5 vs Burrow 17.2) |
+      | Hubbard vs Chase | About even (29.0 vs 30.1) |
+
+    - **Pattern:** the cheaper-for-ownership pick lost to the chalky RB in the slate's best game script (Corum).
+43. (Wk15 MNF) **Showdowns need verified salaries before any run, and an upset script.**
+    - **Errors:** we named Butker (backup) instead of Tucker and estimated about 10 salaries. Kelce, Douglas, E. Johnson and Raridon were each off by $1–3k, so recommendations flip-flopped 5 times.
+    - **Result:** NE won 23-20 as a 10.5-point dog, total 43 vs 37.5. Our blowout weight was 45%, and the actual game was the opposite.
+    - **Actuals vs projection:**
+
+      | Group | Players | Actual | Projected |
+      |---|---|---|---|
+      | KC pass game | Mahomes | 6.5 | 16.0 |
+      | | Downs | 1.6 | 9.5 |
+      | | Rice | 2.7 | 9.4 |
+      | NE | DeVito | 17.4 | 9.0 |
+      | | Henry | 15.0 | 5.9 |
+      | | Raridon | 16.5 | 3.4 |
+      | | Stevenson | 16.4 | 12.8 |
+      | Hit | Walker | 27.8 | 20.0 |
+
+    - **Optimal:** 114.8 (DeVito or Walker CPT + Stevenson/Henry/Raridon/Borregales). Kendall's final scored 61.8. Our earlier Doubs + Tucker build would have scored 70.5, the Raridon variant 75.0, the Kelce two-DST build 66.2.
+    - **Rules:**
+      - (a) Get a full showdown salary list before the first run: Kendall's screenshot of the player pool, or the FantasyPros/RotoBaller tables. Never recommend a player with an estimated salary.
+      - (b) Never put more than 35% weight on a blowout for a backup-QB underdog. NFL underdogs of 10+ cover about 50%, and big favorites with a banged-up QB are fragile.
+      - (c) In showdowns, the underdog's TE / checkdown RB gets the backup-QB volume (DeVito → Stevenson, Henry, Raridon). At least one build should carry 2 underdog pass-catchers.
+      - (d) Stop answering one-player swaps after lock minus 30 minutes, give one lineup, and hold it.

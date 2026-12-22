@@ -171,3 +171,18 @@ Eight builds were scored across three scripts, weighted blowout 45% / base 35% /
 The two Kelce builds came out at $50,500 and $50,700, both over the cap, so they are invalid.
 
 **FINAL:** the original lineup.
+
+## RESULT: NE 23, KC 20 (upset)
+
+| Lineup | DK pts |
+|---|---|
+| Optimal (DeVito or Walker CPT + Stevenson, Henry, Raridon, Borregales) | 114.8 |
+| Raridon variant | 75.0 |
+| Doubs + Tucker (earlier rec) | 70.5 |
+| Kelce two-DST (Kendall's idea) | 66.2 |
+| **Kendall's final (entered rec)** | **61.8** |
+| Larison version | 58.7 |
+
+Kickers are approximate: Borregales went 3/3 with a long of 56 and 2 XP, about 13 points. Tucker went 2/3 with a long of 48 and 2 XP, about 9 points.
+
+See HANDBOOK lesson 43.
