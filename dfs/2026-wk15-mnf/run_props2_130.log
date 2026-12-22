@@ -1,0 +1,33 @@
+277 unique showdown lineups · target 130.0
+Best P(>=target) by CAPTAIN: Kenneth Walker III 3.78% · Patrick Mahomes 2.66% · Chiefs 2.45% · Rashee Rice 2.44% · Josh Downs 2.43% · Travis Kelce 1.78% · Justin Tucker 1.75% · Rhamondre Stevenson 1.65% · Emmett Johnson 1.47% · Cyrus Allen 1.29% · Andy Borregales 1.20% · Romeo Doubs 1.19% · DeMario Douglas 1.17% · Mack Hollins 1.13% · Eli Raridon 1.00% · Noah Gray 0.94% · Hunter Henry 0.88% · Kyle Williams 0.81% · Tommy DeVito 0.71% · Xavier Worthy 0.65% · Patriots 0.38%
+
+LINEUP 1: $49,900 · median 72.6 · p99 151.0 · P>=130 3.78%
+   CPT  Kenneth Walker III   KC $17,700
+   FLEX Patrick Mahomes      KC $10,000
+   FLEX Josh Downs           KC $7,600
+   FLEX Rashee Rice          KC $7,400
+   FLEX Chiefs               KC $5,000
+   FLEX Eli Raridon          NE $2,200
+
+LINEUP 2: $49,600 · median 72.7 · p99 140.9 · P>=130 2.28%
+   CPT  Patrick Mahomes      KC $15,000
+   FLEX Kenneth Walker III   KC $11,800
+   FLEX Travis Kelce         KC $8,600
+   FLEX Chiefs               KC $5,000
+   FLEX Justin Tucker        KC $4,600
+   FLEX Romeo Doubs          NE $4,600
+
+LINEUP 3: $49,900 · median 71.8 · p99 137.7 · P>=130 1.65%
+   CPT  Rhamondre Stevenson  NE $14,700
+   FLEX Kenneth Walker III   KC $11,800
+   FLEX Patrick Mahomes      KC $10,000
+   FLEX Rashee Rice          KC $7,400
+   FLEX Justin Tucker        KC $4,600
+   FLEX Emmett Johnson       KC $1,400
+
+Portfolio P(>=1 hits) = 5.54%
+[Kenneth Walker III|Patrick Mahomes|Josh Downs|Chiefs|Romeo Doubs|Justin Tucker] SCORED (yours): $49,500 · median 73.3 · p99 148.3 · P>=130 3.44%
+[Kenneth Walker III|Chiefs|Josh Downs|Patrick Mahomes|Rashee Rice|Kyle Williams] SCORED (yours): $49,500 · median 71.3 · p99 149.9 · P>=130 3.40%
+[Kenneth Walker III|Patrick Mahomes|Josh Downs|Travis Kelce|Justin Tucker|Emmett Johnson] SCORED (yours): $49,900 · median 72.0 · p99 146.9 · P>=130 3.23%
+[Kenneth Walker III|Patrick Mahomes|Rashee Rice|Travis Kelce|Justin Tucker|Emmett Johnson] SCORED (yours): $49,700 · median 72.0 · p99 145.2 · P>=130 3.08%
+[Kenneth Walker III|Patrick Mahomes|Josh Downs|Chiefs|Justin Tucker|Cyrus Allen] SCORED (yours): $48,300 · median 71.7 · p99 146.6 · P>=130 3.13%

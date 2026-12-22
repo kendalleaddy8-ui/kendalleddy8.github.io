@@ -120,3 +120,22 @@
 1. If Kelce + Tucker + Douglas ≤ $14,700, play Walker CPT · Mahomes · Downs · Kelce · Tucker · Douglas.
 2. Otherwise, if Douglas + Tucker ≤ $9,700, play Walker CPT · Mahomes · Downs · Chiefs DST · Douglas · Tucker.
 3. Otherwise, keep the original.
+
+## Real salaries from Kendall (7:40 PM ET): Kelce $8,600, Douglas $6,600
+
+Re-run on the props pool with these real salaries.
+
+**Best lineup at both 115 and 130:** CPT Walker · Mahomes · Downs · Rice · Chiefs DST · **Eli Raridon** (salary estimated at $2,200; must be ≤ $2,300).
+
+**Chance of reaching the target:**
+
+| Lineup | 130 | 115 |
+|---|---|---|
+| Best (Raridon) | 3.78% | 8.47% |
+| Doubs + Tucker | 3.44% | 7.90% |
+| Kendall's original (K. Williams) | 3.40% | 7.76% |
+| Kelce + Tucker + E. Johnson builds | 3.1–3.2% | — |
+
+- Kelce at $8,600 and Douglas at $6,600 are now too expensive.
+
+**FINAL:** Kendall's original lineup, with Kyle Williams swapped for Eli Raridon if Raridon is ≤ $2,300.
