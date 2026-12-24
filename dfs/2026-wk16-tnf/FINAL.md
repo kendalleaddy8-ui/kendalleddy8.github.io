@@ -63,3 +63,12 @@ Weights follow MNF lesson 43: blowout ≤ 30%.
 - Lineups M and N scored higher but were over the cap, so they are invalid.
 
 **FINAL:** A.
+
+## Inactives check (6:50 PM ET)
+
+- No official inactive list was reachable yet.
+- Demercado is confirmed as the No. 2 RB (RotoBaller news, 5:31 PM ET).
+- Dell is still questionable (abdomen; limited practice Wednesday), expected to play.
+- No reports of Collins, Stroud, Smith or Bigsby being out.
+
+**If Dell is inactive:** CPT Collins, Stroud, D. Smith, **Hutchinson, Fairbairn** (in place of Bigsby and Dell), Demercado ($48,400). Weighted chance of 120+: 3.44%.
