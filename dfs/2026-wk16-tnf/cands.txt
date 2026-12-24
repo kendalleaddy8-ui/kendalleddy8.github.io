@@ -1,0 +1,11 @@
+A|Nico Collins|C.J. Stroud|DeVonta Smith|Tank Bigsby|Tank Dell|Emari Demercado
+B|Nico Collins|C.J. Stroud|Tank Bigsby|Xavier Hutchinson|Ka'imi Fairbairn|Tank Dell
+C|Nico Collins|C.J. Stroud|DeVonta Smith|Xavier Hutchinson|Ka'imi Fairbairn|Emari Demercado
+D|C.J. Stroud|Nico Collins|Tank Bigsby|Xavier Hutchinson|Ka'imi Fairbairn|Tank Dell
+E|C.J. Stroud|DeVonta Smith|Nico Collins|Xavier Hutchinson|Ka'imi Fairbairn|Emari Demercado
+F|DeVonta Smith|C.J. Stroud|Woody Marks|Xavier Hutchinson|Ka'imi Fairbairn|Tank Dell
+G|Nico Collins|Texans|Zach Ertz|Marvin Harrison Jr.|Xavier Hutchinson|C.J. Stroud
+H|Nico Collins|C.J. Stroud|DeVonta Smith|Xavier Hutchinson|Texans|Emari Demercado
+L|Tank Bigsby|C.J. Stroud|DeVonta Smith|Nico Collins|Tank Dell|Emari Demercado
+M|DeVonta Smith|C.J. Stroud|Nico Collins|Tank Bigsby|Tank Dell|Emari Demercado
+N|Nico Collins|C.J. Stroud|DeVonta Smith|Tank Bigsby|Xavier Hutchinson|Elijah Moore

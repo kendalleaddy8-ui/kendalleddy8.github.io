@@ -1,0 +1,45 @@
+364 unique showdown lineups · target 110.0
+Best P(>=target) by CAPTAIN: DeVonta Smith 8.67% · Tank Bigsby 7.66% · Eagles 7.07% · Dallas Goedert 6.64% · Jake Elliott 6.54% · Tanner McKee 6.38% · C.J. Stroud 6.33% · Dalton Schultz 6.30% · Nico Collins 6.23% · Makai Lemon 6.16% · Xavier Hutchinson 5.98% · Ka'imi Fairbairn 5.76% · Tank Dell 5.42% · Emari Demercado 5.16% · Elijah Moore 5.11% · Eli Stowers 5.00% · Woody Marks 4.65% · Marvin Harrison Jr. 4.41% · Zach Ertz 4.13% · AJ Dillon 4.08% · Texans 2.84%
+
+LINEUP 1: $49,400 · median 66.7 · p99 150.6 · P>=110 8.67%
+   CPT  DeVonta Smith        PHI $15,000
+   FLEX Tanner McKee         PHI $8,800
+   FLEX Tank Bigsby          PHI $7,600
+   FLEX Makai Lemon          PHI $6,600
+   FLEX Xavier Hutchinson    HOU $5,800
+   FLEX Dallas Goedert       PHI $5,600
+
+LINEUP 2: $49,800 · median 64.8 · p99 132.9 · P>=110 4.78%
+   CPT  C.J. Stroud          HOU $15,600
+   FLEX Nico Collins         HOU $9,800
+   FLEX Tank Bigsby          PHI $7,600
+   FLEX Xavier Hutchinson    HOU $5,800
+   FLEX Dallas Goedert       PHI $5,600
+   FLEX Ka'imi Fairbairn     HOU $5,400
+
+LINEUP 3: $49,400 · median 67.5 · p99 139.9 · P>=110 7.07%
+   CPT  Eagles               PHI $6,600
+   FLEX DeVonta Smith        PHI $10,000
+   FLEX Nico Collins         HOU $9,800
+   FLEX Tanner McKee         PHI $8,800
+   FLEX Tank Bigsby          PHI $7,600
+   FLEX Makai Lemon          PHI $6,600
+
+LINEUP 4: $49,400 · median 70.2 · p99 139.5 · P>=110 6.87%
+   CPT  Tank Bigsby          PHI $11,400
+   FLEX C.J. Stroud          HOU $10,400
+   FLEX DeVonta Smith        PHI $10,000
+   FLEX Tanner McKee         PHI $8,800
+   FLEX Dalton Schultz       HOU $4,400
+   FLEX Jake Elliott         PHI $4,400
+
+LINEUP 5: $50,000 · median 64.2 · p99 141.5 · P>=110 5.75%
+   CPT  Nico Collins         HOU $14,700
+   FLEX C.J. Stroud          HOU $10,400
+   FLEX DeVonta Smith        PHI $10,000
+   FLEX Tank Bigsby          PHI $7,600
+   FLEX Tank Dell            HOU $5,200
+   FLEX Emari Demercado      HOU $2,100
+
+Portfolio P(>=1 hits) = 16.55%
+SCORED (yours): $48,300 · median 47.4 · p99 118.2 · P>=110 1.70%

@@ -1,0 +1,45 @@
+364 unique showdown lineups · target 125.0
+Best P(>=target) by CAPTAIN: DeVonta Smith 4.32% · Tank Bigsby 3.31% · Eagles 2.85% · Nico Collins 2.76% · Dallas Goedert 2.58% · Jake Elliott 2.57% · Tanner McKee 2.51% · Dalton Schultz 2.51% · Makai Lemon 2.46% · C.J. Stroud 2.34% · Ka'imi Fairbairn 2.27% · Xavier Hutchinson 2.25% · Tank Dell 2.14% · Elijah Moore 1.93% · Emari Demercado 1.93% · Eli Stowers 1.85% · Marvin Harrison Jr. 1.60% · Woody Marks 1.55% · Zach Ertz 1.47% · AJ Dillon 1.38% · Texans 0.87%
+
+LINEUP 1: $49,000 · median 67.3 · p99 150.0 · P>=125 4.32%
+   CPT  DeVonta Smith        PHI $15,000
+   FLEX Tanner McKee         PHI $8,800
+   FLEX Tank Bigsby          PHI $7,600
+   FLEX Makai Lemon          PHI $6,600
+   FLEX Dallas Goedert       PHI $5,600
+   FLEX Ka'imi Fairbairn     HOU $5,400
+
+LINEUP 2: $48,100 · median 59.2 · p99 136.7 · P>=125 2.04%
+   CPT  Nico Collins         HOU $14,700
+   FLEX C.J. Stroud          HOU $10,400
+   FLEX Tank Bigsby          PHI $7,600
+   FLEX Xavier Hutchinson    HOU $5,800
+   FLEX Tank Dell            HOU $5,200
+   FLEX Dalton Schultz       HOU $4,400
+
+LINEUP 3: $50,000 · median 70.0 · p99 143.7 · P>=125 3.31%
+   CPT  Tank Bigsby          PHI $11,400
+   FLEX DeVonta Smith        PHI $10,000
+   FLEX Nico Collins         HOU $9,800
+   FLEX Tanner McKee         PHI $8,800
+   FLEX Dallas Goedert       PHI $5,600
+   FLEX Eagles               PHI $4,400
+
+LINEUP 4: $49,600 · median 67.1 · p99 134.9 · P>=125 2.10%
+   CPT  C.J. Stroud          HOU $15,600
+   FLEX DeVonta Smith        PHI $10,000
+   FLEX Tank Bigsby          PHI $7,600
+   FLEX Xavier Hutchinson    HOU $5,800
+   FLEX Ka'imi Fairbairn     HOU $5,400
+   FLEX Tank Dell            HOU $5,200
+
+LINEUP 5: $47,800 · median 65.0 · p99 132.3 · P>=125 1.86%
+   CPT  Eagles               PHI $6,600
+   FLEX DeVonta Smith        PHI $10,000
+   FLEX Tanner McKee         PHI $8,800
+   FLEX Woody Marks          HOU $8,200
+   FLEX Tank Bigsby          PHI $7,600
+   FLEX Makai Lemon          PHI $6,600
+
+Portfolio P(>=1 hits) = 8.17%
+SCORED (yours): $48,300 · median 47.4 · p99 118.2 · P>=125 0.61%

@@ -1,0 +1,45 @@
+419 unique showdown lineups · target 125.0
+Best P(>=target) by CAPTAIN: Nico Collins 2.73% · C.J. Stroud 2.35% · Xavier Hutchinson 2.31% · DeVonta Smith 2.23% · Tank Dell 2.12% · Tank Bigsby 2.00% · Ka'imi Fairbairn 1.95% · Dalton Schultz 1.93% · Woody Marks 1.44% · Jake Elliott 1.42% · Makai Lemon 1.40% · Marvin Harrison Jr. 1.32% · Texans 1.29% · Tanner McKee 1.26% · Dallas Goedert 1.12% · Emari Demercado 1.04% · Eli Stowers 0.94% · Elijah Moore 0.92% · AJ Dillon 0.92% · Eagles 0.83% · Zach Ertz 0.75%
+
+LINEUP 1: $49,100 · median 62.8 · p99 143.4 · P>=125 2.73%
+   CPT  Nico Collins         HOU $14,700
+   FLEX C.J. Stroud          HOU $10,400
+   FLEX Tank Bigsby          PHI $7,600
+   FLEX Xavier Hutchinson    HOU $5,800
+   FLEX Ka'imi Fairbairn     HOU $5,400
+   FLEX Tank Dell            HOU $5,200
+
+LINEUP 2: $50,000 · median 64.1 · p99 133.6 · P>=125 1.87%
+   CPT  DeVonta Smith        PHI $15,000
+   FLEX C.J. Stroud          HOU $10,400
+   FLEX Woody Marks          HOU $8,200
+   FLEX Tank Bigsby          PHI $7,600
+   FLEX Dalton Schultz       HOU $4,400
+   FLEX Jake Elliott         PHI $4,400
+
+LINEUP 3: $48,700 · median 62.3 · p99 138.0 · P>=125 2.20%
+   CPT  Xavier Hutchinson    HOU $8,700
+   FLEX C.J. Stroud          HOU $10,400
+   FLEX DeVonta Smith        PHI $10,000
+   FLEX Nico Collins         HOU $9,800
+   FLEX Ka'imi Fairbairn     HOU $5,400
+   FLEX Dalton Schultz       HOU $4,400
+
+LINEUP 4: $49,900 · median 57.8 · p99 126.4 · P>=125 1.07%
+   CPT  Makai Lemon          PHI $9,900
+   FLEX C.J. Stroud          HOU $10,400
+   FLEX DeVonta Smith        PHI $10,000
+   FLEX Tanner McKee         PHI $8,800
+   FLEX Dallas Goedert       PHI $5,600
+   FLEX Tank Dell            HOU $5,200
+
+LINEUP 5: $50,000 · median 62.4 · p99 125.1 · P>=125 1.03%
+   CPT  Texans               HOU $9,600
+   FLEX C.J. Stroud          HOU $10,400
+   FLEX Nico Collins         HOU $9,800
+   FLEX Woody Marks          HOU $8,200
+   FLEX Tank Bigsby          PHI $7,600
+   FLEX Dalton Schultz       HOU $4,400
+
+Portfolio P(>=1 hits) = 5.83%
+SCORED (yours): $48,300 · median 53.3 · p99 129.4 · P>=125 1.29%
