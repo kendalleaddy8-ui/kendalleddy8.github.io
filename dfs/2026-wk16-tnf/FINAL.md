@@ -92,3 +92,14 @@ All 1,470 legal lineups built from verified-salary players were tested: 3 script
 No injury news since 6:50.
 
 **FINAL:** unchanged.
+
+## Dell OUT (8:08 PM ET)
+
+Dillon salary is verified at $4,600.
+
+| Lineup | P120 | Mean |
+|---|---|---|
+| Kendall (Collins CPT, Texans DST, Dillon, MHJ, Hutchinson, Stroud) | 2.21 | 60.2 |
+| Backup (Collins CPT, Stroud, Smith, Hutchinson, Fairbairn, Demercado) | 4.02 | 68.4 |
+
+**Recommended:** the backup.
