@@ -72,3 +72,23 @@ Weights follow MNF lesson 43: blowout ≤ 30%.
 - No reports of Collins, Stroud, Smith or Bigsby being out.
 
 **If Dell is inactive:** CPT Collins, Stroud, D. Smith, **Hutchinson, Fairbairn** (in place of Bigsby and Dell), Demercado ($48,400). Weighted chance of 120+: 3.44%.
+
+## Final re-run (7:03 PM ET)
+
+All 1,470 legal lineups built from verified-salary players were tested: 3 scripts weighted 40/30/30, 3 seeds × 20k sims each.
+
+**Lineup A ranks #1** (P110 5.96 / P120 3.60 / P130 2.11, mean 68.6).
+
+**Stress tests (where A ranks):**
+
+| Stress | A rank |
+|---|---|
+| Bigsby busts (×0.75) | 22nd |
+| Smith ×0.85 | 7th |
+| Stroud ×1.15 | 2nd |
+| Demercado ×0.7 | 7th |
+| Heavy rain | 4th |
+
+No injury news since 6:50.
+
+**FINAL:** unchanged.
