@@ -46,3 +46,27 @@ Love + Nix and the final pair are a statistical tie. The final pair was chosen f
 - **Nix for Allen:** beat the final pair on the first unseen sets in both simulators, which met the change rule set beforehand. A further check on 48 new worlds cut the edge to +13 +/- 10, and it lost badly if Buffalo controls the game (56 v 121, 67 v 167). Rejected on that extra check.
 - **Caleb + Burden for Love:** 12 world sets, 198 worlds, average edge about +3, better in some sets and worse in others. A tie; kept Love for the higher mean.
 - Guts 1+2 averaged 15 and guts 1+3 averaged 24 v 130 for the final pair on the 7 new sets.
+
+## 10:45 AM ET Friday: CHANGED (Mixon news). This replaces the lineups and swap plan above.
+- **News:** PFT reports Seattle plans to start Joe Mixon; ESPN/Rapoport still call E. Wilson the lead back. Props moved: Wilson 68 -> 54 rush yds, Mixon opened at 33. Wilson projection 14.1 -> 11.2.
+- **L1 ($50,000):** Allen, Jacobs, J. Coleman, Bryant, Shakir, JSN, Higbee, FLEX Mumpfield, Packers DST
+- **L2 ($49,400):** Love, Swift, J. Coleman, Golden, Bryant, Savion Williams, Parkinson, FLEX JSN, Broncos DST
+
+| Pair (unseen worlds) | score | any cash | any top-3 /10k |
+|---|---|---|---|
+| New L1 + new L2 | 125 | 52% | 7.6 |
+| New L1 + Love with Wilson kept | 135 | 52% | 8.2 |
+| New L1 + Caleb/Corum/Odunze | 136 | 50% | 8.3 |
+| 2 AM pair | 115 | 54% | 6.9 |
+| Guts 1+3 / 1+2 | 21 / 15 | 34% / 33% | 1.1 / 0.7 |
+
+The top three are within noise (about +/-19). Bryant over Wilson was a judgment: steadier alone (30.5% v 28.0% cash) and no Mixon exposure. Love over Caleb: Odunze's targets are 58% deep and the wind is 15-20 mph.
+Main risk: J. Coleman, Bryant and JSN are in both. Coleman's carries: 24, 15, 18, 13, 10. Script probabilities (`scripts.json`) are my judgment. Per-script grades: `script_grades.csv`.
+
+### Tendencies from play logs (`engine/pbp_parse.py`, `pbp_tendencies.py`; last 4-5 games)
+- Inside the 5: Monangai 5 carries, Swift 1. Cook 5, Allen 5. Corum 8.
+- Runs allowed per carry: SEA 2.12, LAR 2.62, DEN 2.91, BUF 3.27, CHI 3.58, GB 3.84. DEN and SEA: no rushing TDs allowed.
+- Shakir 36 targets, 422 yds (11% deep). Bryant 34-327-4 TD. JSN 28-391. Harvey 18 targets in 3 games.
+
+### Swap plan (all fit)
+Jacobs -> Harvey (L1). Swift -> Jacobs (L2). J. Coleman -> Harvey (both). Bryant -> Waddle (L1), E. Wilson (L2). Higbee -> Parkinson (L1). Parkinson -> Higbee (L2). Mumpfield -> Kupp (L1).

@@ -1,0 +1,197 @@
+{
+ "GB-CHI": [
+  [
+   "Bears lead, run it",
+   0.28,
+   {
+    "Kyle Monangai": 1.25,
+    "D'Andre Swift": 1.1,
+    "Bears": 1.35,
+    "Caleb Williams": 0.95,
+    "Rome Odunze": 0.9,
+    "Jordan Love": 1.05,
+    "Christian Watson": 1.08,
+    "Matthew Golden": 1.08,
+    "Savion Williams": 1.1,
+    "Josh Jacobs": 0.8,
+    "Chris Brooks": 1.25,
+    "Packers": 0.7
+   }
+  ],
+  [
+   "Shootout",
+   0.27,
+   {
+    "Caleb Williams": 1.2,
+    "Jordan Love": 1.2,
+    "Rome Odunze": 1.2,
+    "Luther Burden III": 1.18,
+    "Matthew Golden": 1.2,
+    "Christian Watson": 1.18,
+    "Savion Williams": 1.12,
+    "D'Andre Swift": 1.08,
+    "Colston Loveland": 1.12,
+    "Bears": 0.5,
+    "Packers": 0.5
+   }
+  ],
+  [
+   "Packers lead, Jacobs closes",
+   0.28,
+   {
+    "Josh Jacobs": 1.28,
+    "Packers": 1.45,
+    "Bears": 0.7,
+    "Jordan Love": 0.97,
+    "Kyle Monangai": 0.75,
+    "D'Andre Swift": 0.97,
+    "Luther Burden III": 1.08,
+    "Kalif Raymond": 1.15,
+    "Colston Loveland": 1.08
+   }
+  ],
+  [
+   "Wind slugfest",
+   0.17,
+   {
+    "Caleb Williams": 0.82,
+    "Jordan Love": 0.82,
+    "Rome Odunze": 0.75,
+    "Matthew Golden": 0.8,
+    "Christian Watson": 0.85,
+    "Luther Burden III": 0.95,
+    "Josh Jacobs": 1.12,
+    "D'Andre Swift": 1.08,
+    "Kyle Monangai": 1.15,
+    "Bears": 1.35,
+    "Packers": 1.35
+   }
+  ]
+ ],
+ "BUF-DEN": [
+  [
+   "Bills lead",
+   0.36,
+   {
+    "James Cook III": 1.18,
+    "Josh Allen": 1.02,
+    "Bo Nix": 1.05,
+    "Pat Bryant": 1.08,
+    "Jaylen Waddle": 1.1,
+    "RJ Harvey": 1.14,
+    "Jonah Coleman": 0.8,
+    "Bills": 1.4,
+    "Broncos": 0.6
+   }
+  ],
+  [
+   "Trading scores",
+   0.34,
+   {
+    "Josh Allen": 1.15,
+    "Bo Nix": 1.17,
+    "Khalil Shakir": 1.15,
+    "DJ Moore": 1.12,
+    "Dalton Kincaid": 1.1,
+    "Pat Bryant": 1.15,
+    "Jaylen Waddle": 1.12,
+    "RJ Harvey": 1.05,
+    "Jonah Coleman": 1.05,
+    "Bills": 0.55,
+    "Broncos": 0.55
+   }
+  ],
+  [
+   "Broncos control",
+   0.3,
+   {
+    "Jonah Coleman": 1.27,
+    "Bo Nix": 0.95,
+    "Pat Bryant": 0.95,
+    "Broncos": 1.65,
+    "Josh Allen": 0.9,
+    "James Cook III": 0.78,
+    "Khalil Shakir": 1.08,
+    "Dalton Kincaid": 1.08,
+    "Bills": 0.7,
+    "RJ Harvey": 0.95
+   }
+  ]
+ ],
+ "LAR-SEA": [
+  [
+   "Seahawks grind",
+   0.42,
+   {
+    "Emanuel Wilson": 1.2,
+    "Joe Mixon": 1.2,
+    "Seahawks": 1.4,
+    "Rams": 0.7,
+    "Jaxon Smith-Njigba": 0.97,
+    "Sam Darnold": 0.93,
+    "Blake Corum": 0.8,
+    "Kyren Williams": 1.12,
+    "Konata Mumpfield": 1.1,
+    "Colby Parkinson": 1.1
+   }
+  ],
+  [
+   "Rams run it, Seattle throws",
+   0.34,
+   {
+    "Blake Corum": 1.28,
+    "Rams": 1.35,
+    "Jaxon Smith-Njigba": 1.12,
+    "Sam Darnold": 1.05,
+    "Cooper Kupp": 1.15,
+    "AJ Barner": 1.1,
+    "Emanuel Wilson": 0.75,
+    "Joe Mixon": 0.8,
+    "Seahawks": 0.65,
+    "Colby Parkinson": 0.93,
+    "Konata Mumpfield": 0.93
+   }
+  ],
+  [
+   "Surprise points",
+   0.24,
+   {
+    "Sam Darnold": 1.22,
+    "Matthew Stafford": 1.22,
+    "Jaxon Smith-Njigba": 1.18,
+    "Konata Mumpfield": 1.18,
+    "Colby Parkinson": 1.12,
+    "AJ Barner": 1.15,
+    "Cooper Kupp": 1.12,
+    "Seahawks": 0.5,
+    "Rams": 0.5
+   }
+  ]
+ ],
+ "SEA backfield": [
+  [
+   "Wilson leads, Mixon spells",
+   0.55,
+   {
+    "Emanuel Wilson": 1.05,
+    "Joe Mixon": 0.95
+   }
+  ],
+  [
+   "Mixon barely plays",
+   0.22,
+   {
+    "Emanuel Wilson": 1.28,
+    "Joe Mixon": 0.35
+   }
+  ],
+  [
+   "Mixon takes over",
+   0.23,
+   {
+    "Emanuel Wilson": 0.6,
+    "Joe Mixon": 1.75
+   }
+  ]
+ ]
+}

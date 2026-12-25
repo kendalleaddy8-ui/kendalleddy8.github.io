@@ -570,3 +570,5 @@ DFS GPPs are long shots even with optimal lineups. Week 9's best 3-lineup portfo
       - (c) A P(score) edge measured on our own projections is not proof when the projections of the players in dispute are the disagreement.
 
 - **Second simulator (Wk16 Christmas):** `robust.py build ... --model game` uses `gamesim.py`. Replace a chosen lineup only if the edge survives brand-new worlds in both simulators AND the scenario where its game script fails.
+
+**Lesson 45 (Wk16 Christmas):** re-pull news and props on game morning before calling a lineup final. The 2 AM rerun had Wilson in both lineups; by 10:30 AM Mixon was reported as the starter and Wilson had lost 14 yards off his line.

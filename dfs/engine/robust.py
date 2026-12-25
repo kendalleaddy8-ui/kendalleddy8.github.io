@@ -2,18 +2,27 @@
   python3 robust.py build <week> <out_dir> <worker> [--worlds 5] [--sims 25000] [--field 110000]   # run 4 workers in parallel
   python3 robust.py search <week> <out_dir> <seed> --split 0/1 [--rules 1] [--n 2] [--shared 4] files...      # local search on half the worlds, report on the other half
   python3 robust.py grade <week> <out_dir> files...                                                # all worlds: per-lineup and per-set table"""
-import argparse, glob, itertools, os, sys, time, numpy as np, pandas as pd
+import argparse, glob, json, itertools, os, sys, time, numpy as np, pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sim import simulate; from gamesim import simulate_games; from field_classic import sample_field; from pipeline import estimate_own; from fieldprep import thresholds; from validate import validate, slots_ok
 from collections import Counter
 WT = np.array([120.0, 10.0, 1.0])
+
+def scripts(a, r, pool):                              # one coach-script per game per world (scripts.json); multipliers renormalised to mean 1
+    f = os.path.join(a.week, "scripts.json"); m = pd.Series(1.0, index=pool.Name.values)
+    if not a.scripts or not os.path.exists(f): return m.values
+    for g, L in json.load(open(f)).items():
+        if a.scripts == 2 and g != "SEA backfield": continue
+        p = np.array([x[1] for x in L]); k = r.choice(len(L), p=p / p.sum()); N = {n for x in L for n in x[2]}
+        for n in N & set(m.index): m[n] *= L[k][2].get(n, 1.0) / sum(x[1] * x[2].get(n, 1.0) for x in L) * p.sum()
+    return m.values
 
 def build(a):
     pool = pd.read_pickle(os.path.join(a.week, "cands_run.pkl"))[0].reset_index(drop=True); ov = pd.read_csv(os.path.join(a.week, "overrides.csv"))
     ex = {n: float(o) for n, o in zip(ov.Name, ov.Own) if pd.notna(o)}; w = int(a.arg[0]); r = np.random.default_rng(9000 + w)
     F = sample_field(estimate_own(pool, {n: o * float(np.exp(r.normal(0, .30))) for n, o in ex.items()}), a.field, seed=900 + w); os.makedirs(a.out, exist_ok=True); S, T = [], []
     for j in range(a.worlds):
-        Pn = pool.copy(); Pn["Proj"] = Pn.Proj * np.exp(r.normal(0, a.sigma, len(Pn))); s = (simulate_games(pool, pd.read_csv(os.path.join(a.week, "props.csv")), a.sims, seed=50000 + 100 * w + j, noise=a.sigma) if a.model == "game" else simulate(Pn, a.sims, seed=50000 + 100 * w + j)).astype(np.float32)
+        Pn = pool.copy(); base = Pn.Proj * scripts(a, r, pool); Pn["Proj"] = base; P0 = Pn.copy(); Pn["Proj"] = Pn.Proj * np.exp(r.normal(0, a.sigma, len(Pn))); s = (simulate_games(P0, pd.read_csv(os.path.join(a.week, "props.csv")), a.sims, seed=50000 + 100 * w + j, noise=a.sigma) if a.model == "game" else simulate(Pn, a.sims, seed=50000 + 100 * w + j)).astype(np.float32)
         S.append(s); T.append(thresholds(s, F)); print(w, j, np.median(T[-1], 0).round(1), flush=True)
     np.savez(os.path.join(a.out, f"w{w}.npz"), S=np.stack(S), T=np.stack(T), F=F.astype(np.int16))
 
@@ -82,5 +91,5 @@ def table(a):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(); p.add_argument("cmd"); p.add_argument("week"); p.add_argument("out"); p.add_argument("arg", nargs="*"); p.add_argument("--worlds", type=int, default=5); p.add_argument("--sims", type=int, default=25000)
-    p.add_argument("--field", type=int, default=110000); p.add_argument("--sigma", type=float, default=.12); p.add_argument("--model", default="old"); p.add_argument("--split", type=int, default=0); p.add_argument("--rules", type=int, default=1); p.add_argument("--lim", type=float, default=200)
+    p.add_argument("--field", type=int, default=110000); p.add_argument("--sigma", type=float, default=.12); p.add_argument("--scripts", type=int, default=0); p.add_argument("--model", default="old"); p.add_argument("--split", type=int, default=0); p.add_argument("--rules", type=int, default=1); p.add_argument("--lim", type=float, default=200)
     a = p.parse_args(); {"build": build, "search": search, "grade": table}[a.cmd](a)
