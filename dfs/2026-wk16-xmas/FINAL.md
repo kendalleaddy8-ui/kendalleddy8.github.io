@@ -94,3 +94,15 @@ KA: Love, Harvey, Monangai, Golden, JSN, Watson, Kincaid, Trautman, Rams. KB: Al
 
 Pairs: L1+L2 143, 54%, 8.4 · fixed KB + L2 134, 56%, 7.6 · KB + L2 96, 56%, 5.4 · KA + KB 49, 52%, 2.8.
 Recommended fixed KB + L2 (tied with L1 + L2). Both fixes use 4 Packers (KB counts the DST): breaks the house cap, legal on DraftKings.
+
+## 12:17 PM ET Friday: third lineup (Kendall asked Caleb or Nix)
+**L3 ($50,000):** Caleb Williams, Cook, Harvey, Golden, Odunze, Raymond, Higbee, FLEX Corum, Rams DST. With fixed KB + L2, on 104 unseen worlds:
+
+| Third lineup | trio score | any cash | any top-3 /10k |
+|---|---|---|---|
+| None (pair) | 134 | 56% | 7.6 |
+| **Caleb / Cook / Corum / Harvey** | 186 | 70% | 10.7 |
+| Best Caleb by score (Coleman, Golden, Parkinson in all 3) | 202 | 64% | 11.7 |
+| Best Nix (Coleman, Bryant in all 3; Bears DST) | 210 | 66% | 12.1 |
+
+Upside is a tie within noise. Chosen for least overlap (only Golden in all 3) and to cover Bears-win and Bills-lead scripts.
