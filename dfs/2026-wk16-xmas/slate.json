@@ -1,0 +1,11 @@
+{"n": 2, "tag": "v1", "cands": 1100, "shared": 4, "starts": 20, "min_base": 3.5,
+ "qbs": ["Josh Allen", "Jordan Love", "Caleb Williams", "Bo Nix", "Sam Darnold", "Matthew Stafford"],
+ "locks": ["Josh Allen+Pat Bryant+Emanuel Wilson", "Josh Allen+Jaxon Smith-Njigba+Pat Bryant", "Josh Allen+Khalil Shakir+Pat Bryant", "Josh Allen+Dalton Kincaid+RJ Harvey",
+  "Caleb Williams+Matthew Golden+Christian Watson", "Caleb Williams+James Cook III+Jaxon Smith-Njigba", "Caleb Williams+Luther Burden III+Christian Watson",
+  "Jordan Love+Christian Watson+Matthew Golden+Luther Burden III", "Jordan Love+Christian Watson+D'Andre Swift", "Jordan Love+Savion Williams+Matthew Golden",
+  "Bo Nix+Pat Bryant+James Cook III", "Bo Nix+RJ Harvey+Khalil Shakir", "Bo Nix+Pat Bryant+Jaylen Waddle+DJ Moore",
+  "Sam Darnold+Jaxon Smith-Njigba+Seahawks", "Sam Darnold+Jaxon Smith-Njigba+Colby Parkinson"],
+ "hunch": ["Josh Allen+Pat Bryant+Emanuel Wilson", "Caleb Williams+Matthew Golden+Christian Watson", "Josh Allen+Kyle Monangai"],
+ "stress": [["Josh Allen:1.15", "Bo Nix:1.15", "Pat Bryant:1.1", "Khalil Shakir:1.1"], ["Jordan Love:1.15", "Caleb Williams:1.15", "Christian Watson:1.1", "Matthew Golden:1.1"],
+  ["Josh Allen:0.8", "James Cook III:0.85", "DJ Moore:0.85", "Khalil Shakir:0.85"], ["Emanuel Wilson:0.8", "Joe Mixon:1.25"]],
+ "salaries": "fp_salaries.csv", "forks": []}

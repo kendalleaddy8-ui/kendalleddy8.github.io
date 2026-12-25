@@ -1,0 +1,29 @@
+54 players · 1158 candidates · target 200.0 · P(>=1 hits) 3.88%
+
+LINEUP 1: $50,000 · med 124.6 · p99 218.0 · P>=200 2.60% · own~264%
+   QB  Josh Allen             BUF vs DEN $7,100 proj  24.6 4:30 
+   WR  Matthew Golden         GB  vs CHI $7,000 proj  17.3 1:00 
+   WR  Christian Watson       GB  vs CHI $6,900 proj  17.2 1:00 
+   RB  Josh Jacobs            GB  vs CHI $6,300 proj  14.9 1:00 
+   RB  RJ Harvey              DEN vs BUF $5,200 proj  13.0 4:30 
+   WR  Khalil Shakir          BUF vs DEN $5,200 proj  12.8 4:30 
+   WR  Pat Bryant             DEN vs BUF $5,100 proj  14.0 4:30 
+   TE  Dalton Kincaid         BUF vs DEN $4,400 proj   9.3 4:30 
+   DST Rams                   LAR vs SEA $2,800 proj   6.7 8:15 
+
+LINEUP 2: $49,500 · med 117.6 · p99 210.8 · P>=200 1.75% · own~252%
+   WR  Matthew Golden         GB  vs CHI $7,000 proj  17.3 1:00 
+   WR  Christian Watson       GB  vs CHI $6,900 proj  17.2 1:00 
+   RB  D'Andre Swift          CHI vs GB  $6,500 proj  15.2 1:00 
+   WR  Luther Burden III      CHI vs GB  $6,300 proj  13.3 1:00 
+   QB  Jordan Love            GB  vs CHI $6,100 proj  18.8 1:00 
+   RB  Emanuel Wilson         SEA vs LAR $5,600 proj  14.1 8:15 
+   WR  Pat Bryant             DEN vs BUF $5,100 proj  14.0 4:30 
+   TE  Colby Parkinson        LAR vs SEA $3,500 proj   8.6 8:15 
+   DST Broncos                DEN vs BUF $2,500 proj   4.5 4:30 
+
+Angle table (best P>=target per QB): Josh Allen 2.60% · Jordan Love 1.84% · Bo Nix 1.59% · Caleb Williams 1.47% · Sam Darnold 0.83% · Matthew Stafford 0.72%
+VALIDATOR: PASS
+Questionable in pool (have a pivot): 
+1158 -> 1632 candidates
+f1 121s median top-3/15/150: [192.4 187.  177.2]
