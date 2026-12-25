@@ -39,3 +39,10 @@ Love + Nix and the final pair are a statistical tie. The final pair was chosen f
 | Jacobs (before 1:00) | J. Coleman | – |
 | E. Wilson (8:15) | Kyren Williams | Kyren Williams |
 | Parkinson (8:15) | Higbee | Higbee does not fit; use Klare |
+
+## Rerun, 2 AM ET Friday: NO CHANGE
+- Fresh pull: spreads, totals and injury list unchanged; props moved by less than 1.5 DK points for everyone (Mumpfield -1.4, Higbee +1.3 are changes in which props are posted). Packers CBs Cisse and Hadden OUT.
+- New `engine/gamesim.py` plays each game at stat level (pace, script, catches, yards, TDs), independent of `sim.py`. Its QB/RB/DST spread is a little below realized.
+- **Nix for Allen:** beat the final pair on the first unseen sets in both simulators, which met the change rule set beforehand. A further check on 48 new worlds cut the edge to +13 +/- 10, and it lost badly if Buffalo controls the game (56 v 121, 67 v 167). Rejected on that extra check.
+- **Caleb + Burden for Love:** 12 world sets, 198 worlds, average edge about +3, better in some sets and worse in others. A tie; kept Love for the higher mean.
+- Guts 1+2 averaged 15 and guts 1+3 averaged 24 v 130 for the final pair on the 7 new sets.

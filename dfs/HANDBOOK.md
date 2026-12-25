@@ -568,3 +568,5 @@ DFS GPPs are long shots even with optimal lineups. Week 9's best 3-lineup portfo
       - (a) A named player gets their best legal build graded and shown next to our pick, with the gap stated.
       - (b) With a WR ruled out late, the vacated targets go to the next WR by role and price (Harrison, 8 targets), not to the punt.
       - (c) A P(score) edge measured on our own projections is not proof when the projections of the players in dispute are the disagreement.
+
+- **Second simulator (Wk16 Christmas):** `robust.py build ... --model game` uses `gamesim.py`. Replace a chosen lineup only if the edge survives brand-new worlds in both simulators AND the scenario where its game script fails.
