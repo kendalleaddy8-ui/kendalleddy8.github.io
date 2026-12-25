@@ -69,4 +69,4 @@ Main risk: J. Coleman, Bryant and JSN are in both. Coleman's carries: 24, 15, 18
 - Shakir 36 targets, 422 yds (11% deep). Bryant 34-327-4 TD. JSN 28-391. Harvey 18 targets in 3 games.
 
 ### Swap plan (all fit)
-Jacobs -> Harvey (L1). Swift -> Jacobs (L2). J. Coleman -> Harvey (both). Bryant -> Waddle (L1), E. Wilson (L2). Higbee -> Parkinson (L1). Parkinson -> Higbee (L2). Mumpfield -> Kupp (L1).
+Jacobs -> Harvey (L1). Swift -> Monangai (L2). J. Coleman -> Harvey (both). Bryant -> Waddle (L1), E. Wilson (L2). Higbee -> Parkinson (L1). Parkinson -> Higbee (L2). Mumpfield -> Kupp (L1).
