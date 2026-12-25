@@ -80,3 +80,17 @@ Jacobs -> Harvey (L1). Swift -> Monangai (L2). J. Coleman -> Harvey (both). Brya
 | Guts 1+3 / 1+2 | 30 / 19 | 34% / 33% | 1.7 / 1.1 |
 
 Wilson over Bryant in L2 has scored a little higher on upside in 4 of 5 sets, inside the noise each time. Held Bryant because the Mixon workload is unresolved.
+
+## 12:11 PM ET Friday: Kendall's two pre-lock lineups (104 worlds: h3 + n3 + z5)
+KA: Love, Harvey, Monangai, Golden, JSN, Watson, Kincaid, Trautman, Rams. KB: Allen, J. Coleman, Jacobs, Golden, Shakir, Watson, Engram, Bryant, Seahawks.
+
+| Lineup | score | cash | top-3 /10k |
+|---|---|---|---|
+| KB as built | 32 | 37% | 1.8 |
+| KB, Seahawks -> Packers + Engram -> Parkinson ($50,000) | 71 | 39% | 4.1 |
+| KA as built | 17 | 25% | 1.0 |
+| KA, Kincaid -> Parkinson + Trautman -> Savion ($50,000) | 29 | 32% | 2.1 |
+| L1 / L2 | 80 / 63 | 34% / 33% | 4.9 / 3.5 |
+
+Pairs: L1+L2 143, 54%, 8.4 · fixed KB + L2 134, 56%, 7.6 · KB + L2 96, 56%, 5.4 · KA + KB 49, 52%, 2.8.
+Recommended fixed KB + L2 (tied with L1 + L2). Both fixes use 4 Packers (KB counts the DST): breaks the house cap, legal on DraftKings.
