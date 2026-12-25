@@ -70,3 +70,13 @@ Main risk: J. Coleman, Bryant and JSN are in both. Coleman's carries: 24, 15, 18
 
 ### Swap plan (all fit)
 Jacobs -> Harvey (L1). Swift -> Monangai (L2). J. Coleman -> Harvey (both). Bryant -> Waddle (L1), E. Wilson (L2). Higbee -> Parkinson (L1). Parkinson -> Higbee (L2). Mumpfield -> Kupp (L1).
+
+## 11:40 AM ET Friday: re-grade on 36 new worlds with fresh props. NO CHANGE.
+| Pair | score | any cash | any top-3 /10k |
+|---|---|---|---|
+| **Final L1 + L2** | 177 | 57% | 9.9 |
+| Final L1 + Love with Wilson for Bryant | 194 | 56% | 11.3 |
+| 2 AM pair | 153 | 56% | 8.6 |
+| Guts 1+3 / 1+2 | 30 / 19 | 34% / 33% | 1.7 / 1.1 |
+
+Wilson over Bryant in L2 has scored a little higher on upside in 4 of 5 sets, inside the noise each time. Held Bryant because the Mixon workload is unresolved.
