@@ -1,0 +1,50 @@
+[v1] 54 players · 1632 candidates · places [3, 15, 150] weights [np.float64(40.0), np.float64(10.0), np.float64(1.0)] · dup-aware
+start 0: A 88.4 · B 64.9 · C 52.6 · mean(B,C) 58.7
+start 1: A 62.9 · B 26.7 · C 62.7 · mean(B,C) 44.7
+start 2: A 68.2 · B 76.1 · C 61.8 · mean(B,C) 68.9
+start 3: A 75.3 · B 79.2 · C 51.8 · mean(B,C) 65.5
+start 4: A 83.9 · B 87.2 · C 36.5 · mean(B,C) 61.8
+start 5: A 61.8 · B 71.6 · C 61.1 · mean(B,C) 66.3
+start 6: A 72.4 · B 82.8 · C 56.8 · mean(B,C) 69.8
+start 7: A 96.8 · B 92.7 · C 52.2 · mean(B,C) 72.4
+start 8: A 50.4 · B 55.4 · C 41.9 · mean(B,C) 48.7
+start 9: A 48.0 · B 35.3 · C 64.1 · mean(B,C) 49.7
+start 10: A 56.3 · B 51.5 · C 24.5 · mean(B,C) 38.0
+start 11: A 74.8 · B 63.0 · C 46.9 · mean(B,C) 54.9
+start 12: A 59.5 · B 43.4 · C 45.3 · mean(B,C) 44.3
+start 13: A 67.1 · B 65.1 · C 62.1 · mean(B,C) 63.6
+start 14: A 49.3 · B 39.5 · C 62.0 · mean(B,C) 50.8
+start 15: A 57.2 · B 44.7 · C 33.1 · mean(B,C) 38.9
+start 16: A 61.4 · B 33.7 · C 67.0 · mean(B,C) 50.3
+start 17: A 50.0 · B 61.9 · C 51.9 · mean(B,C) 56.9
+start 18: A 65.7 · B 37.4 · C 36.3 · mean(B,C) 36.9
+start 19: A 55.7 · B 54.3 · C 44.0 · mean(B,C) 49.1
+
+PICK (best mean B,C): A 96.8 B 92.7 C 52.2
+TEST Josh Allen+Pat Bryant+Emanuel Wilson: A 96.8 B 92.7 C 52.2 · mean(B,C) 72.4 vs pick 72.4
+TEST Caleb Williams+Matthew Golden+Christian Watson: A 78.4 B 59.0 C 53.2 · mean(B,C) 56.1 vs pick 72.4
+TEST Josh Allen+Kyle Monangai: A 81.0 B 56.5 C 35.6 · mean(B,C) 46.1 vs pick 72.4
+
+L1 $50,000 proj 122.8 own 250% · top-3 3.80/10k · top-15 1.19/1k · top-150 0.52% · field dups [0, 0, 0]
+   QB   Jordan Love            GB $6,100  18.8 own 23.0% 1:00
+   RB   D'Andre Swift          CHI $6,500  15.2 own 33.0% 1:00
+   RB   RJ Harvey              DEN $5,200  13.0 own 26.0% 4:30
+   WR   Matthew Golden         GB $7,000  17.3 own 32.0% 1:00
+   WR   Jaxon Smith-Njigba     SEA $9,000  21.5 own 50.0% 8:15
+   WR   Konata Mumpfield       LAR $4,600   9.8 own 17.0% 8:15
+   TE   Colby Parkinson        LAR $3,500   8.6 own 26.0% 8:15
+   FLEX Emanuel Wilson         SEA $5,600  14.1 own 34.0% 8:15
+   DST  Broncos                DEN $2,500   4.5 own  9.0% 4:30
+
+L2 $50,000 proj 126.7 own 251% · top-3 1.60/10k · top-15 0.84/1k · top-150 0.51% · field dups [0, 0, 0]
+   QB   Josh Allen             BUF $7,100  24.6 own 32.0% 4:30
+   RB   Josh Jacobs            GB $6,300  14.9 own 34.0% 1:00
+   RB   RJ Harvey              DEN $5,200  13.0 own 26.0% 4:30
+   WR   Pat Bryant             DEN $5,100  14.0 own 33.0% 4:30
+   WR   Khalil Shakir          BUF $5,200  12.8 own 25.0% 4:30
+   WR   Jaxon Smith-Njigba     SEA $9,000  21.5 own 50.0% 8:15
+   TE   Tyler Higbee           LAR $3,800   7.0 own  7.0% 8:15
+   FLEX Emanuel Wilson         SEA $5,600  14.1 own 34.0% 8:15
+   DST  Packers                GB $2,700   4.8 own 10.0% 1:00
+exposure: Jaxon Smith-Njigba 2/2, Emanuel Wilson 2/2, RJ Harvey 2/2
+VALIDATOR: PASS

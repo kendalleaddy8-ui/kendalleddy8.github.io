@@ -560,3 +560,11 @@ DFS GPPs are long shots even with optimal lineups. Week 9's best 3-lineup portfo
       - (b) Never put more than 35% weight on a blowout for a backup-QB underdog. NFL underdogs of 10+ cover about 50%, and big favorites with a banged-up QB are fragile.
       - (c) In showdowns, the underdog's TE / checkdown RB gets the backup-QB volume (DeVito → Stevenson, Henry, Raridon). At least one build should carry 2 underdog pass-catchers.
       - (d) Stop answering one-player swaps after lock minus 30 minutes, give one lineup, and hold it.
+44. (Wk16 TNF, HOU 17 - PHI 13) **When Kendall names a player, grade a build with that player; don't argue them off it.**
+    - **Actuals:** Harrison Jr. 18.6 (proj 8.2, top score of the game), Stroud 14.1, Bigsby 13.7, Marks 9.9, Texans DST 9.0, Dillon 7.8, Smith 7.4, Demercado 7.2, Collins 4.3 (our captain, proj 12.6).
+    - **Scored:** Kendall's Dillon + Harrison build 59.4; our recommended backup 44.6; the last lineup Kendall posted 42.7.
+    - **Kendall's reads:** Harrison going off: right. Smith busting with McKee: right. Demercado doing nothing: wrong (14 carries).
+    - **Rules:**
+      - (a) A named player gets their best legal build graded and shown next to our pick, with the gap stated.
+      - (b) With a WR ruled out late, the vacated targets go to the next WR by role and price (Harrison, 8 targets), not to the punt.
+      - (c) A P(score) edge measured on our own projections is not proof when the projections of the players in dispute are the disagreement.

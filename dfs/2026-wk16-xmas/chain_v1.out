@@ -2,3 +2,29 @@
   $ /usr/local/bin/python3 -u run_week.py /home/user/kendalleddy8.github.io/dfs/2026-wk16-xmas --n 2 --target 200 --cands 1100 --shared 4 --qbs Josh Allen,Jordan Lo
   $ /usr/local/bin/python3 -u hunch_cands.py /home/user/kendalleddy8.github.io/dfs/2026-wk16-xmas --lock Josh Allen+Pat Bryant+Emanuel Wilson --lock Josh Allen+Jaxo
   $ /usr/local/bin/python3 -u fieldprep.py /home/user/kendalleddy8.github.io/dfs/2026-wk16-xmas /tmp/claude-0/s/635137505604/scratchpad/xmas/sim/2026-wk16-xmas_v1.n
+  $ /usr/local/bin/python3 -u portfolio.py /home/user/kendalleddy8.github.io/dfs/2026-wk16-xmas /tmp/claude-0/s/635137505604/scratchpad/xmas/sim/2026-wk16-xmas_v1.n
+  $ /usr/local/bin/python3 -u regrade.py /home/user/kendalleddy8.github.io/dfs/2026-wk16-xmas /tmp/claude-0/s/635137505604/scratchpad/xmas/sim/2026-wk16-xmas_v1.npz
+  $ /usr/local/bin/python3 -u stress.py /home/user/kendalleddy8.github.io/dfs/2026-wk16-xmas /tmp/claude-0/s/635137505604/scratchpad/xmas/sim/2026-wk16-xmas_v1.npz 
+  $ /usr/local/bin/python3 -u stress.py /home/user/kendalleddy8.github.io/dfs/2026-wk16-xmas /tmp/claude-0/s/635137505604/scratchpad/xmas/sim/2026-wk16-xmas_v1.npz 
+  $ /usr/local/bin/python3 -u stress.py /home/user/kendalleddy8.github.io/dfs/2026-wk16-xmas /tmp/claude-0/s/635137505604/scratchpad/xmas/sim/2026-wk16-xmas_v1.npz 
+  $ /usr/local/bin/python3 -u stress.py /home/user/kendalleddy8.github.io/dfs/2026-wk16-xmas /tmp/claude-0/s/635137505604/scratchpad/xmas/sim/2026-wk16-xmas_v1.npz 
+  FINAL = PICK (6-world mean 78.0, worst 45.9)
+  $ /usr/local/bin/python3 -u selfeval.py /home/user/kendalleddy8.github.io/dfs/2026-wk16-xmas /tmp/claude-0/s/635137505604/scratchpad/xmas/sim/2026-wk16-xmas_v1.np
+# Self-evaluation — lineups_FINAL.csv
+
+| Check | Result |
+|---|---|
+| validator | PASS |
+| salary_match | PASS |
+| injury_flags | none |
+| QBs | Josh Allen / Jordan Love |
+| DSTs | Packers / Broncos |
+| exposure 2+ | {'RJ Harvey': 2, 'Jaxon Smith-Njigba': 2, 'Emanuel Wilson': 2} |
+| P(>=1 cashes) | 49.3% (cash line 133.3) |
+
+| L | $ | proj | top-3/10k | top-15/1k | top-150 % | cash % | dups |
+|---|---|---|---|---|---|---|---|
+| 1 | 50,000 | 126.7 | 1.6 | 0.84 | 0.51 | 33.3 | [0, 0, 0] |
+| 2 | 50,000 | 122.8 | 3.8 | 1.19 | 0.52 | 27.5 | [0, 0, 0] |
+
+**Warnings:** L2: Broncos DST faces BUF implied 27.8 (cheap-salary punt?)

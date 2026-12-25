@@ -103,3 +103,12 @@ Dillon salary is verified at $4,600.
 | Backup (Collins CPT, Stroud, Smith, Hutchinson, Fairbairn, Demercado) | 4.02 | 68.4 |
 
 **Recommended:** the backup.
+
+## Post-game (HOU 17 - PHI 13)
+| Lineup | Actual |
+|---|---|
+| Kendall's Dillon + Harrison build | 59.4 |
+| Our recommended backup | 44.6 |
+| Kendall's last posted lineup | 42.7 |
+
+Harrison Jr. led the game with 18.6. Collins at captain (4.3 raw) sank every build that used him there. See HANDBOOK lesson 44.

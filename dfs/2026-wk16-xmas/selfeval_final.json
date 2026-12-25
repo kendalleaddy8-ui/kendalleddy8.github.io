@@ -1,0 +1,87 @@
+{
+ "lineups": 2,
+ "checks": {
+  "validator": "PASS",
+  "salary_match": "PASS",
+  "injury_flags": "none"
+ },
+ "warnings": [
+  "same cheap punt in 2+ lineups (lesson 21 says vary them): ['Colby Parkinson']",
+  "L2: Broncos DST faces BUF implied 27.8 (cheap-salary punt?)"
+ ],
+ "exposure": {
+  "Jaxon Smith-Njigba": 2,
+  "Colby Parkinson": 2,
+  "Emanuel Wilson": 2
+ },
+ "qbs": [
+  "Josh Allen",
+  "Jordan Love"
+ ],
+ "dsts": [
+  "Packers",
+  "Broncos"
+ ],
+ "cash": {
+  "per_lineup_pct": [
+   35.7,
+   28.8
+  ],
+  "any_pct": 53.4,
+  "cash_line": 133.3,
+  "note": "synthetic field is softer than a real one: discount ~5-15 points"
+ },
+ "per_lineup": [
+  {
+   "lineup": 1,
+   "salary": 49700,
+   "proj": 128.3,
+   "own_sum": 270.0,
+   "top3_per10k": 1.6,
+   "top15_per1k": 0.73,
+   "top150_pct": 0.59,
+   "field_dups": [
+    0,
+    1,
+    2
+   ],
+   "swappable_after_first_window": [
+    "Josh Allen",
+    "RJ Harvey",
+    "Pat Bryant",
+    "Khalil Shakir",
+    "Jaxon Smith-Njigba",
+    "Colby Parkinson",
+    "Emanuel Wilson"
+   ],
+   "cash_pct": 35.7
+  },
+  {
+   "lineup": 2,
+   "salary": 49900,
+   "proj": 123.3,
+   "own_sum": 247.0,
+   "top3_per10k": 2.07,
+   "top15_per1k": 0.81,
+   "top150_pct": 0.44,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Jonah Coleman",
+    "Jaxon Smith-Njigba",
+    "Colby Parkinson",
+    "Emanuel Wilson",
+    "Broncos"
+   ],
+   "cash_pct": 28.8
+  }
+ ],
+ "portfolio_grade": {
+  "A": 70.0,
+  "B": 68.9,
+  "C": 35.1
+ }
+}

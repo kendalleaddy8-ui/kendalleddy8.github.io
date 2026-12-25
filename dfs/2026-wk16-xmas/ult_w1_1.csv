@@ -1,0 +1,19 @@
+Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,PROE,Pace,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Slot,Lineup
+Bo Nix,,DEN,BUF,QB,17.7,5600,3.0,52.5,,4:30,,,,,,,17.7,25.66,24.75,14.0,QB,1
+James Cook III,,BUF,DEN,RB,18.1,7700,-3.0,52.5,,4:30,,,,,,,18.1,27.15,27.75,42.0,RB,1
+Emanuel Wilson,,SEA,LAR,RB,14.1,5600,-3.5,38.5,,8:15,,,,,,,14.09,21.13,21.0,34.0,RB,1
+Matthew Golden,,GB,CHI,WR,17.3,7000,3.0,47.5,,1:00,,,,,,,17.3,29.41,22.25,32.0,WR,1
+Pat Bryant,,DEN,BUF,WR,14.0,5100,3.0,52.5,,4:30,,,,,,,14.0,23.1,24.75,33.0,WR,1
+Konata Mumpfield,,LAR,SEA,WR,9.8,4600,3.5,38.5,,8:15,,,,,,,9.8,16.17,17.5,17.0,WR,1
+Tyler Higbee,,LAR,SEA,TE,7.5,3800,3.5,38.5,,8:15,,,,,,,7.03,11.26,17.5,7.0,TE,1
+Blake Corum,,LAR,SEA,RB,15.1,7200,3.5,38.5,,8:15,,,,,,,15.1,22.65,17.5,27.0,FLEX,1
+Packers,,GB,CHI,DST,4.8,2700,3.0,47.5,,1:00,,,,,,,4.8,9.6,22.25,10.0,DST,1
+Jordan Love,,GB,CHI,QB,18.8,6100,3.0,47.5,,1:00,,,,,,,18.8,27.26,22.25,23.0,QB,2
+D'Andre Swift,,CHI,GB,RB,15.2,6500,-3.0,47.5,,1:00,,,,,,,15.2,22.8,25.25,33.0,RB,2
+RJ Harvey,,DEN,BUF,RB,13.0,5200,3.0,52.5,,4:30,,,,,,,13.0,19.5,24.75,26.0,RB,2
+Matthew Golden,,GB,CHI,WR,17.3,7000,3.0,47.5,,1:00,,,,,,,17.3,29.41,22.25,32.0,WR,2
+Jaxon Smith-Njigba,,SEA,LAR,WR,21.5,9000,-3.5,38.5,,8:15,,,,,,,21.5,36.55,21.0,50.0,WR,2
+Konata Mumpfield,,LAR,SEA,WR,9.8,4600,3.5,38.5,,8:15,,,,,,,9.8,16.17,17.5,17.0,WR,2
+Colby Parkinson,,LAR,SEA,TE,9.2,3500,3.5,38.5,,8:15,,,,,,,8.63,13.81,17.5,26.0,TE,2
+Emanuel Wilson,,SEA,LAR,RB,14.1,5600,-3.5,38.5,,8:15,,,,,,,14.09,21.13,21.0,34.0,FLEX,2
+Broncos,,DEN,BUF,DST,4.5,2500,3.0,52.5,,4:30,,,,,,,4.5,9.0,24.75,9.0,DST,2

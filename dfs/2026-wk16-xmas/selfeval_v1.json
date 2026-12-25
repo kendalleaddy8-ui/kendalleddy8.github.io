@@ -1,0 +1,119 @@
+{
+ "lineups": 2,
+ "checks": {
+  "validator": "PASS",
+  "salary_match": "PASS",
+  "injury_flags": "none"
+ },
+ "warnings": [
+  "L2: Broncos DST faces BUF implied 27.8 (cheap-salary punt?)"
+ ],
+ "exposure": {
+  "RJ Harvey": 2,
+  "Jaxon Smith-Njigba": 2,
+  "Emanuel Wilson": 2
+ },
+ "qbs": [
+  "Josh Allen",
+  "Jordan Love"
+ ],
+ "dsts": [
+  "Packers",
+  "Broncos"
+ ],
+ "cash": {
+  "per_lineup_pct": [
+   33.3,
+   27.5
+  ],
+  "any_pct": 49.3,
+  "cash_line": 133.3,
+  "note": "synthetic field is softer than a real one: discount ~5-15 points"
+ },
+ "per_lineup": [
+  {
+   "lineup": 1,
+   "salary": 50000,
+   "proj": 126.7,
+   "own_sum": 251.0,
+   "top3_per10k": 1.6,
+   "top15_per1k": 0.84,
+   "top150_pct": 0.51,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "Josh Allen",
+    "RJ Harvey",
+    "Pat Bryant",
+    "Khalil Shakir",
+    "Jaxon Smith-Njigba",
+    "Tyler Higbee",
+    "Emanuel Wilson"
+   ],
+   "cash_pct": 33.3
+  },
+  {
+   "lineup": 2,
+   "salary": 50000,
+   "proj": 122.8,
+   "own_sum": 250.0,
+   "top3_per10k": 3.8,
+   "top15_per1k": 1.19,
+   "top150_pct": 0.52,
+   "field_dups": [
+    0,
+    0,
+    0
+   ],
+   "swappable_after_first_window": [
+    "RJ Harvey",
+    "Jaxon Smith-Njigba",
+    "Konata Mumpfield",
+    "Colby Parkinson",
+    "Emanuel Wilson",
+    "Broncos"
+   ],
+   "cash_pct": 27.5
+  }
+ ],
+ "portfolio_grade": {
+  "A": 96.8,
+  "B": 92.7,
+  "C": 52.2
+ },
+ "regrade": [
+  [
+   "PICK",
+   78.0,
+   45.9
+  ],
+  [
+   "TEST Josh Allen+Pat Bryant+Emanuel Wilson",
+   78.0,
+   45.9
+  ],
+  [
+   "TEST Caleb Williams+Matthew Golden+Christian Watson",
+   64.4,
+   33.1
+  ],
+  [
+   "finalist4",
+   61.0,
+   29.6
+  ],
+  [
+   "TEST Josh Allen+Kyle Monangai",
+   56.8,
+   12.5
+  ],
+  [
+   "finalist1",
+   52.1,
+   31.0
+  ]
+ ]
+}
