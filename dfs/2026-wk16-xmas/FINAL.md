@@ -106,3 +106,15 @@ Recommended fixed KB + L2 (tied with L1 + L2). Both fixes use 4 Packers (KB coun
 | Best Nix (Coleman, Bryant in all 3; Bears DST) | 210 | 66% | 12.1 |
 
 Upside is a tie within noise. Chosen for least overlap (only Golden in all 3) and to cover Bears-win and Bills-lead scripts.
+
+## 12:45 PM ET: Kendall's three graded against a rebuilt trio (104 unseen worlds)
+| Set | Score | Any cash | Top-3 per 10k |
+|---|---|---|---|
+| Kendall's three as posted | 61 | 58% | 3.2 |
+| Recommended trio | 186 | 69% | 10.7 |
+
+- Recommended Allen: Allen, J. Coleman, Jacobs, Golden, Shakir, Watson, Parkinson, FLEX Bryant, Packers ($50,000).
+- Recommended Caleb: Caleb, Cook, Harvey, Golden, Raymond, Odunze, Higbee, FLEX Corum, Rams ($50,000).
+- Recommended Love: Love, Swift, J. Coleman, Golden, Bryant, S. Williams, Parkinson, FLEX JSN, Broncos ($49,400).
+- 12:50 PM: Kendall faded the Packers DST. Allen alternative: Engram for Knox, Swift for Jacobs, Seahawks DST kept (37% cash, 2.1 top-3 per 10k).
+- Which lineups Kendall entered is unknown.
