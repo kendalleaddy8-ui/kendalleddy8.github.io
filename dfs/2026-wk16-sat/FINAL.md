@@ -22,3 +22,8 @@ Lessons
   against a 62% target, which flattered him in our lineups. `field_classic.py` now tunes weights until the field matches (DFS_RAKE=0 turns it off).
 - Ownership numbers and coach-script odds are our estimates.
 - If Chase Brown is out: Perine ($5,500) replaces him, and lineup 1 is re-run with the $1,000 saved.
+
+## 11:20 PM ET Friday: stress test, stars more owned (Chase and Taylor 74, Jefferson 68, Vikings DST 34). NO CHANGE tonight.
+- Lineup 1: 5.8 top-3 per 10k, 34% cash, but about 27 copies in the simulated field, so score falls to 5. Lineup 2: 2.2, 23%, score 14. Gut: 1.4, 18%, score 22.
+- Average score over the four unseen sets (B, C, E, G): Richardson/Taylor/Jones/Chase/Higgins/Diggs/A. Williams/Warren/Colts 94, lineup 2 72, lineup 1 67. Inside the noise.
+- That Jones build is the first alternative to re-test at the inactives check. It has no Chase Brown exposure.

@@ -580,3 +580,17 @@ DFS GPPs are long shots even with optimal lineups. Week 9's best 3-lineup portfo
 - We flagged Golden + Watson being in all three lineups, but never flagged the missing Smith-Njigba.
 - We suggested Engram (4.6 projection) as a last-minute punt tight end: 0 points on 4 targets.
 - We kept Jacobs in the first two grades, then switched to Swift 8 minutes before lock (22.0 against 5.6).
+
+**Lesson 48 (Wk16 Christmas night, Kendall cashed $40 on their own CPT Smith-Njigba build):** our showdown ownership guesses were too flat on the star and too high on the favorite's defense.
+
+| Player | DraftKings showed | Our guess |
+|---|---|---|
+| Smith-Njigba | 86% | 74% |
+| Corum | 59% | 50% |
+| E. Wilson | 46% | 42% |
+| Parkinson | 41% | 55% |
+| Seahawks DST | 27% | 48% |
+| Rams DST | 21% | 26% |
+
+- Assumes DraftKings' % is total (captain + flex). Always run a "stars more popular, favorite DST less popular" ownership set.
+- The top projected star at captain can be the right cash build even when it is duplicated.
