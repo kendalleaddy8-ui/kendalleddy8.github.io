@@ -71,3 +71,4 @@ Pairs: KA + KB 69, 43%, 5.3 · lineups 1 + 2 138, 55%, 19.4. No swap set improve
 
 - Main risk: no Jefferson in either lineup (about 67% owned), and Taylor, Chase, Higgins, Warren are in both.
 - If Brown is OUT: lineup 1 swaps Brown -> Perine and Treadwell -> A. Williams ($49,900). Lineup 2 has no Brown.
+- Validator: lineup 2 breaks the house bring-back rule (no Commander with Cousins). Legal on DraftKings; accepted because it graded best without one.
