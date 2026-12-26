@@ -117,3 +117,19 @@ Perine must be active: he had a hip listing. If Perine is OUT, go back to the Br
 - Rejected higher score pairs (Burrow + Brown + Perine) because they need Brown active; score differences were within noise.
 - Risks: Taylor and Warren in all three; Perine in 1 and 3 (hip listing). If Perine is OUT, rebuild 1 and 3.
 - Injury update 10:15 AM MST: Perine practiced in full Thursday and carries no game status on the Bengals' report. C. Brown questionable, "real doubt" per Rapoport; Milton elevated. The three-lineup set does best with Brown limited or out (70 / 72% any cash).
+
+## 3:04 PM ET Sat Dec 26: rerun after "Chase Brown expected to play" (Rapoport). Lineup 3 changed.
+- Lines: CIN -9.5, total 53.5 (was 54.5); MIN -7, total 41.5 (was 42.5). Perine still 40.8 rushing yards in props.
+- Weights now Brown normal .78, limited .22. 84 judging worlds: first set (36), then brand-new sets per simulator (24 old, 24 game).
+- **Lineup 3 is now** Richardson; Taylor, Croskey-Merritt; Chase, Higgins, Diggs; Hockenson; FLEX Warren; Commanders ($49,700). No Bengals back in it.
+
+| Set (pooled) | score | top-3 /10k | any cash |
+|---|---|---|---|
+| 1 + 2 + new 3 | 299 | 25.8 | 63% |
+| 1 + 2 + old Burrow 3 | 245 | 21.7 | 65% |
+| 1 + 2 + Brown/Treadwell build | 240 | 27.3 | 66% (about 5-20 copies) |
+| 1 + 2 | 187 | 16.2 | 53% |
+| 2 + new 3 | 253 | 20.2 | 50% |
+
+- New 3 beat old 3 on score and top-3 in all three sets. Two Burrow/Chase/Higgins builds led the first set and failed on new worlds, so rejected.
+- Notes: shares 6 with lineup 1 and repeats Richardson (house rules, legal on DraftKings).
