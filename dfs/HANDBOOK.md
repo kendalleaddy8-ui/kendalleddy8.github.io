@@ -572,3 +572,11 @@ DFS GPPs are long shots even with optimal lineups. Week 9's best 3-lineup portfo
 - **Second simulator (Wk16 Christmas):** `robust.py build ... --model game` uses `gamesim.py`. Replace a chosen lineup only if the edge survives brand-new worlds in both simulators AND the scenario where its game script fails.
 
 **Lesson 45 (Wk16 Christmas):** re-pull news and props on game morning before calling a lineup final. The 2 AM rerun had Wilson in both lineups; by 10:30 AM Mixon was reported as the starter and Wilson had lost 14 yards off his line.
+
+**Lesson 46 (Wk16 Saturday):** check the simulated field's ownership against targets on every slate (`DFS_RAKE`). The old sampler had Jefferson at 35% against a 62% target.
+
+**Lesson 47 (Wk16 Christmas result, one slate):** when grading Kendall's lineup, say first which top projected player it leaves out.
+- Kendall's Allen lineup scored 131.9 (50,214th, $0). It had no Smith-Njigba (30.2); Golden + Watson cost $13,900 and scored 26.6.
+- We flagged Golden + Watson being in all three lineups, but never flagged the missing Smith-Njigba.
+- We suggested Engram (4.6 projection) as a last-minute punt tight end: 0 points on 4 targets.
+- We kept Jacobs in the first two grades, then switched to Swift 8 minutes before lock (22.0 against 5.6).
