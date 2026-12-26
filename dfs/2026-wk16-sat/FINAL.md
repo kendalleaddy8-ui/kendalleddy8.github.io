@@ -116,3 +116,4 @@ Perine must be active: he had a hip listing. If Perine is OUT, go back to the Br
 - Guts: GA = Richardson, Ekeler, Taylor, Chase, Higgins, Jefferson, Endries, Gesicki, Vikings (22 / 18 / 13% cash). K3 as built 36 / 41 / 38%, about 20 / 14 / 190 est. copies.
 - Rejected higher score pairs (Burrow + Brown + Perine) because they need Brown active; score differences were within noise.
 - Risks: Taylor and Warren in all three; Perine in 1 and 3 (hip listing). If Perine is OUT, rebuild 1 and 3.
+- Injury update 10:15 AM MST: Perine practiced in full Thursday and carries no game status on the Bengals' report. C. Brown questionable, "real doubt" per Rapoport; Milton elevated. The three-lineup set does best with Brown limited or out (70 / 72% any cash).
