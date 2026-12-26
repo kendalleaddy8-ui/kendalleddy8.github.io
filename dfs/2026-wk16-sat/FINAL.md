@@ -54,3 +54,20 @@ Pairs: KA + KB 69, 43%, 5.3 · lineups 1 + 2 138, 55%, 19.4. No swap set improve
 
 - **Challenger for lineup 2:** Jefferson -> Chase and Diggs -> Addison. Pair 20.3, 53%. Won four of the first five sets; on the confirmation set it lost in one of the two simulators, so by the rule set beforehand it was not adopted. It would also leave Jefferson out of both lineups.
 - **If Brown is OUT (tested, 20 unseen worlds):** lineup 1 becomes Perine for Brown AND Antonio Williams for Treadwell, $49,900: 14.3 top-3 per 10k, 38% cash. Lineup 2 unchanged.
+
+## 10:24 AM ET Sat Dec 26: CHANGED, lineup 2 only. This is the current final.
+1. $50,000 (same): Richardson; Taylor, C. Brown; Chase, Higgins, Treadwell; Warren; FLEX Croskey-Merritt; Commanders
+2. $50,000 (Jefferson -> Chase, Diggs -> Addison): Cousins; Taylor, A. Jones; Chase, Higgins, Addison; Hockenson; FLEX Warren; Colts
+
+- **New information:** CIN -9.5 / 54.5 (was -8.5 / 53.5); props up for Chase, Taylor, Jefferson, Addison; FTN (search summary) has Jefferson, Chase and Taylor above 65% owned and Burrow near 60%. Other ownership is still our estimate.
+- New search, graded on two new unseen sets (48 worlds). Old lineup 2 v new: 41 v 172 score, 4.8 v 13.4 top-3 per 10k, 27% v 30% cash; new one ahead in both simulators and both ownership mixes, and in 7 of 8 test sets overall.
+
+| Pair | score | top-3 /10k | any cash |
+|---|---|---|---|
+| **Lineup 1 + new 2** | 224 | 23.0 | 54% |
+| Lineup 1 + old 2 | 92 | 14.3 | 55% |
+| Kendall's Richardson as built + new 2 | 227 | 17.5 | 48% |
+| Kendall's Burrow + Richardson | 109 | 8.8 | 50% |
+
+- Main risk: no Jefferson in either lineup (about 67% owned), and Taylor, Chase, Higgins, Warren are in both.
+- If Brown is OUT: lineup 1 swaps Brown -> Perine and Treadwell -> A. Williams ($49,900). Lineup 2 has no Brown.
