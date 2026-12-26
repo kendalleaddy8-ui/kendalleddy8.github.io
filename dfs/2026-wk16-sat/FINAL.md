@@ -84,3 +84,20 @@ Lines unchanged (CIN -9.5 / 54.5, MIN -7 / 42.5). Props: Brown -0.26, Jefferson 
 - Rule: Brown active with no workload worry -> keep. Out, or reported on a snap limit -> Perine + Williams. If Kendall cannot check between 1:00 and 2:30 PM MST -> enter Perine + Williams.
 - Cousins lineup (Chase/Addison) v old one (Jefferson/Diggs): 277 v 42, 116 v 32, 114 v 35; ahead in both simulators each time.
 - Perine had a hip listing during the week; a limited role for Perine too would send work to Tahj Brooks.
+
+## 11:53 AM ET Sat Dec 26: Kendall's new Richardson lineup replaces lineup 1. CURRENT FINAL.
+Kendall's build K3 ($50,000): Richardson, Perine, Taylor, Chase, Gould, Jefferson, Hockenson, Warren, Vikings.
+1. K3 with Gould -> A. Williams and Vikings -> Commanders ($50,000)
+2. Cousins lineup, unchanged ($50,000)
+
+Each paired with the Cousins lineup; Brown normal / limited / out (24 worlds each, same sets as the 9:49 AM MST run):
+
+| Lineup 1 | any cash | top-3 /10k | est. copies |
+|---|---|---|---|
+| K3 as built | 57 / 60 / 56% | 25.1 / 25.6 / 19.4 | 10 / 23 / 29 |
+| **K3 + two swaps** | 56 / 59 / 55% | 23.3 / 19.5 / 16.2 | 2 / 4 / 6 |
+| Brown + Treadwell | 57 / 49 / 34% | 35.5 / 13.7 / 8.8 | 1 / 46 / 0 |
+| Perine + Williams + Higgins | 54 / 53 / 52% | 31.1 / 21.3 / 17.6 | 0 / 2 / 3 |
+
+Chosen for steadiness across all three Brown outcomes and because it has Jefferson. If Brown is fully healthy the Brown build has more upside.
+Perine must be active: he had a hip listing. If Perine is OUT, go back to the Brown + Treadwell build.
