@@ -101,3 +101,18 @@ Each paired with the Cousins lineup; Brown normal / limited / out (24 worlds eac
 
 Chosen for steadiness across all three Brown outcomes and because it has Jefferson. If Brown is fully healthy the Brown build has more upside.
 Perine must be active: he had a hip listing. If Perine is OUT, go back to the Brown + Treadwell build.
+
+## 12:10 PM ET Sat Dec 26: full game and coaching rerun. Lineups 1 and 2 unchanged, optional third added.
+- Scripts rewritten from play logs (wk 10-15), `scripts_coaching_v2.json`: Taylor gets 24% of Colts targets when they trail by 9+; Jefferson 47% of Vikings targets when they lead by 9+; Perine 10 red-zone carries v C. Brown 4; script odds are still judgment.
+- **Lineup 3 (optional, $49,900):** Burrow; Taylor, Perine; Jefferson, Higgins, Gould; Warren; FLEX Croskey-Merritt; Commanders.
+- Weights: Brown normal .60, limited .22, out .18 (judgment). 54 new worlds.
+
+| Set | any cash | top-3 /10k | Brown normal / limited / out, any cash |
+|---|---|---|---|
+| Lineups 1 + 2 | 52% | 13.3 | 49 / 56 / 59 |
+| Lineups 1 + 2 + 3 | 65% | 21.3 | 60 / 70 / 72 |
+| Kendall's two guts as built | 45% | 8.7 | 45 / 47 / 43 |
+
+- Guts: GA = Richardson, Ekeler, Taylor, Chase, Higgins, Jefferson, Endries, Gesicki, Vikings (22 / 18 / 13% cash). K3 as built 36 / 41 / 38%, about 20 / 14 / 190 est. copies.
+- Rejected higher score pairs (Burrow + Brown + Perine) because they need Brown active; score differences were within noise.
+- Risks: Taylor and Warren in all three; Perine in 1 and 3 (hip listing). If Perine is OUT, rebuild 1 and 3.
