@@ -27,3 +27,15 @@ Lessons
 - Lineup 1: 5.8 top-3 per 10k, 34% cash, but about 27 copies in the simulated field, so score falls to 5. Lineup 2: 2.2, 23%, score 14. Gut: 1.4, 18%, score 22.
 - Average score over the four unseen sets (B, C, E, G): Richardson/Taylor/Jones/Chase/Higgins/Diggs/A. Williams/Warren/Colts 94, lineup 2 72, lineup 1 67. Inside the noise.
 - That Jones build is the first alternative to re-test at the inactives check. It has no Chase Brown exposure.
+
+## Kendall's two later lineups, graded on all four unseen sets (B, C, E, G)
+KA: Burrow, Jones, Taylor, Addison, Chase, Jefferson, Gesicki, Yurosek, Vikings. KB: Richardson, Ekeler, Taylor, Chase, Higgins, Jefferson, Warren, Yurosek, Commanders. Both $50,000.
+
+| Lineup | score | top-3 /10k | cash |
+|---|---|---|---|
+| KA | 28 | 2.5 | 27% |
+| KB | 41 | 2.8 | 22% |
+| KB, Ekeler -> Croskey-Merritt and Warren -> Treadwell ($50,000) | 70 | 4.8 | 24% |
+| Lineup 1 / 2 | 67 / 71 | 13.3 / 6.1 | 35% / 26% |
+
+Pairs: KA + KB 69, 43%, 5.3 · lineups 1 + 2 138, 55%, 19.4. No swap set improved KA.
