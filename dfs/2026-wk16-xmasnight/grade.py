@@ -4,7 +4,7 @@ tag,seed=sys.argv[1],int(sys.argv[2]); N=int(sys.argv[3]) if len(sys.argv)>3 els
 OUT='/tmp/claude-0/s/635137505604/scratchpad/sd/'; ENT=47000; r=np.random.default_rng(seed+999)
 kw={}; own=P.Own.values.astype(float).copy(); co=P.CptOwn.values.astype(float).copy(); ix={n:i for i,n in enumerate(order)}; sal=P.Salary.values.astype(float).copy()
 SC={'base':{},'mixon':dict(mult={'Emanuel Wilson':.72,'Joe Mixon':1.45}),'wilson':dict(mult={'Emanuel Wilson':1.25,'Joe Mixon':.6}),'parkdown':dict(mult={'Colby Parkinson':.78,'Tyler Higbee':1.2}),'sea':dict(tilt=.35),'lar':dict(tilt=-.35),
-    'fast':dict(pace=1.12),'slow':dict(pace=.90),'jsncap':dict(mult={'Jaxon Smith-Njigba':.88}),'jsnchalk':{},'cheap':{},'lognorm':{},'stack':{},'fadeno':{}}
+    'fast':dict(pace=1.12),'slow':dict(pace=.90),'jsncap':dict(mult={'Jaxon Smith-Njigba':.88}),'jsnchalk':{},'cheap':{},'lognorm':{},'stack':{},'fadeno':{},'wlead':dict(mult={'Emanuel Wilson':1.15,'Joe Mixon':.75})}
 kw=SC[tag]
 if tag=='jsnchalk': co[ix['Jaxon Smith-Njigba']]=50; own[ix['Jaxon Smith-Njigba']]=84
 if tag=='fadeno':                                                      # Rams side turns out popular
