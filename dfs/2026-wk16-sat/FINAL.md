@@ -133,3 +133,19 @@ Perine must be active: he had a hip listing. If Perine is OUT, go back to the Br
 
 - New 3 beat old 3 on score and top-3 in all three sets. Two Burrow/Chase/Higgins builds led the first set and failed on new worlds, so rejected.
 - Notes: shares 6 with lineup 1 and repeats Richardson (house rules, legal on DraftKings).
+
+## 3:11 PM ET Sat Dec 26: FINAL. Chase Brown officially INACTIVE (ankle, failed pregame test). Supersedes the section above.
+- Perine is the lead back (15.2 projected, 45-62% owned assumed). Colbie Young also inactive.
+- Lineups 1 and 2 unchanged. **Lineup 3:** Burrow; Perine, Croskey-Merritt; Chase, Higgins, Diggs; Williams (FLEX); Warren; Commanders ($49,800).
+- 60 judging worlds with Brown out (24 of them brand new after the search); average of four sets:
+
+| Set | score | top-3 /10k | any cash |
+|---|---|---|---|
+| 1 + 2 | 108 | 13.0 | 57% |
+| 1 + 2 + Burrow/Chase/Higgins (chosen) | 158 | 22.0 | 73% |
+| 1 + 2 + Richardson/Diggs/Croskey-Merritt | 164 | 20.2 | 65% |
+| 1 + 2 + Burrow/Jefferson/Taylor (old third) | 141 | 19.5 | 72% |
+| 2 + chosen 3 + Richardson/Perine/Higgins | 210 | 24.9 | 62% |
+
+- On the brand-new worlds the chosen third and the old third were about level (18.6 v 19.3 top-3, 74 v 73% cash). Tie-break: chosen one leaves Taylor out, has no shared-core problem.
+- Last row has more upside but no Jefferson anywhere and cashes 11 points less.
