@@ -72,3 +72,15 @@ Pairs: KA + KB 69, 43%, 5.3 · lineups 1 + 2 138, 55%, 19.4. No swap set improve
 - Main risk: no Jefferson in either lineup (about 67% owned), and Taylor, Chase, Higgins, Warren are in both.
 - If Brown is OUT: lineup 1 swaps Brown -> Perine and Treadwell -> A. Williams ($49,900). Lineup 2 has no Brown.
 - Validator: lineup 2 breaks the house bring-back rule (no Commander with Cousins). Legal on DraftKings; accepted because it graded best without one.
+
+## 11:49 AM ET Sat Dec 26: rerun, NO CHANGE to either lineup; Brown plan sharpened
+Lines unchanged (CIN -9.5 / 54.5, MIN -7 / 42.5). Props: Brown -0.26, Jefferson +0.31 DK points. No inactives yet. 24 new worlds per scenario.
+
+| Lineup 1 version, paired with the Cousins lineup | Brown normal | Brown limited (12.3) | Brown out |
+|---|---|---|---|
+| Brown + Treadwell: top-3 /10k, any cash | 35.5, 57% | 13.7, 49% | 8.8, 34% |
+| Perine + A. Williams | 31.1, 54% | 21.3, 53% | 17.6, 52% |
+
+- Rule: Brown active with no workload worry -> keep. Out, or reported on a snap limit -> Perine + Williams. If Kendall cannot check between 1:00 and 2:30 PM MST -> enter Perine + Williams.
+- Cousins lineup (Chase/Addison) v old one (Jefferson/Diggs): 277 v 42, 116 v 32, 114 v 35; ahead in both simulators each time.
+- Perine had a hip listing during the week; a limited role for Perine too would send work to Tahj Brooks.
