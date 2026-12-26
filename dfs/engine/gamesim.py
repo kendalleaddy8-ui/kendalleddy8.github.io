@@ -4,7 +4,8 @@ offense's sacks / turnovers / points. Rates come from props.csv (DK Sportsbook);
   simulate_games(pool, props, sims, seed, rng_noise=.12, ext={}) -> sims x players DK points.   Output shape matches sim.simulate()."""
 import numpy as np, pandas as pd
 RB_REC = {"James Cook III": (1.7, 12), "Blake Corum": (1.6, 10), "Emanuel Wilson": (1.8, 14), "Josh Jacobs": (2.1, 15), "Jonah Coleman": (2.2, 15), "D'Andre Swift": (3.0, 24),
-          "Kyle Monangai": (1.0, 9), "Kyren Williams": (2.5, 15), "Chris Brooks": (2.0, 16), "Ty Johnson": (1.8, 15), "Joe Mixon": (1.0, 7)}
+          "Kyle Monangai": (1.0, 9), "Kyren Williams": (2.5, 15), "Chris Brooks": (2.0, 16), "Ty Johnson": (1.8, 15), "Joe Mixon": (1.0, 7),
+          "Chase Brown": (3.6, 24), "Samaje Perine": (1.7, 15), "Aaron Jones Sr.": (2.6, 20), "Jordan Mason": (.7, 3), "Jacory Croskey-Merritt": (1.1, 7), "Austin Ekeler": (2.0, 11), "Rachaad White": (1.0, 8), "Seth McGowan": (.4, 3)}
 def pa_pts(p): return np.select([p == 0, p <= 6, p <= 13, p <= 20, p <= 27, p <= 34], [10, 7, 4, 1, 0, -1], -4)
 
 def simulate_games(pool, props, sims=20000, seed=1, noise=.12, ext=None):

@@ -44,6 +44,7 @@ class Judge:
     def pair(s, Ls): return float(np.maximum.reduce([s.hit(L)[0] for L in Ls]).mean() * 1e3)
     def legal(s, L, rules):
         if len(set(L)) < 9 or s.sal[list(L)].sum() > 50000 or not slots_ok(list(s.pos[list(L)])): return False
+        if max(Counter(s.team[list(L)]).values()) > int(os.environ.get('DFS_TEAMCAP', '3')): return False
         return not rules or not validate([tuple(s.names[list(L)])], s.pool)
 
 def load(J, files):

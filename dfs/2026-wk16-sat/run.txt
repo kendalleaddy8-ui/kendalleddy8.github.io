@@ -1,0 +1,27 @@
+43 players · 608 candidates · target 200.0 · P(>=1 hits) 4.79%
+
+LINEUP 1: $49,500 · med 123.8 · p99 223.6 · P>=200 3.45% · own~376%
+   WR  Ja'Marr Chase          CIN vs IND $8,300 proj  23.8 4:30 
+   WR  Tee Higgins            CIN vs IND $7,300 proj  17.9 4:30 
+   QB  Joe Burrow             CIN vs IND $6,900 proj  24.6 4:30 
+   RB  Jonathan Taylor        IND vs CIN $6,800 proj  18.2 4:30 
+   RB  Chase Brown            CIN vs IND $6,500 proj  16.4 4:30 Q
+   TE  Tyler Warren           IND vs CIN $4,200 proj  10.9 4:30 
+   WR  Laquon Treadwell       IND vs CIN $3,700 proj   6.8 4:30 
+   WR  Anthony Gould          IND vs CIN $3,400 proj   7.0 4:30 
+   DST Commanders             WAS vs MIN $2,400 proj   4.7 8:00 
+
+LINEUP 2: $49,900 · med 116.8 · p99 206.7 · P>=200 1.52% · own~385%
+   WR  Justin Jefferson       MIN vs WAS $8,100 proj  20.3 8:00 
+   RB  Jonathan Taylor        IND vs CIN $6,800 proj  18.2 4:30 
+   RB  Chase Brown            CIN vs IND $6,500 proj  16.4 4:30 Q
+   QB  Kirk Cousins           MIN vs WAS $5,900 proj  17.2 8:00 
+   WR  Stefon Diggs           WAS vs MIN $5,300 proj  10.7 8:00 
+   WR  Jordan Addison         MIN vs WAS $5,100 proj  11.7 8:00 
+   TE  T.J. Hockenson         MIN vs WAS $4,600 proj  11.9 8:00 
+   TE  Tyler Warren           IND vs CIN $4,200 proj  10.9 4:30 
+   DST Bengals                CIN vs IND $3,400 proj   5.0 4:30 
+
+Angle table (best P>=target per QB): Joe Burrow 3.45% · Anthony Richardson Sr. 2.79% · Kirk Cousins 1.52% · Jayden Daniels 1.02%
+VALIDATOR: PASS
+Questionable in pool (have a pivot): 

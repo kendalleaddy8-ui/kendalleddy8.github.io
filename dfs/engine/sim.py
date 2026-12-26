@@ -104,7 +104,7 @@ def solve(pool, obj, avoid=(), maxov=9, min_stack=1, own_cap=None, lock=(), excl
     for d in [i for i in I if P.Pos[i] == "DST"]:                    # no offense vs own DST
         for i in I:
             if P.Team[i] == P.Opponent[d] and P.Pos[i] == "QB": m += x[i] + x[d] <= 1
-    for t in set(P.Team): m += lpSum(x[i] for i in I if P.Team[i] == t) <= 3
+    for t in set(P.Team): m += lpSum(x[i] for i in I if P.Team[i] == t) <= int(_os.environ.get('DFS_TEAMCAP', '3'))
     for prev in avoid: m += lpSum(x[i] for i in I if P.Name[i] in prev) <= maxov
     if own_cap is not None and "Own" in P: m += lpSum(P.Own[i] * x[i] for i in I) <= own_cap
     for i in I:

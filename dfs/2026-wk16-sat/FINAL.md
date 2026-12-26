@@ -1,0 +1,24 @@
+# Wk16 Saturday Dec 26 2026, two games (CIN @ IND, WAS @ MIN)
+
+Decided Friday night Dec 25. Inactives still to be checked Saturday.
+
+1. $50,000: Richardson; Taylor, C. Brown; Chase, Higgins, Treadwell; Warren; FLEX Croskey-Merritt; Commanders
+2. $50,000: Cousins; Taylor, A. Jones; Jefferson, Higgins, Diggs; Hockenson; FLEX Warren; Colts
+
+Final test (set E: new games, 14 finalists; "cash" = top 20% of the simulated field):
+
+| Lineup | top 3 per 10k | cash | score |
+|---|---|---|---|
+| 1 | 7.6 | 33% | 48 |
+| 2 | 5.1 | 25% | 59 |
+| Kendall's gut | 0.9 | 16% | 15 |
+| Gut's five stars + Croskey-Merritt, Gould, Gesicki, Colts | 5.2 | 23% | 60 |
+
+Pair: 12.7 per 10k, any cash 53%. Several pairs were within noise of each other; this one was chosen for the
+best mix of top-3 rate, cash rate, different QBs and different game scripts.
+
+Lessons
+- 46: check the simulated field's ownership against the targets on EVERY slate. Here the old sampler had Jefferson at 35%
+  against a 62% target, which flattered him in our lineups. `field_classic.py` now tunes weights until the field matches (DFS_RAKE=0 turns it off).
+- Ownership numbers and coach-script odds are our estimates.
+- If Chase Brown is out: Perine ($5,500) replaces him, and lineup 1 is re-run with the $1,000 saved.

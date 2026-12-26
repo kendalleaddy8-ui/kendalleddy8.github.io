@@ -1,5 +1,7 @@
 """Hard-rule validator (handbook §15). validate(lineups, pool) -> list of (lineup#, problem). Empty = pass."""
 from collections import Counter
+import os
+TEAMCAP = int(os.environ.get('DFS_TEAMCAP', '3'))   # 4 on two-game slates (DK allows it; keeps every lineup in both games)
 EXCLUDE_ALWAYS = set()   # (Omar Cooper Jr. exclusion was one game only — removed Wk11 MNF)
 def slots_ok(pos):
     c = Counter(pos)
@@ -13,7 +15,7 @@ def validate(lineups, pool, blowout=-9, max_shared=4):
         if L.Salary.sum() > 50000: errs.append((k, f"salary {L.Salary.sum()}"))
         if not slots_ok(list(L.Pos)): errs.append((k, "invalid positions"))
         for t, n in Counter(L.Team).items():
-            if n > 3: errs.append((k, f"{n} players from {t}"))
+            if n > TEAMCAP: errs.append((k, f"{n} players from {t}"))
         d = L[L.Pos == "DST"].iloc[0]
         if ((L.Team == d.Opponent) & (L.Pos == "QB")).any(): errs.append((k, f"opposing QB vs own DST {d.name}"))   # lesson 32: DST vs opposing QB is hard; vs WR/RB/TE soft (sim handles it)
         q = L[L.Pos == "QB"].iloc[0]
