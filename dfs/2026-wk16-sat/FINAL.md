@@ -39,3 +39,18 @@ KA: Burrow, Jones, Taylor, Addison, Chase, Jefferson, Gesicki, Yurosek, Vikings.
 | Lineup 1 / 2 | 67 / 71 | 13.3 / 6.1 | 35% / 26% |
 
 Pairs: KA + KB 69, 43%, 5.3 · lineups 1 + 2 138, 55%, 19.4. No swap set improved KA.
+
+## 12:45 AM ET Sat Dec 26: full rerun, NO CHANGE
+- Fresh pull: CIN -8.5 / 53.5, MIN -7 / 42.5, unchanged. Only prop move: Warren 12.35 -> 12.85. C. Brown and Colbie Young still questionable.
+- New search on fresh worlds (four QBs), finalists graded on six other sets (H, B, C, E, G, I).
+
+| Averages over six sets | top-3 /10k | cash |
+|---|---|---|
+| Lineup 1 | 11.3 | 35% |
+| Lineup 2 | 5.7 | 26% |
+| Kendall Burrow / Richardson | 2.3 / 2.6 | 27% / 22% |
+| Lineups 1 + 2 | 17.0 | 55% |
+| Kendall's two | 5.0 | 43% |
+
+- **Challenger for lineup 2:** Jefferson -> Chase and Diggs -> Addison. Pair 20.3, 53%. Won four of the first five sets; on the confirmation set it lost in one of the two simulators, so by the rule set beforehand it was not adopted. It would also leave Jefferson out of both lineups.
+- **If Brown is OUT (tested, 20 unseen worlds):** lineup 1 becomes Perine for Brown AND Antonio Williams for Treadwell, $49,900: 14.3 top-3 per 10k, 38% cash. Lineup 2 unchanged.
