@@ -149,3 +149,8 @@ Perine must be active: he had a hip listing. If Perine is OUT, go back to the Br
 
 - On the brand-new worlds the chosen third and the old third were about level (18.6 v 19.3 top-3, 74 v 73% cash). Tie-break: chosen one leaves Taylor out, has no shared-core problem.
 - Last row has more upside but no Jefferson anywhere and cashes 11 points less.
+
+## 4:10 PM ET Sat Dec 26: pre-lock rerun. No changes.
+- Lines unchanged (CIN -9.5 / 53.5, MIN -7 / 41.5). Perine props with Brown out: 65 rush yds, 3.5 rec, .94 TD = 16.1 (we have 15.2).
+- 24 more new worlds. All six sets: lineup 1 cash 42% (44 new), 2 26% (27), 3 32% (31). All three 73% any cash, 26.2 top-3 /10k.
+- Kendall's last guts: Richardson/Ekeler/Endries/Gesicki/Vikings 17% cash; with Perine + Commanders 26%. Cousins/Brooks about 10% (Brooks not in pool, R. White used as stand-in).
