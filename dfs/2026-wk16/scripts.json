@@ -1,0 +1,758 @@
+{
+ "TEN-LV": [
+  [
+   "Shootout: both bad pass defenses fold",
+   0.3,
+   {
+    "Fernando Mendoza": 1.14,
+    "Cam Ward": 1.14,
+    "Brock Bowers": 1.1,
+    "Ashton Jeanty": 1.05,
+    "Tony Pollard": 1.03,
+    "Elic Ayomanor": 1.14,
+    "Xavier Restrepo": 1.08,
+    "Gunnar Helm": 1.1,
+    "Tre Tucker": 1.16,
+    "Calvin Ridley": 1.15,
+    "Raiders": 0.6,
+    "Titans": 0.6
+   }
+  ],
+  [
+   "Titans lead, Pollard 25+ carries",
+   0.17,
+   {
+    "Tony Pollard": 1.22,
+    "Cam Ward": 0.94,
+    "Xavier Restrepo": 0.93,
+    "Elic Ayomanor": 0.95,
+    "Fernando Mendoza": 1.02,
+    "Brock Bowers": 1.08,
+    "Ashton Jeanty": 1.0,
+    "Tre Tucker": 1.05,
+    "Mike Washington Jr.": 0.65,
+    "Titans": 1.5,
+    "Raiders": 0.7
+   }
+  ],
+  [
+   "Raiders lead, Jeanty + Washington close",
+   0.19,
+   {
+    "Ashton Jeanty": 1.14,
+    "Mike Washington Jr.": 1.5,
+    "Fernando Mendoza": 0.97,
+    "Brock Bowers": 0.97,
+    "Tony Pollard": 0.84,
+    "Cam Ward": 1.04,
+    "Xavier Restrepo": 1.12,
+    "Gunnar Helm": 1.08,
+    "Elic Ayomanor": 1.05,
+    "Raiders": 1.5,
+    "Titans": 0.7
+   }
+  ],
+  [
+   "Drives stall, field goals",
+   0.1,
+   {
+    "Fernando Mendoza": 0.76,
+    "Cam Ward": 0.76,
+    "Brock Bowers": 0.84,
+    "Ashton Jeanty": 0.84,
+    "Tony Pollard": 0.92,
+    "Elic Ayomanor": 0.8,
+    "Xavier Restrepo": 0.92,
+    "Tre Tucker": 0.75,
+    "Raiders": 1.6,
+    "Titans": 1.6
+   }
+  ],
+  [
+   "One-sided: Raiders bury them early, Titans throw 45 times",
+   0.13,
+   {
+    "Cam Ward": 1.12,
+    "Elic Ayomanor": 1.15,
+    "Xavier Restrepo": 1.18,
+    "Gunnar Helm": 1.15,
+    "Calvin Ridley": 1.12,
+    "Tony Pollard": 0.74,
+    "Fernando Mendoza": 1.08,
+    "Brock Bowers": 1.08,
+    "Ashton Jeanty": 1.1,
+    "Mike Washington Jr.": 1.3,
+    "Raiders": 1.5,
+    "Titans": 0.5
+   }
+  ],
+  [
+   "Titans double Bowers: Jeanty and Tucker eat",
+   0.11,
+   {
+    "Brock Bowers": 0.72,
+    "Ashton Jeanty": 1.18,
+    "Tre Tucker": 1.35,
+    "Jack Bech": 1.35,
+    "Jalen Nailor": 1.25,
+    "Fernando Mendoza": 1.0,
+    "Tony Pollard": 1.04,
+    "Cam Ward": 1.02
+   }
+  ]
+ ],
+ "SF-KC": [
+  [
+   "Shanahan controls it: McCaffrey, Black late",
+   0.25,
+   {
+    "Christian McCaffrey": 1.12,
+    "Kaelon Black": 1.35,
+    "Brock Purdy": 0.97,
+    "George Kittle": 1.0,
+    "Keenan Allen": 0.94,
+    "Patrick Mahomes": 1.0,
+    "Travis Kelce": 1.06,
+    "Kenneth Walker III": 0.82,
+    "Rashee Rice": 1.08,
+    "49ers": 1.35,
+    "Chiefs": 0.7
+   }
+  ],
+  [
+   "Shootout",
+   0.21,
+   {
+    "Brock Purdy": 1.16,
+    "Patrick Mahomes": 1.2,
+    "George Kittle": 1.12,
+    "Christian McCaffrey": 1.06,
+    "Keenan Allen": 1.14,
+    "Jordan Watkins": 1.2,
+    "Travis Kelce": 1.14,
+    "Rashee Rice": 1.14,
+    "Josh Downs": 1.14,
+    "Kenneth Walker III": 1.0,
+    "49ers": 0.6,
+    "Chiefs": 0.6
+   }
+  ],
+  [
+   "Reid leans on Walker, shortens the game",
+   0.21,
+   {
+    "Kenneth Walker III": 1.24,
+    "Patrick Mahomes": 0.9,
+    "Travis Kelce": 0.95,
+    "Christian McCaffrey": 0.94,
+    "Brock Purdy": 0.95,
+    "George Kittle": 0.98,
+    "Keenan Allen": 1.03,
+    "Rashee Rice": 0.9,
+    "Chiefs": 1.4,
+    "49ers": 0.85
+   }
+  ],
+  [
+   "Spagnuolo's blitz and thin 49ers receivers: slog",
+   0.13,
+   {
+    "Brock Purdy": 0.78,
+    "Keenan Allen": 0.85,
+    "Jordan Watkins": 0.75,
+    "George Kittle": 0.92,
+    "Christian McCaffrey": 0.95,
+    "Patrick Mahomes": 0.8,
+    "Kenneth Walker III": 0.97,
+    "Chiefs": 1.6,
+    "49ers": 1.5
+   }
+  ],
+  [
+   "49ers blow it open, Mahomes chases",
+   0.1,
+   {
+    "Brock Purdy": 1.1,
+    "Christian McCaffrey": 1.16,
+    "Kaelon Black": 1.6,
+    "George Kittle": 1.06,
+    "Kenneth Walker III": 0.66,
+    "Patrick Mahomes": 1.1,
+    "Travis Kelce": 1.14,
+    "Rashee Rice": 1.2,
+    "Josh Downs": 1.2,
+    "49ers": 1.7,
+    "Chiefs": 0.4
+   }
+  ],
+  [
+   "Two-man target game: Kittle and McCaffrey get everything",
+   0.1,
+   {
+    "George Kittle": 1.25,
+    "Christian McCaffrey": 1.15,
+    "Keenan Allen": 0.8,
+    "Jordan Watkins": 0.7,
+    "Demarcus Robinson": 0.8,
+    "Brock Purdy": 1.04,
+    "Kenneth Walker III": 1.03,
+    "Travis Kelce": 1.03
+   }
+  ]
+ ],
+ "NO-ARI": [
+  [
+   "Saints lead, Etienne and Estime grind",
+   0.3,
+   {
+    "Travis Etienne Jr.": 1.18,
+    "Audric Estime": 1.35,
+    "Spencer Rattler": 0.94,
+    "Chris Olave": 0.95,
+    "Juwan Johnson": 0.95,
+    "Trey McBride": 1.06,
+    "Harrison Wallace III": 1.08,
+    "Reggie Virgil": 1.06,
+    "Carson Beck": 0.98,
+    "Tyler Allgeier": 0.82,
+    "Saints": 1.3,
+    "Cardinals": 0.6
+   }
+  ],
+  [
+   "Moore attacks a pass-funnel defense",
+   0.22,
+   {
+    "Spencer Rattler": 1.17,
+    "Chris Olave": 1.16,
+    "Juwan Johnson": 1.12,
+    "Jordyn Tyson": 1.16,
+    "Devaughn Vele": 1.12,
+    "Travis Etienne Jr.": 0.94,
+    "Trey McBride": 1.08,
+    "Harrison Wallace III": 1.1,
+    "Carson Beck": 1.08,
+    "Saints": 0.9,
+    "Cardinals": 0.6
+   }
+  ],
+  [
+   "LaFleur runs it, Cardinals hang around",
+   0.14,
+   {
+    "Tyler Allgeier": 1.35,
+    "Jeremiyah Love": 1.3,
+    "Trey McBride": 0.97,
+    "Carson Beck": 0.95,
+    "Spencer Rattler": 1.02,
+    "Chris Olave": 1.05,
+    "Travis Etienne Jr.": 0.86,
+    "Cardinals": 1.4,
+    "Saints": 0.6
+   }
+  ],
+  [
+   "Two backup QBs, turnovers",
+   0.1,
+   {
+    "Spencer Rattler": 0.77,
+    "Carson Beck": 0.75,
+    "Chris Olave": 0.86,
+    "Juwan Johnson": 0.9,
+    "Trey McBride": 0.92,
+    "Travis Etienne Jr.": 1.0,
+    "Saints": 1.4,
+    "Cardinals": 1.7
+   }
+  ],
+  [
+   "Arizona falls behind: McBride and Wallace volume",
+   0.12,
+   {
+    "Trey McBride": 1.24,
+    "Harrison Wallace III": 1.25,
+    "Reggie Virgil": 1.2,
+    "Carson Beck": 1.18,
+    "Tyler Allgeier": 0.66,
+    "Chris Olave": 1.06,
+    "Spencer Rattler": 1.05,
+    "Travis Etienne Jr.": 1.08,
+    "Audric Estime": 1.15,
+    "Saints": 1.1,
+    "Cardinals": 0.5
+   }
+  ],
+  [
+   "Rattler lives on Juwan Johnson, Olave bracketed",
+   0.12,
+   {
+    "Juwan Johnson": 1.35,
+    "Jordyn Tyson": 1.25,
+    "Devaughn Vele": 1.15,
+    "Chris Olave": 0.74,
+    "Spencer Rattler": 1.0,
+    "Travis Etienne Jr.": 1.03,
+    "Saints": 1.0
+   }
+  ]
+ ],
+ "TB-ATL": [
+  [
+   "Bucs lead, Tucker 20 carries",
+   0.31,
+   {
+    "Sean Tucker": 1.2,
+    "Josh Williams": 0.9,
+    "Baker Mayfield": 0.93,
+    "Ted Hurst": 0.95,
+    "Emeka Egbuka": 0.95,
+    "Brian Robinson Jr.": 0.86,
+    "Kyle Pitts Sr.": 1.06,
+    "Jahan Dotson": 1.05,
+    "Zachariah Branch": 1.05,
+    "Buccaneers": 1.35,
+    "Falcons": 0.7
+   }
+  ],
+  [
+   "Mayfield throws on a soft secondary",
+   0.19,
+   {
+    "Baker Mayfield": 1.2,
+    "Ted Hurst": 1.18,
+    "Emeka Egbuka": 1.18,
+    "Cade Otton": 1.18,
+    "Sean Tucker": 0.92,
+    "Kyle Pitts Sr.": 1.08,
+    "Jahan Dotson": 1.12,
+    "Daniel Jones": 1.1,
+    "Brian Robinson Jr.": 0.95,
+    "Buccaneers": 1.0,
+    "Falcons": 0.65
+   }
+  ],
+  [
+   "Stefanski hides Jones, B. Robinson 20 carries",
+   0.17,
+   {
+    "Brian Robinson Jr.": 1.25,
+    "Daniel Jones": 0.92,
+    "Kyle Pitts Sr.": 0.95,
+    "Sean Tucker": 0.86,
+    "Baker Mayfield": 0.98,
+    "Falcons": 1.4,
+    "Buccaneers": 0.65
+   }
+  ],
+  [
+   "Jones turnovers, ugly game",
+   0.11,
+   {
+    "Daniel Jones": 0.72,
+    "Kyle Pitts Sr.": 0.85,
+    "Jahan Dotson": 0.82,
+    "Brian Robinson Jr.": 0.88,
+    "Baker Mayfield": 0.85,
+    "Sean Tucker": 1.05,
+    "Buccaneers": 1.8,
+    "Falcons": 1.4
+   }
+  ],
+  [
+   "Falcons load the box, Josh Williams takes passing downs",
+   0.12,
+   {
+    "Sean Tucker": 0.72,
+    "Josh Williams": 1.5,
+    "Baker Mayfield": 1.06,
+    "Emeka Egbuka": 1.1,
+    "Ted Hurst": 1.08,
+    "Cade Otton": 1.1,
+    "Falcons": 1.15
+   }
+  ],
+  [
+   "Bucs roll, Jones throws in garbage time",
+   0.1,
+   {
+    "Sean Tucker": 1.16,
+    "Baker Mayfield": 1.03,
+    "Daniel Jones": 1.15,
+    "Kyle Pitts Sr.": 1.22,
+    "Jahan Dotson": 1.2,
+    "Zachariah Branch": 1.25,
+    "Brian Robinson Jr.": 0.72,
+    "Buccaneers": 1.4,
+    "Falcons": 0.5
+   }
+  ]
+ ],
+ "LAC-MIA": [
+  [
+   "Day keeps throwing",
+   0.28,
+   {
+    "Justin Herbert": 1.13,
+    "Ladd McConkey": 1.12,
+    "Quentin Johnston": 1.18,
+    "David Njoku": 1.08,
+    "Omarion Hampton": 0.95,
+    "Malik Willis": 1.04,
+    "Caleb Douglas": 1.08,
+    "Greg Dulcich": 1.06,
+    "Chargers": 1.05,
+    "Dolphins": 0.7
+   }
+  ],
+  [
+   "Chargers lead, Hampton grinds",
+   0.25,
+   {
+    "Omarion Hampton": 1.22,
+    "Justin Herbert": 0.9,
+    "Ladd McConkey": 0.93,
+    "Quentin Johnston": 0.9,
+    "Ollie Gordon II": 0.88,
+    "Malik Willis": 1.0,
+    "Caleb Douglas": 1.04,
+    "Chris Bell": 1.05,
+    "Chargers": 1.3,
+    "Dolphins": 0.7
+   }
+  ],
+  [
+   "Miami runs Gordon and Willis, steals it",
+   0.16,
+   {
+    "Ollie Gordon II": 1.28,
+    "Malik Willis": 1.12,
+    "Greg Dulcich": 1.02,
+    "Omarion Hampton": 0.82,
+    "Justin Herbert": 1.0,
+    "Ladd McConkey": 1.03,
+    "Dolphins": 1.7,
+    "Chargers": 0.6
+   }
+  ],
+  [
+   "2-12 v 1-13: sloppy",
+   0.09,
+   {
+    "Justin Herbert": 0.78,
+    "Malik Willis": 0.76,
+    "Ladd McConkey": 0.86,
+    "Quentin Johnston": 0.78,
+    "Caleb Douglas": 0.82,
+    "Chargers": 1.5,
+    "Dolphins": 1.6
+   }
+  ],
+  [
+   "Shootout nobody sees coming",
+   0.12,
+   {
+    "Justin Herbert": 1.2,
+    "Malik Willis": 1.25,
+    "Ladd McConkey": 1.14,
+    "Quentin Johnston": 1.25,
+    "Caleb Douglas": 1.22,
+    "Chris Bell": 1.15,
+    "Greg Dulcich": 1.12,
+    "Omarion Hampton": 1.02,
+    "Ollie Gordon II": 1.02,
+    "Chargers": 0.5,
+    "Dolphins": 0.5
+   }
+  ],
+  [
+   "Chargers romp, starters rest in the fourth",
+   0.1,
+   {
+    "Omarion Hampton": 1.12,
+    "Justin Herbert": 1.02,
+    "Ladd McConkey": 0.98,
+    "Quentin Johnston": 1.0,
+    "Ollie Gordon II": 0.72,
+    "Malik Willis": 0.92,
+    "Caleb Douglas": 1.02,
+    "Chargers": 1.7,
+    "Dolphins": 0.4
+   }
+  ]
+ ],
+ "CAR-PIT": [
+  [
+   "Hubbard 25 carries, Panthers defense on a first-time QB",
+   0.33,
+   {
+    "Chuba Hubbard": 1.17,
+    "Jonathon Brooks": 1.3,
+    "Bryce Young": 0.92,
+    "Tetairoa McMillan": 0.96,
+    "Tommy Tremble": 0.97,
+    "Will Howard": 0.98,
+    "DK Metcalf": 1.02,
+    "Jaylen Warren": 0.86,
+    "Rico Dowdle": 1.05,
+    "Panthers": 1.4,
+    "Steelers": 0.6
+   }
+  ],
+  [
+   "Young stays hot, McMillan over the top",
+   0.14,
+   {
+    "Bryce Young": 1.25,
+    "Tetairoa McMillan": 1.25,
+    "Tommy Tremble": 1.12,
+    "John Metchie III": 1.25,
+    "Chuba Hubbard": 0.98,
+    "Will Howard": 1.1,
+    "DK Metcalf": 1.12,
+    "Germie Bernard": 1.1,
+    "Steelers": 0.4,
+    "Panthers": 1.0
+   }
+  ],
+  [
+   "Steelers win ugly at home on the ground",
+   0.19,
+   {
+    "Jaylen Warren": 1.25,
+    "Rico Dowdle": 1.12,
+    "Will Howard": 1.0,
+    "DK Metcalf": 0.92,
+    "Chuba Hubbard": 0.8,
+    "Bryce Young": 0.92,
+    "Tetairoa McMillan": 0.98,
+    "Steelers": 1.7,
+    "Panthers": 0.7
+   }
+  ],
+  [
+   "Howard's legs keep them alive",
+   0.12,
+   {
+    "Will Howard": 1.25,
+    "DK Metcalf": 1.1,
+    "Chuba Hubbard": 0.95,
+    "Bryce Young": 1.05,
+    "Tetairoa McMillan": 1.04,
+    "Panthers": 0.7,
+    "Steelers": 0.9
+   }
+  ],
+  [
+   "Panthers blowout: Hubbard early, Brooks late",
+   0.12,
+   {
+    "Chuba Hubbard": 1.12,
+    "Jonathon Brooks": 1.9,
+    "Bryce Young": 1.02,
+    "Tetairoa McMillan": 1.03,
+    "Jaylen Warren": 0.7,
+    "Will Howard": 0.9,
+    "Germie Bernard": 1.15,
+    "DK Metcalf": 1.05,
+    "Panthers": 1.7,
+    "Steelers": 0.4
+   }
+  ],
+  [
+   "Steelers stack the run, Young has to win it",
+   0.1,
+   {
+    "Chuba Hubbard": 0.72,
+    "Bryce Young": 1.06,
+    "Tetairoa McMillan": 1.12,
+    "Tommy Tremble": 1.18,
+    "John Metchie III": 1.15,
+    "Jaylen Warren": 1.05,
+    "Steelers": 1.2,
+    "Panthers": 1.0
+   }
+  ]
+ ],
+ "CLE-BAL": [
+  [
+   "Browns pass rush controls it",
+   0.23,
+   {
+    "Browns": 1.55,
+    "Jacoby Brissett": 0.82,
+    "Zay Flowers": 0.93,
+    "Derrick Henry": 0.86,
+    "Justice Hill": 1.05,
+    "Quinshon Judkins": 1.18,
+    "Shedeur Sanders": 0.95,
+    "Harold Fannin Jr.": 0.98,
+    "Ravens": 0.7
+   }
+  ],
+  [
+   "Banged-up Ravens secondary, Sanders lets it fly",
+   0.21,
+   {
+    "Shedeur Sanders": 1.17,
+    "Harold Fannin Jr.": 1.14,
+    "KC Concepcion": 1.18,
+    "Denzel Boston": 1.18,
+    "Zay Flowers": 1.12,
+    "Jacoby Brissett": 1.12,
+    "Ja'Kobi Lane": 1.12,
+    "Browns": 0.7,
+    "Ravens": 0.6
+   }
+  ],
+  [
+   "Henry and Hill at home, Ravens win",
+   0.21,
+   {
+    "Derrick Henry": 1.22,
+    "Justice Hill": 1.08,
+    "Zay Flowers": 0.98,
+    "Jacoby Brissett": 0.97,
+    "Shedeur Sanders": 0.93,
+    "Harold Fannin Jr.": 1.04,
+    "Quinshon Judkins": 0.82,
+    "Ravens": 1.4,
+    "Browns": 0.7
+   }
+  ],
+  [
+   "Division slog",
+   0.13,
+   {
+    "Shedeur Sanders": 0.82,
+    "Jacoby Brissett": 0.8,
+    "Zay Flowers": 0.92,
+    "KC Concepcion": 0.86,
+    "Harold Fannin Jr.": 0.92,
+    "Browns": 1.35,
+    "Ravens": 1.5
+   }
+  ],
+  [
+   "Brissett throws 40 times to Flowers and Hill",
+   0.12,
+   {
+    "Jacoby Brissett": 1.2,
+    "Zay Flowers": 1.24,
+    "Justice Hill": 1.25,
+    "Ja'Kobi Lane": 1.2,
+    "Mark Andrews": 1.1,
+    "Derrick Henry": 0.78,
+    "Quinshon Judkins": 1.08,
+    "Shedeur Sanders": 1.0,
+    "Browns": 1.0,
+    "Ravens": 0.6
+   }
+  ],
+  [
+   "Browns backfield splits three ways, Sanders runs",
+   0.1,
+   {
+    "Shedeur Sanders": 1.12,
+    "Quinshon Judkins": 0.8,
+    "Dylan Sampson": 1.25,
+    "Raheim Sanders": 1.4,
+    "Harold Fannin Jr.": 1.06,
+    "KC Concepcion": 1.0,
+    "Derrick Henry": 0.98,
+    "Browns": 1.1,
+    "Ravens": 0.85
+   }
+  ]
+ ],
+ "NE-NYJ": [
+  [
+   "Jets run it with Allen and Hall",
+   0.27,
+   {
+    "Braelon Allen": 1.22,
+    "Breece Hall": 1.18,
+    "Geno Smith": 0.95,
+    "Garrett Wilson": 0.95,
+    "Rhamondre Stevenson": 0.93,
+    "Tommy DeVito": 1.03,
+    "Jets": 1.25,
+    "Patriots": 0.75
+   }
+  ],
+  [
+   "Stevenson 23+ touches carries New England",
+   0.25,
+   {
+    "Rhamondre Stevenson": 1.18,
+    "Tommy DeVito": 0.96,
+    "Hunter Henry": 1.02,
+    "Braelon Allen": 0.85,
+    "Breece Hall": 0.92,
+    "Garrett Wilson": 1.05,
+    "Geno Smith": 1.02,
+    "Patriots": 1.4,
+    "Jets": 0.75
+   }
+  ],
+  [
+   "Both QBs find space",
+   0.15,
+   {
+    "Geno Smith": 1.2,
+    "Garrett Wilson": 1.2,
+    "Adonai Mitchell": 1.15,
+    "Mason Taylor": 1.12,
+    "Tommy DeVito": 1.18,
+    "Mack Hollins": 1.15,
+    "Hunter Henry": 1.12,
+    "Eli Raridon": 1.15,
+    "Jets": 0.6,
+    "Patriots": 0.6
+   }
+  ],
+  [
+   "Punts and turnovers",
+   0.11,
+   {
+    "Geno Smith": 0.76,
+    "Tommy DeVito": 0.72,
+    "Garrett Wilson": 0.84,
+    "Mack Hollins": 0.84,
+    "Rhamondre Stevenson": 0.96,
+    "Jets": 1.7,
+    "Patriots": 1.8
+   }
+  ],
+  [
+   "Stevenson limited by the knee",
+   0.12,
+   {
+    "Rhamondre Stevenson": 0.55,
+    "Tommy DeVito": 1.04,
+    "Hunter Henry": 1.1,
+    "Mack Hollins": 1.08,
+    "Eli Raridon": 1.1,
+    "DeMario Douglas": 1.1,
+    "Braelon Allen": 1.08,
+    "Breece Hall": 1.05,
+    "Jets": 1.15,
+    "Patriots": 0.9
+   }
+  ],
+  [
+   "Jets chase: Wilson peppered, Hall catches passes",
+   0.1,
+   {
+    "Garrett Wilson": 1.26,
+    "Geno Smith": 1.12,
+    "Breece Hall": 1.15,
+    "Braelon Allen": 0.75,
+    "Mason Taylor": 1.15,
+    "Adonai Mitchell": 1.12,
+    "Rhamondre Stevenson": 1.12,
+    "Patriots": 1.2,
+    "Jets": 0.7
+   }
+  ]
+ ]
+}

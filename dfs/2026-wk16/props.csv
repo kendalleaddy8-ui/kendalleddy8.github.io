@@ -1,0 +1,89 @@
+Name,Team,PropDK,RecYds,Rec,RushYds,PassYds,PassTD,TDs,P100rec,P100rush,P300,Parts
+Brock Purdy,SF,20.82,,,22.0,254.8,1.82,0.17,,0.01,0.29,rush+pass+ptd
+Bryce Young,CAR,16.76,,,9.2,230.0,1.61,0.06,,0.01,0.18,rush+pass+ptd
+Cam Ward,TEN,19.43,,,21.0,236.6,1.78,0.14,,0.01,0.21,rush+pass+ptd
+Patrick Mahomes,KC,18.49,,,18.8,242.4,1.55,0.12,,0.01,0.23,rush+pass+ptd
+Fernando Mendoza,LV,20.34,,,24.6,229.8,1.95,0.18,,0.01,0.17,rush+pass+ptd
+Justin Herbert,LAC,19.12,,,29.3,223.0,1.59,0.19,,0.01,0.16,rush+pass+ptd+td
+Baker Mayfield,TB,16.41,,,22.1,209.7,1.38,0.11,,0.01,0.12,rush+pass+ptd
+Geno Smith,NYJ,14.96,,,8.9,208.4,1.4,0.08,,0.02,0.12,rush+pass+ptd
+Spencer Rattler,NO,21.11,,,25.5,243.0,1.8,0.27,,0.01,0.24,rush+pass+ptd+td
+Shedeur Sanders,CLE,17.64,,,32.4,212.3,1.28,0.19,,0.01,0.13,rush+pass+ptd
+Tommy DeVito,NE,14.41,,,17.7,192.4,1.21,0.09,,0.01,0.09,rush+pass+ptd
+Malik Willis,MIA,16.38,,,32.3,187.5,1.16,0.25,,0.01,0.09,rush+pass+ptd+td
+Daniel Jones,ATL,14.72,,,14.2,201.0,1.23,0.12,,0.01,0.12,rush+pass+ptd
+Jacoby Brissett,BAL,14.96,,,4,227.9,1.41,0.07,,,0.18,pass+ptd
+Carson Beck,ARI,14.13,,,9.8,208.3,1.17,0.08,,0.01,0.12,rush+pass+ptd
+Will Howard,PIT,14.65,,,25.4,166.1,1.12,0.26,,0.01,0.05,rush+pass+ptd+td
+Christian McCaffrey,SF,21.6,47.7,4.39,64.9,,,0.88,0.07,0.15,,recyd+rec+rush+td
+Chuba Hubbard,CAR,20.15,20,3.05,86.4,,,0.91,,0.33,,rec+rush+td
+Kenneth Walker III,KC,18.94,17,2.4,85.1,,,0.9,,0.32,,rush+td
+Tony Pollard,TEN,21.88,18,3.32,94.5,,,1.01,,0.41,,rec+rush+td
+Ashton Jeanty,LV,19.65,43.3,4.0,52.6,,,0.94,0.05,0.09,,recyd+rec+rush+td
+Rhamondre Stevenson,NE,18.04,23,3.26,74.1,,,0.73,,0.22,,rec+rush+td
+Derrick Henry,BAL,14.14,9,1.6,64.9,,,0.79,,0.15,,rush+td
+Omarion Hampton,LAC,15.75,12,1.8,75.5,,,0.75,,0.23,,rush+td
+Jaylen Warren,PIT,13.19,14,2.2,59.8,,,0.54,,0.12,,rush+td
+Sean Tucker,TB,15.22,7,1.0,80.5,,,0.77,,0.28,,rush+td
+Travis Etienne Jr.,NO,14.27,17,2.57,57.6,,,0.66,,0.1,,rec+rush+td
+Emmett Johnson,KC,4.03,7,0.8,16.5,,,0.14,,0.01,,rush
+Braelon Allen,NYJ,11.53,9,1.2,63.1,,,0.45,,0.15,,rush+td
+Brian Robinson Jr.,ATL,13.69,12,1.7,65.1,,,0.64,,0.15,,rush+td
+Breece Hall,NYJ,11.26,14,2.1,48.3,,,0.46,,0.06,,rush+td
+Ollie Gordon II,MIA,14.15,15,2.3,64.4,,,0.58,,0.15,,rush+td
+Dylan Sampson,CLE,8.42,21,2.84,20.0,,,0.24,,0.01,,rec+rush
+Jeremiyah Love,ARI,7.64,11,1.4,33.8,,,0.28,,0.03,,rush
+Quinshon Judkins,CLE,10.86,14,1.7,46.8,,,0.48,,0.06,,rush+td
+Justice Hill,BAL,10.64,24,3.4,31.7,,,0.27,,0.03,,rush+td
+Tyler Allgeier,ARI,9.61,7,0.9,52.7,,,0.42,,0.08,,rush+td
+Raheim Sanders,CLE,4.0,4,0.5,18.7,,,0.2,,0.01,,rush
+Rico Dowdle,PIT,10.06,14,2.4,42.8,,,0.31,,0.04,,rush+td
+Josh Williams,TB,7.31,21,2.6,15.6,,,0.17,,0.01,,rush
+Mike Washington Jr.,LV,7.71,5,0.6,44.0,,,0.34,,0.06,,rush+td
+Jonathon Brooks,CAR,5.43,9,1.0,23.0,,,0.2,,0.01,,rush
+Kaelon Black,SF,6.21,5,0.6,34.5,,,0.26,,0.03,,rush+td
+Audric Estime,NO,6.92,5,0.6,38.0,,,0.32,,0.03,,rush+td
+Khalil Herbert,ATL,5.4,13,1.7,15.3,,,0.14,,0.01,,rush
+Tetairoa McMillan,CAR,16.88,77.3,5.65,,,,0.45,0.27,,,recyd+rec+td
+Zay Flowers,BAL,16.52,76.4,5.75,,,,0.39,0.26,,,recyd+rec+td
+Chris Olave,NO,17.06,77.0,5.39,,,,0.53,0.27,,,recyd+rec+td
+Ladd McConkey,LAC,15.62,70.5,5.02,,,,0.48,0.22,,,recyd+rec+td
+Garrett Wilson,NYJ,13.31,60.5,4.57,,,,0.37,0.15,,,recyd+rec+td
+DK Metcalf,PIT,10.76,50.8,3.57,,,,0.3,0.09,,,recyd+rec+td
+KC Concepcion,CLE,11.75,53.7,4.43,,,,0.27,0.1,,,recyd+rec+td
+Josh Downs,KC,9.16,43.1,3.37,,,,0.22,0.06,,,recyd+rec
+Elic Ayomanor,TEN,13.06,59.6,4.45,,,,0.37,0.14,,,recyd+rec+td
+Omar Cooper Jr.,NYJ,7.81,34.8,3.0,,,,0.2,0.04,,,recyd
+Rashee Rice,KC,10.03,45.0,3.75,,,,0.26,0.07,,,recyd+rec+td
+Emeka Egbuka,TB,10.44,44.8,3.84,,,,0.32,0.06,,,recyd+rec+td
+DeMario Douglas,NE,7.08,32.6,2.73,,,,0.17,0.03,,,recyd+rec
+Keenan Allen,SF,11.57,49.5,4.32,,,,0.35,0.08,,,recyd+rec+td
+Jordyn Tyson,NO,10.08,44.2,3.68,,,,0.3,0.06,,,recyd+rec+td
+Harrison Wallace III,ARI,12.75,57.8,4.74,,,,0.3,0.14,,,recyd+rec
+Quentin Johnston,LAC,10.04,47.9,3.07,,,,0.32,0.08,,,recyd+rec+td
+Denzel Boston,CLE,9.32,45.5,2.96,,,,0.26,0.08,,,recyd+rec+td
+Adonai Mitchell,NYJ,7.68,38.2,2.5,,,,0.2,0.05,,,recyd+td
+Tre Tucker,LV,9.68,44.9,3.1,,,,0.31,0.08,,,recyd+td
+Ted Hurst,TB,10.15,46.8,3.42,,,,0.3,0.08,,,recyd+rec+td
+Caleb Douglas,MIA,10.82,52.0,3.42,,,,0.32,0.1,,,recyd+rec+td
+Reggie Virgil,ARI,8.43,38.6,2.8,,,,0.27,0.05,,,recyd
+Germie Bernard,PIT,7.77,33.8,3.22,,,,0.18,0.03,,,recyd+rec
+Xavier Restrepo,TEN,13.66,57.3,5.3,,,,0.38,0.11,,,recyd+rec+td
+Mack Hollins,NE,9.04,40.4,3.46,,,,0.23,0.05,,,recyd+rec+td
+Jahan Dotson,ATL,9.9,51.4,3.09,,,,0.23,0.1,,,recyd+rec+td
+Chris Bell,MIA,7.77,36.4,2.82,,,,0.2,0.04,,,recyd+rec
+Ja'Kobi Lane,BAL,9.77,49.7,2.98,,,,0.25,0.11,,,recyd+rec
+Zachariah Branch,ATL,9.13,40.9,3.58,,,,0.22,0.05,,,recyd+rec
+Brock Bowers,LV,19.88,86.6,6.23,,,,0.66,0.35,,,recyd+rec+td
+Trey McBride,ARI,16.27,66.2,6.5,,,,0.44,0.18,,,recyd+rec+td
+George Kittle,SF,15.95,70.2,5.47,,,,0.47,0.21,,,recyd+rec+td
+Harold Fannin Jr.,CLE,13.75,61.2,5.22,,,,0.33,0.15,,,recyd+rec+td
+Travis Kelce,KC,14.66,65.1,5.26,,,,0.4,0.17,,,recyd+rec+td
+Tommy Tremble,CAR,10.46,45.4,3.93,,,,0.3,0.06,,,recyd+rec+td
+Kyle Pitts Sr.,ATL,12.14,51.1,4.63,,,,0.36,0.09,,,recyd+rec+td
+Hunter Henry,NE,8.76,38.1,3.34,,,,0.25,0.04,,,recyd+rec+td
+Mark Andrews,BAL,7.46,30.6,2.88,,,,0.24,0.03,,,recyd+rec+td
+Gunnar Helm,TEN,11.05,43.1,4.34,,,,0.37,0.05,,,recyd+rec+td
+Juwan Johnson,NO,9.42,40.1,3.44,,,,0.3,0.05,,,recyd+rec+td
+David Njoku,LAC,7.78,31.5,3.06,,,,0.25,0.01,,,recyd+rec+td
+Greg Dulcich,MIA,8.11,37.6,3.03,,,,0.2,0.04,,,recyd+rec
