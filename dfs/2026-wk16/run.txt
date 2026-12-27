@@ -1,4 +1,4 @@
-127 players · 440 candidates · target 200.0 · P(>=1 hits) 9.65%
+127 players · 440 candidates · target 200.0 · P(>=1 hits) 9.42%
 
 LINEUP 1: $49,100 · med 136.2 · p99 228.3 · P>=200 4.70% · own~194%
    RB  Tony Pollard           TEN vs LV  $7,200 proj  22.6 4:05 
@@ -11,19 +11,19 @@ LINEUP 1: $49,100 · med 136.2 · p99 228.3 · P>=200 4.70% · own~194%
    WR  Jahan Dotson           ATL vs TB  $3,900 proj   9.4 1:00 
    DST Saints                 NO  vs ARI $3,200 proj   8.0 1:00 
 
-LINEUP 2: $49,800 · med 130.0 · p99 223.2 · P>=200 3.29% · own~156%
+LINEUP 2: $50,000 · med 129.4 · p99 219.1 · P>=200 3.02% · own~135%
+   RB  Kenneth Walker III     KC  vs SF  $7,700 proj  19.6 4:25 
    WR  Chris Olave            NO  vs ARI $6,900 proj  16.8 1:00 
-   TE  Brock Bowers           LV  vs TEN $6,800 proj  18.2 4:05 
    TE  Trey McBride           ARI vs NO  $6,500 proj  15.0 1:00 
    RB  Ashton Jeanty          LV  vs TEN $6,400 proj  19.7 4:05 
    RB  Rhamondre Stevenson    NE  vs NYJ $6,300 proj  17.9 1:00 Q
    QB  Spencer Rattler        NO  vs ARI $5,300 proj  20.8 1:00 
    WR  Jordyn Tyson           NO  vs ARI $4,700 proj   9.3 1:00 
-   WR  Harrison Wallace III   ARI vs NO  $4,700 proj  11.9 1:00 
+   WR  Mack Hollins           NE  vs NYJ $4,000 proj   9.3 1:00 
    DST Dolphins               MIA vs LAC $2,200 proj   5.9 1:00 
 
-LINEUP 3: $49,700 · med 128.6 · p99 213.6 · P>=200 2.36% · own~149%
-   RB  Christian McCaffrey    SF  vs KC  $8,500 proj  21.1 4:25 
+LINEUP 3: $48,900 · med 126.6 · p99 213.0 · P>=200 2.23% · own~136%
+   RB  Chuba Hubbard          CAR vs PIT $8,200 proj  20.2 1:00 
    RB  Tony Pollard           TEN vs LV  $7,200 proj  22.6 4:05 
    WR  Ladd McConkey          LAC vs MIA $6,100 proj  14.9 1:00 
    RB  Sean Tucker            TB  vs ATL $5,900 proj  16.8 1:00 
@@ -31,8 +31,8 @@ LINEUP 3: $49,700 · med 128.6 · p99 213.6 · P>=200 2.36% · own~149%
    WR  Quentin Johnston       LAC vs MIA $4,600 proj   9.7 1:00 
    WR  Caleb Douglas          MIA vs LAC $4,400 proj  10.8 1:00 
    TE  Kyle Pitts Sr.         ATL vs TB  $4,300 proj  10.5 1:00 
-   DST Buccaneers             TB  vs ATL $3,100 proj   7.8 1:00 
+   DST Panthers               CAR vs PIT $2,600 proj   7.0 1:00 
 
-Angle table (best P>=target per QB): Cam Ward 4.70% · Fernando Mendoza 3.91% · Spencer Rattler 3.29% · Justin Herbert 2.99% · Will Howard 2.44% · Carson Beck 2.36% · Brock Purdy 2.01% · Shedeur Sanders 1.89% · Jacoby Brissett 1.82% · Baker Mayfield 1.76% · Geno Smith 1.75% · Malik Willis 1.65%
+Angle table (best P>=target per QB): Cam Ward 4.70% · Fernando Mendoza 3.91% · Spencer Rattler 3.02% · Justin Herbert 2.60% · Baker Mayfield 2.35% · Will Howard 2.27% · Carson Beck 2.22% · Brock Purdy 2.07% · Shedeur Sanders 2.06% · Malik Willis 2.04% · Patrick Mahomes 1.90% · Geno Smith 1.71%
 VALIDATOR: PASS
 Questionable in pool (have a pivot): 

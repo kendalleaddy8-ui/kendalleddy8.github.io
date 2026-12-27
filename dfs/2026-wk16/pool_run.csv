@@ -8,13 +8,13 @@ Justin Herbert,Good,LAC,MIA,QB,19.2,5600,-4.5,42.5,,1:00,,,,,,,19.2,27.84,23.5,8
 Baker Mayfield,Average,TB,ATL,QB,16.8,5500,-3.5,40.5,,1:00,,,,,,,16.8,24.36,22.0,4.0
 Geno Smith,Average,NYJ,NE,QB,15.9,5400,-2.5,40.5,,1:00,,,,,,,15.9,23.05,21.5,2.0
 Spencer Rattler,Great,NO,ARI,QB,20.4,5300,-7.0,44.5,,1:00,,,,,,,20.76,30.1,25.75,17.0
-Shedeur Sanders,Shaky,CLE,BAL,QB,17.2,5200,3.0,41.5,,1:00,,,,,,,18.23,27.35,19.25,3.5
-Tommy DeVito,Average,NE,NYJ,QB,15.8,5100,2.5,40.5,,1:00,,,,,,Q,16.75,24.28,19.0,2.0
-Malik Willis,Average,MIA,LAC,QB,16.5,5000,4.5,42.5,,1:00,,,,,,,17.49,26.24,19.0,2.5
-Daniel Jones,Shaky,ATL,TB,QB,15.0,4800,3.5,40.5,,1:00,,,,,,,15.9,23.05,18.5,0.8
-Jacoby Brissett,Poor,BAL,CLE,QB,14.4,4800,-3.0,41.5,,1:00,,,,,,,15.26,22.13,22.25,0.7
-Carson Beck,Average,ARI,NO,QB,14.7,4700,7.0,44.5,,1:00,,,,,,,15.58,22.59,18.75,0.5
-Will Howard,Good,PIT,CAR,QB,15.0,4000,3.0,42.5,,1:00,,,,,,,15.9,23.05,19.75,1.5
+Shedeur Sanders,Shaky,CLE,BAL,QB,17.2,5200,3.0,41.5,,1:00,,,,,,,17.32,25.98,19.25,3.5
+Tommy DeVito,Average,NE,NYJ,QB,15.8,5100,2.5,40.5,,1:00,,,,,,Q,15.91,23.07,19.0,2.0
+Malik Willis,Average,MIA,LAC,QB,16.5,5000,4.5,42.5,,1:00,,,,,,,16.62,24.92,19.0,2.5
+Daniel Jones,Shaky,ATL,TB,QB,15.0,4800,3.5,40.5,,1:00,,,,,,,15.11,21.9,18.5,0.8
+Jacoby Brissett,Poor,BAL,CLE,QB,14.4,4800,-3.0,41.5,,1:00,,,,,,,14.5,21.03,22.25,0.7
+Carson Beck,Average,ARI,NO,QB,14.7,4700,7.0,44.5,,1:00,,,,,,,14.8,21.46,18.75,0.5
+Will Howard,Good,PIT,CAR,QB,15.0,4000,3.0,42.5,,1:00,,,,,,,15.11,21.9,19.75,1.5
 Christian McCaffrey,Average,SF,KC,RB,21.1,8500,-2.5,46.5,,4:25,,,,,,,21.1,31.65,24.5,26.0
 Chuba Hubbard,Average,CAR,PIT,RB,20.2,8200,-3.0,42.5,,1:00,,,,,,,20.2,30.3,22.75,19.0
 Kenneth Walker III,Great,KC,SF,RB,19.6,7700,2.5,46.5,,4:25,,,,,,,19.6,29.4,22.0,16.0
@@ -23,7 +23,7 @@ Ashton Jeanty,Great,LV,TEN,RB,19.7,6400,-3.0,51.5,,4:05,,,,,,,19.7,29.55,27.25,2
 Rhamondre Stevenson,Great,NE,NYJ,RB,17.9,6300,2.5,40.5,,1:00,,,,,,Q,17.9,26.85,19.0,14.0
 Derrick Henry,Good,BAL,CLE,RB,15.0,6200,-3.0,41.5,,1:00,,,,,,,15.0,22.5,22.25,7.0
 Omarion Hampton,Good,LAC,MIA,RB,16.0,6100,-4.5,42.5,,1:00,,,,,,,16.0,24.0,23.5,13.0
-Jaylen Warren,Average,PIT,CAR,RB,13.8,6000,3.0,42.5,,1:00,,,,,,,13.8,20.7,19.75,4.0
+Jaylen Warren,Average,PIT,CAR,RB,13.8,6000,3.0,42.5,,1:00,,,,,,,12.28,18.42,19.75,4.0
 Sean Tucker,Great,TB,ATL,RB,16.8,5900,-3.5,40.5,,1:00,,,,,,,16.8,25.2,22.0,22.0
 Travis Etienne Jr.,Good,NO,ARI,RB,14.8,5800,-7.0,44.5,,1:00,,,,,,,14.8,22.2,25.75,9.0
 Emmett Johnson,Poor,KC,SF,RB,4.5,5700,2.5,46.5,,4:25,,,,,,,4.5,6.75,22.0,0.5
@@ -36,7 +36,7 @@ Jeremiyah Love,Average,ARI,NO,RB,8.1,5300,7.0,44.5,,1:00,,,,,,,8.1,12.15,18.75,1
 Quinshon Judkins,Average,CLE,BAL,RB,11.6,5200,3.0,41.5,,1:00,,,,,,,11.6,17.4,19.25,4.0
 Justice Hill,Average,BAL,CLE,RB,10.5,5200,-3.0,41.5,,1:00,,,,,,,10.5,15.75,22.25,4.0
 Tyler Allgeier,Average,ARI,NO,RB,9.4,5100,7.0,44.5,,1:00,,,,,,,9.4,14.1,18.75,1.5
-Rico Dowdle,Average,PIT,CAR,RB,10.1,5000,3.0,42.5,,1:00,,,,,,,10.1,15.15,19.75,2.0
+Rico Dowdle,Average,PIT,CAR,RB,10.1,5000,3.0,42.5,,1:00,,,,,,,9.19,13.79,19.75,2.0
 Josh Williams,Average,TB,ATL,RB,7.7,4900,-3.5,40.5,,1:00,,,,,,,7.7,11.55,22.0,1.0
 Mike Washington Jr.,Shaky,LV,TEN,RB,7.7,4900,-3.0,51.5,,4:05,,,,,,,7.7,11.55,27.25,2.0
 Alvin Kamara,Poor,NO,ARI,RB,4.0,4800,-7.0,44.5,,1:00,,,,,,,4.0,6.0,25.75,0.3
