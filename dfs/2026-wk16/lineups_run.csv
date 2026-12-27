@@ -1,28 +1,28 @@
 Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,PROE,Pace,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Lineup
-Tony Pollard,Great,TEN,LV,RB,22.6,7200,3.0,51.5,,4:05,,,,,,,22.6,33.9,24.25,37.0,1
-Brock Bowers,Great,LV,TEN,TE,19.2,6800,-3.0,51.5,,4:05,,,,,,,18.24,29.18,27.25,31.0,1
-Ashton Jeanty,Great,LV,TEN,RB,19.7,6400,-3.0,51.5,,4:05,,,,,,,19.7,29.55,27.25,22.0,1
-Rhamondre Stevenson,Great,NE,NYJ,RB,17.9,6300,2.5,40.5,,1:00,,,,,,Q,17.9,26.85,19.0,14.0,1
+Tony Pollard,Great,TEN,LV,RB,22.4,7200,3.0,51.5,,4:05,,,,,,,22.4,33.6,24.25,37.0,1
+Brock Bowers,Great,LV,TEN,TE,19.7,6800,-3.0,51.5,,4:05,,,,,,,18.71,29.94,27.25,31.0,1
+Ashton Jeanty,Great,LV,TEN,RB,19.2,6400,-3.0,51.5,,4:05,,,,,,,19.2,28.8,27.25,22.0,1
+Rhamondre Stevenson,Great,NE,NYJ,RB,17.8,6300,2.5,40.5,,1:00,,,,,,Q,17.8,26.7,19.0,14.0,1
 Cam Ward,Great,TEN,LV,QB,20.6,6100,3.0,51.5,,4:05,,,,,,,20.6,29.87,24.25,12.0,1
-Elic Ayomanor,Good,TEN,LV,WR,12.8,5100,3.0,51.5,,4:05,,,,,,,12.8,21.12,24.25,22.0,1
+Elic Ayomanor,Good,TEN,LV,WR,12.6,5100,3.0,51.5,,4:05,,,,,,,12.6,20.79,24.25,22.0,1
 Xavier Restrepo,Great,TEN,LV,WR,12.8,4100,3.0,51.5,,4:05,,,,,,,12.8,21.12,24.25,33.0,1
-Jahan Dotson,Good,ATL,TB,WR,9.7,3900,3.5,40.5,,1:00,,,,,,,9.36,15.44,18.5,10.0,1
-Saints,Good,NO,ARI,DST,8.0,3200,-7.0,44.5,,1:00,,,,,,,8.0,16.0,25.75,13.0,1
-Kenneth Walker III,Great,KC,SF,RB,19.6,7700,2.5,46.5,,4:25,,,,,,,19.6,29.4,22.0,16.0,2
-Chris Olave,Average,NO,ARI,WR,16.8,6900,-7.0,44.5,,1:00,,,,,,,16.8,27.72,25.75,28.0,2
-Trey McBride,Good,ARI,NO,TE,15.8,6500,7.0,44.5,,1:00,,,,,,,15.01,24.02,18.75,19.0,2
-Ashton Jeanty,Great,LV,TEN,RB,19.7,6400,-3.0,51.5,,4:05,,,,,,,19.7,29.55,27.25,22.0,2
-Rhamondre Stevenson,Great,NE,NYJ,RB,17.9,6300,2.5,40.5,,1:00,,,,,,Q,17.9,26.85,19.0,14.0,2
-Spencer Rattler,Great,NO,ARI,QB,20.4,5300,-7.0,44.5,,1:00,,,,,,,20.76,30.1,25.75,17.0,2
-Jordyn Tyson,Poor,NO,ARI,WR,9.3,4700,-7.0,44.5,,1:00,,,,,,,9.3,15.35,25.75,6.0,2
-Mack Hollins,Good,NE,NYJ,WR,9.3,4000,2.5,40.5,,1:00,,,,,,,9.3,15.35,19.0,5.0,2
-Dolphins,Great,MIA,LAC,DST,5.9,2200,4.5,42.5,,1:00,,,,,,,5.9,11.8,19.0,8.0,2
-Chuba Hubbard,Average,CAR,PIT,RB,20.2,8200,-3.0,42.5,,1:00,,,,,,,20.2,30.3,22.75,19.0,3
-Tony Pollard,Great,TEN,LV,RB,22.6,7200,3.0,51.5,,4:05,,,,,,,22.6,33.9,24.25,37.0,3
-Ladd McConkey,Average,LAC,MIA,WR,14.9,6100,-4.5,42.5,,1:00,,,,,,,14.9,24.59,23.5,18.0,3
-Sean Tucker,Great,TB,ATL,RB,16.8,5900,-3.5,40.5,,1:00,,,,,,,16.8,25.2,22.0,22.0,3
-Justin Herbert,Good,LAC,MIA,QB,19.2,5600,-4.5,42.5,,1:00,,,,,,,19.2,27.84,23.5,8.0,3
-Quentin Johnston,Average,LAC,MIA,WR,9.7,4600,-4.5,42.5,,1:00,,,,,,,9.7,16.0,23.5,8.0,3
-Caleb Douglas,Good,MIA,LAC,WR,10.8,4400,4.5,42.5,,1:00,,,,,,,10.8,17.82,19.0,8.0,3
-Kyle Pitts Sr.,Average,ATL,TB,TE,11.1,4300,3.5,40.5,,1:00,,,,,,,10.54,16.87,18.5,8.0,3
-Panthers,Average,CAR,PIT,DST,7.0,2600,-3.0,42.5,,1:00,,,,,,,7.0,14.0,22.75,8.0,3
+Jahan Dotson,Good,ATL,TB,WR,9.6,3900,3.5,40.5,,1:00,,,,,,,9.26,15.29,18.5,10.0,1
+Saints,Good,NO,ARI,DST,8.0,3200,-7.0,45.5,,1:00,,,,,,,8.0,16.0,26.25,13.0,1
+Tetairoa McMillan,Shaky,CAR,PIT,WR,16.2,7400,-3.0,42.5,,1:00,,,,,,,16.2,26.73,22.75,15.0,2
+Chris Olave,Average,NO,ARI,WR,16.7,6900,-7.0,45.5,,1:00,,,,,,,16.7,27.55,26.25,28.0,2
+Ashton Jeanty,Great,LV,TEN,RB,19.2,6400,-3.0,51.5,,4:05,,,,,,,19.2,28.8,27.25,22.0,2
+Rhamondre Stevenson,Great,NE,NYJ,RB,17.8,6300,2.5,40.5,,1:00,,,,,,Q,17.8,26.7,19.0,14.0,2
+Omarion Hampton,Good,LAC,MIA,RB,16.2,6100,-4.5,42.5,,1:00,,,,,,,16.2,24.3,23.5,13.0,2
+Spencer Rattler,Great,NO,ARI,QB,20.2,5300,-7.0,45.5,,1:00,,,,,,,20.56,29.81,26.25,15.0,2
+Harrison Wallace III,Average,ARI,NO,WR,12.0,4700,7.0,45.5,,1:00,,,,,,,12.0,19.8,19.25,11.0,2
+Juwan Johnson,Great,NO,ARI,TE,9.6,3600,-7.0,45.5,,1:00,,,,,,,8.8,14.08,26.25,8.0,2
+Buccaneers,Average,TB,ATL,DST,7.8,3100,-3.5,40.5,,1:00,,,,,,,7.8,15.6,22.0,14.0,2
+Christian McCaffrey,Average,SF,KC,RB,21.2,8500,-2.5,47.5,,4:25,,,,,,,21.2,31.8,25.0,26.0,3
+Brock Bowers,Great,LV,TEN,TE,19.7,6800,-3.0,51.5,,4:05,,,,,,,18.71,29.94,27.25,31.0,3
+Ladd McConkey,Average,LAC,MIA,WR,14.4,6100,-4.5,42.5,,1:00,,,,,,,14.4,23.76,23.5,18.0,3
+Sean Tucker,Great,TB,ATL,RB,17.0,5900,-3.5,40.5,,1:00,,,,,,,17.0,25.5,22.0,22.0,3
+Fernando Mendoza,Great,LV,TEN,QB,21.7,5700,-3.0,51.5,,4:05,,,,,,,21.7,31.46,27.25,23.0,3
+Brian Robinson Jr.,Good,ATL,TB,RB,14.5,5500,3.5,40.5,,1:00,,,,,,,14.5,21.75,18.5,14.0,3
+Tre Tucker,Average,LV,TEN,WR,9.9,4500,-3.0,51.5,,4:05,,,,,,,9.9,16.34,27.25,13.0,3
+Xavier Restrepo,Great,TEN,LV,WR,12.8,4100,3.0,51.5,,4:05,,,,,,,12.8,21.12,24.25,33.0,3
+Cardinals,Average,ARI,NO,DST,5.9,2400,7.0,45.5,,1:00,,,,,,,5.9,11.8,19.25,2.0,3

@@ -1,28 +1,28 @@
 Name,Rating,Team,Opponent,Pos,Base,Salary,Spread,Total,OpenTotal,Kick,PROE,Pace,WxPass,WxRun,WxDST,Status,Proj,Adj,Implied,Own,Lineup
-Malik Willis,Average,MIA,LAC,QB,16.5,5000,4.5,42.5,,1:00,,,,,,,16.62,24.92,19.0,2.5,1
-Kenneth Walker III,Great,KC,SF,RB,19.6,7700,2.5,46.5,,4:25,,,,,,,19.6,29.4,22.0,16.0,1
-Tony Pollard,Great,TEN,LV,RB,22.6,7200,3.0,51.5,,4:05,,,,,,,22.6,33.9,24.25,37.0,1
-Ollie Gordon II,Good,MIA,LAC,RB,14.1,5400,4.5,42.5,,1:00,,,,,,,14.1,21.15,19.0,7.0,1
-Ladd McConkey,Average,LAC,MIA,WR,14.9,6100,-4.5,42.5,,1:00,,,,,,,14.9,24.59,23.5,18.0,1
-Harrison Wallace III,Average,ARI,NO,WR,11.9,4700,7.0,44.5,,1:00,,,,,,,11.9,19.63,18.75,11.0,1
-Caleb Douglas,Good,MIA,LAC,WR,10.8,4400,4.5,42.5,,1:00,,,,,,,10.8,17.82,19.0,8.0,1
-Brock Bowers,Great,LV,TEN,TE,19.2,6800,-3.0,51.5,,4:05,,,,,,,18.24,29.18,27.25,31.0,1
-Chiefs,Shaky,KC,SF,DST,5.2,2700,2.5,46.5,,4:25,,,,,,,5.2,10.4,22.0,2.0,1
-Fernando Mendoza,Great,LV,TEN,QB,21.3,5700,-3.0,51.5,,4:05,,,,,,,21.3,30.89,27.25,23.0,2
-Tony Pollard,Great,TEN,LV,RB,22.6,7200,3.0,51.5,,4:05,,,,,,,22.6,33.9,24.25,37.0,2
-Ashton Jeanty,Great,LV,TEN,RB,19.7,6400,-3.0,51.5,,4:05,,,,,,,19.7,29.55,27.25,22.0,2
-Rhamondre Stevenson,Great,NE,NYJ,RB,17.9,6300,2.5,40.5,,1:00,,,,,,Q,17.9,26.85,19.0,14.0,2
-Garrett Wilson,Average,NYJ,NE,WR,13.2,6000,-2.5,40.5,,1:00,,,,,,,13.2,21.78,21.5,10.0,2
-Caleb Douglas,Good,MIA,LAC,WR,10.8,4400,4.5,42.5,,1:00,,,,,,,10.8,17.82,19.0,8.0,2
-Xavier Restrepo,Great,TEN,LV,WR,12.8,4100,3.0,51.5,,4:05,,,,,,,12.8,21.12,24.25,33.0,2
-Brock Bowers,Great,LV,TEN,TE,19.2,6800,-3.0,51.5,,4:05,,,,,,,18.24,29.18,27.25,31.0,2
-Ravens,Average,BAL,CLE,DST,6.8,2900,-3.0,41.5,,1:00,,,,,,,6.8,13.6,22.25,7.0,2
-Spencer Rattler,Great,NO,ARI,QB,20.4,5300,-7.0,44.5,,1:00,,,,,,,20.76,30.1,25.75,17.0,3
-Kenneth Walker III,Great,KC,SF,RB,19.6,7700,2.5,46.5,,4:25,,,,,,,19.6,29.4,22.0,16.0,3
-Rhamondre Stevenson,Great,NE,NYJ,RB,17.9,6300,2.5,40.5,,1:00,,,,,,Q,17.9,26.85,19.0,14.0,3
-Brian Robinson Jr.,Good,ATL,TB,RB,14.1,5500,3.5,40.5,,1:00,,,,,,,14.1,21.15,18.5,14.0,3
-Chris Olave,Average,NO,ARI,WR,16.8,6900,-7.0,44.5,,1:00,,,,,,,16.8,27.72,25.75,28.0,3
-Harrison Wallace III,Average,ARI,NO,WR,11.9,4700,7.0,44.5,,1:00,,,,,,,11.9,19.63,18.75,11.0,3
-Reggie Virgil,Average,ARI,NO,WR,8.9,4300,7.0,44.5,,1:00,,,,,,,8.9,14.69,18.75,4.0,3
-Trey McBride,Good,ARI,NO,TE,15.8,6500,7.0,44.5,,1:00,,,,,,,15.01,24.02,18.75,19.0,3
-Falcons,Great,ATL,TB,DST,6.2,2500,3.5,40.5,,1:00,,,,,,,6.2,12.4,18.5,5.0,3
+Justin Herbert,Good,LAC,MIA,QB,19.2,5600,-4.5,42.5,,1:00,,,,,,,19.2,27.84,23.5,8.0,1
+Tony Pollard,Great,TEN,LV,RB,22.4,7200,3.0,51.5,,4:05,,,,,,,22.4,33.6,24.25,37.0,1
+Ashton Jeanty,Great,LV,TEN,RB,19.2,6400,-3.0,51.5,,4:05,,,,,,,19.2,28.8,27.25,22.0,1
+Rhamondre Stevenson,Great,NE,NYJ,RB,17.8,6300,2.5,40.5,,1:00,,,,,,Q,17.8,26.7,19.0,14.0,1
+Ladd McConkey,Average,LAC,MIA,WR,14.4,6100,-4.5,42.5,,1:00,,,,,,,14.4,23.76,23.5,18.0,1
+Quentin Johnston,Average,LAC,MIA,WR,9.7,4600,-4.5,42.5,,1:00,,,,,,,9.7,16.0,23.5,8.0,1
+Caleb Douglas,Good,MIA,LAC,WR,10.9,4400,4.5,42.5,,1:00,,,,,,,10.9,17.98,19.0,8.0,1
+Brock Bowers,Great,LV,TEN,TE,19.7,6800,-3.0,51.5,,4:05,,,,,,,18.71,29.94,27.25,31.0,1
+Falcons,Great,ATL,TB,DST,6.2,2500,3.5,40.5,,1:00,,,,,,,6.2,12.4,18.5,5.0,1
+Malik Willis,Average,MIA,LAC,QB,16.5,5000,4.5,42.5,,1:00,,,,,,,16.62,24.92,19.0,2.5,2
+Chuba Hubbard,Average,CAR,PIT,RB,20.4,8200,-3.0,42.5,,1:00,,,,,,,20.4,30.6,22.75,19.0,2
+Tony Pollard,Great,TEN,LV,RB,22.4,7200,3.0,51.5,,4:05,,,,,,,22.4,33.6,24.25,37.0,2
+Ollie Gordon II,Good,MIA,LAC,RB,14.0,5400,4.5,42.5,,1:00,,,,,,,14.0,21.0,19.0,7.0,2
+Ladd McConkey,Average,LAC,MIA,WR,14.4,6100,-4.5,42.5,,1:00,,,,,,,14.4,23.76,23.5,18.0,2
+Harrison Wallace III,Average,ARI,NO,WR,12.0,4700,7.0,45.5,,1:00,,,,,,,12.0,19.8,19.25,11.0,2
+Caleb Douglas,Good,MIA,LAC,WR,10.9,4400,4.5,42.5,,1:00,,,,,,,10.9,17.98,19.0,8.0,2
+Trey McBride,Good,ARI,NO,TE,16.2,6500,7.0,45.5,,1:00,,,,,,,15.39,24.62,19.25,19.0,2
+Falcons,Great,ATL,TB,DST,6.2,2500,3.5,40.5,,1:00,,,,,,,6.2,12.4,18.5,5.0,2
+Geno Smith,Average,NYJ,NE,QB,16.0,5400,-2.5,40.5,,1:00,,,,,,,16.0,23.2,21.5,2.0,3
+Chuba Hubbard,Average,CAR,PIT,RB,20.4,8200,-3.0,42.5,,1:00,,,,,,,20.4,30.6,22.75,19.0,3
+Ashton Jeanty,Great,LV,TEN,RB,19.2,6400,-3.0,51.5,,4:05,,,,,,,19.2,28.8,27.25,22.0,3
+Rhamondre Stevenson,Great,NE,NYJ,RB,17.8,6300,2.5,40.5,,1:00,,,,,,Q,17.8,26.7,19.0,14.0,3
+Garrett Wilson,Average,NYJ,NE,WR,13.2,6000,-2.5,40.5,,1:00,,,,,,,13.2,21.78,21.5,10.0,3
+Adonai Mitchell,Average,NYJ,NE,WR,8.0,4500,-2.5,40.5,,1:00,,,,,,,8.0,13.2,21.5,2.0,3
+Mack Hollins,Good,NE,NYJ,WR,9.2,4000,2.5,40.5,,1:00,,,,,,,9.2,15.18,19.0,5.0,3
+Trey McBride,Good,ARI,NO,TE,16.2,6500,7.0,45.5,,1:00,,,,,,,15.39,24.62,19.25,19.0,3
+Panthers,Average,CAR,PIT,DST,7.0,2600,-3.0,42.5,,1:00,,,,,,,7.0,14.0,22.75,8.0,3

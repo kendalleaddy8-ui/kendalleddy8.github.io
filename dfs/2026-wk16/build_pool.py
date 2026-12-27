@@ -12,7 +12,7 @@ FILL = {"Kenneth Walker III": (2.4, 17, None), "Chuba Hubbard": (None, 20, None)
  "Jonathon Brooks": (1.0, 9, .2), "Kaelon Black": (.6, 5, None), "Audric Estime": (.6, 5, None), "Khalil Herbert": (1.7, 13, .14),
  "Josh Downs": (None, None, .22), "Omar Cooper Jr.": (3.0, None, .2), "DeMario Douglas": (None, None, .17), "Harrison Wallace III": (None, None, .3), "Adonai Mitchell": (2.5, None, None), "Tre Tucker": (3.1, None, None),
  "Reggie Virgil": (2.8, None, .27), "Germie Bernard": (None, None, .18), "Chris Bell": (None, None, .2), "Ja'Kobi Lane": (None, None, .25), "Zachariah Branch": (None, None, .22), "Greg Dulcich": (None, None, .2)}
-QBTD = {"Fernando Mendoza": .18, "Cam Ward": .14, "Brock Purdy": .17, "Shedeur Sanders": .19, "Patrick Mahomes": .12, "Bryce Young": .06, "Baker Mayfield": .11, "Tommy DeVito": .09, "Geno Smith": .08, "Daniel Jones": .12, "Carson Beck": .08, "Jacoby Brissett": .07}
+QBTD = {"Cam Ward": .14, "Brock Purdy": .17, "Shedeur Sanders": .19, "Patrick Mahomes": .12, "Bryce Young": .06, "Baker Mayfield": .11, "Tommy DeVito": .09, "Geno Smith": .08, "Daniel Jones": .12, "Carson Beck": .08, "Jacoby Brissett": .07}
 MANUAL = {"Jordan Watkins": 8.3, "John Metchie III": 6.2, "Chris Blair": 5.2, "Cade Otton": 7.6, "Jack Bech": 5.6, "Calvin Ridley": 6.8, "Devaughn Vele": 5.8, "Romeo Doubs": 6.6, "Mason Taylor": 6.6, "Eli Raridon": 6.6, "Simi Fehoko": 5.4,
  "Demarcus Robinson": 5.0, "Jalen Nailor": 4.6, "Kevin Coleman Jr.": 6.0, "Brycen Tremayne": 3.6, "Kenyon Sadiq": 5.4, "Noah Gray": 4.8, "Alvin Kamara": 4.0, "Jaylen Wright": 4.0, "Panthers": 7.0, "Buccaneers": 7.8, "Saints": 8.0, "Dolphins": 5.9, "Falcons": 6.2}
 OUT = {"Pat Freiermuth"}; rows, props = [], []
