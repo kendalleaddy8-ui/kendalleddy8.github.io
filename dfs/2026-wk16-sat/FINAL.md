@@ -154,3 +154,16 @@ Perine must be active: he had a hip listing. If Perine is OUT, go back to the Br
 - Lines unchanged (CIN -9.5 / 53.5, MIN -7 / 41.5). Perine props with Brown out: 65 rush yds, 3.5 rec, .94 TD = 16.1 (we have 15.2).
 - 24 more new worlds. All six sets: lineup 1 cash 42% (44 new), 2 26% (27), 3 32% (31). All three 73% any cash, 26.2 top-3 /10k.
 - Kendall's last guts: Richardson/Ekeler/Endries/Gesicki/Vikings 17% cash; with Perine + Commanders 26%. Cousins/Brooks about 10% (Brooks not in pool, R. White used as stand-in).
+
+## RESULT (CIN 41-23, WAS 17-10)
+| Lineup | Points |
+|---|---|
+| Kendall's own Perine build (Gould, Vikings) | **144.42**, 8,353rd, $40 |
+| Ours 1: same with A. Williams + Commanders | 161.42 |
+| Ours 3: Burrow | 158.88 |
+| Ours 2: Cousins | 97.54 |
+| Rejected: Richardson, Taylor, Perine, Croskey-Merritt, Chase, Higgins, Williams, Warren, Commanders | 170.62 |
+
+- Hits: Perine 34.6, A. Williams 24.3, Croskey-Merritt 24.2, Warren 21.3. Misses: Diggs 1.7, Addison 7.2, Higgins 7.3, Jefferson 11.9, Chase 14.0.
+- Real ownership v ours (A/B sets): Chase 79 v 69/74, Jefferson 66 v 67/70, Perine 63 v 45/62, Taylor 62 v 69/74, Warren 56 v 48, Hockenson 50 v 45/40, Vikings 46 v 42/34, Richardson 27 v 17/15, Gould 24 v 21.
+- Showdown gut (CPT Jefferson, Cousins, Addison, Hockenson, Vikings, Bates) scores about 56.8 if entered as shown; I called it a good lineup and it was not.

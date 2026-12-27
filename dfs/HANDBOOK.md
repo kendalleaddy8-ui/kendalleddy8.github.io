@@ -594,3 +594,5 @@ DFS GPPs are long shots even with optimal lineups. Week 9's best 3-lineup portfo
 
 - Assumes DraftKings' % is total (captain + flex). Always run a "stars more popular, favorite DST less popular" ownership set.
 - The top projected star at captain can be the right cash build even when it is duplicated.
+
+**Lesson 49 (Wk16 Saturday, one slate):** a cheap defense that pays for a better receiver was worth 17 points (Williams + Commanders 34.3 v Gould + Vikings 17.3). Popular cheap rushing QBs draw more ownership than we guess (Richardson 27% v 15-17%).
