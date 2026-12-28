@@ -1,5 +1,7 @@
 # Week 16 Sunday main slate: final three (Kendall's two guts fixed + Herbert)
 
+**Result:** Kendall entered their own builds: 163.82 (1,737th, $55), 138.52 (21,135th, $40), 137.34 (22,962nd, $0). The three below, not entered, scored 139.1, 137.2 and 162.7. Highest-graded trio: 153.1, 117.0, 119.7. See `actuals.csv` and `../contests.csv`.
+
 Recommended at 10:22 AM MST; confirm what was entered. Three-lineup score 189 v 137 with both guts as sent and the same Herbert lineup. No player in all three.
 
 ## Lineup 1 ($49,500)
