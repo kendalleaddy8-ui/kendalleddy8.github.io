@@ -19,3 +19,9 @@ Files: setup.py (players, ownership), cands.py (shortlist), grade.py (field grad
 
 ## Follow-up: Likely or Nabers in the Williams spot
 Graded 61 Likely/Nabers lineups on unseen seeds (903, 904). Nabers fits: CPT Gibbs, Goff, Nabers, Bates, Lions, Wright ($50,000). Best second lineup: CPT Nabers, Gibbs, McCarthy, Bates, Sauls, Giants DST ($49,300).
+
+## FINAL TWO (Kendall is entering two)
+1. **Kendall's new build, one fix ($50,000):** CPT Gibbs 19,200 | Goff 10,400 | Nabers 9,800 | J. Williams 9,400 | Gipson 1,000 | Thomas Fidone II 200 (for Phil Mafah 200: practice squad, all three elevations used; Fidone was active Week 15)
+2. **Giants version ($49,300):** CPT Nabers 14,700 | Gibbs 12,800 | McCarthy 9,000 | Bates 5,000 | Sauls 4,600 | Giants DST 3,200
+
+Paired on new sims (seeds 905, 906), at least one entry cashes about 65-67%. Lineup 1 has about 3 duplicates against 11-16 for the Bates/Lions DST build, which makes the top 50 more often but wins outright about as often or less.
