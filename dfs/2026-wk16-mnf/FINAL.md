@@ -1,0 +1,18 @@
+# Wk 16 MNF: NYG @ DET showdown, Mon Dec 28 2026, 6:15 PM MST ($1M, $20, 58,823 entries)
+
+Prices are from DraftKings' own player list (draft group 158553), saved in salaries.csv.
+
+**Pick ($49,200):** CPT Jahmyr Gibbs 19,200 | Jared Goff 10,400 | Jameson Williams 9,400 | Jake Bates 5,000 | Lions DST 4,200 | Xavier Gipson 1,000
+
+Same lineup whether St. Brown plays or sits. Kendall's gut: CPT Gibbs, Goff, Likely, Williams, T. Johnson, Ricard ($49,800).
+
+| | St. Brown in: cash / top-50 per 1,000 | St. Brown out |
+|---|---|---|
+| Pick | 52% / 17.6 | 52% / 14.0 |
+| Kendall's gut | 41% / 1.8 | 41% / 2.2 |
+
+(fresh seed 901, base version.) Raw points: pick beats the gut in 62% of simulated games, median 95 v 92 (in), 102 v 99 (out), so the raw edge is small; most of the gap is roster fit and ownership.
+Ownership is our own estimate. Likely 20% better or less owned narrows the gap to the Likely versions; it does not close it to the gut.
+
+Bug caught: the first finalist list included all-Lions lineups (illegal). grade.py now drops them.
+Files: setup.py (players, ownership), cands.py (shortlist), grade.py (field grading), rank.py, story.py (by game type).

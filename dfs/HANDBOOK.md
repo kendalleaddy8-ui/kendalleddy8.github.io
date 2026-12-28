@@ -597,3 +597,5 @@ DFS GPPs are long shots even with optimal lineups. Week 9's best 3-lineup portfo
 - The top projected star at captain can be the right cash build even when it is duplicated.
 
 **Lesson 49 (Wk16 Saturday, one slate):** a cheap defense that pays for a better receiver was worth 17 points (Williams + Commanders 34.3 v Gould + Vikings 17.3). Popular cheap rushing QBs draw more ownership than we guess (Richardson 27% v 15-17%).
+
+35. **Pull prices from DraftKings itself.** `www.draftkings.com/lobby/getcontests?sport=NFL` gives the draft group and contests; `api.draftkings.com/draftgroups/v1/draftgroups/<id>/draftables` gives every price; `api.draftkings.com/contests/v1/contests/<id>` gives the payout table. No more guessed prices. Showdown lineups need both teams: drop one-team lineups before grading.
