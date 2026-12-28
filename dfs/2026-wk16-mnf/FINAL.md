@@ -16,3 +16,6 @@ Ownership is our own estimate. Likely 20% better or less owned narrows the gap t
 
 Bug caught: the first finalist list included all-Lions lineups (illegal). grade.py now drops them.
 Files: setup.py (players, ownership), cands.py (shortlist), grade.py (field grading), rank.py, story.py (by game type).
+
+## Follow-up: Likely or Nabers in the Williams spot
+Graded 61 Likely/Nabers lineups on unseen seeds (903, 904). Nabers fits: CPT Gibbs, Goff, Nabers, Bates, Lions, Wright ($50,000). Best second lineup: CPT Nabers, Gibbs, McCarthy, Bates, Sauls, Giants DST ($49,300).
