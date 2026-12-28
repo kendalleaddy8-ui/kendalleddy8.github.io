@@ -25,3 +25,5 @@ Graded 61 Likely/Nabers lineups on unseen seeds (903, 904). Nabers fits: CPT Gib
 2. **Giants version ($49,300):** CPT Nabers 14,700 | Gibbs 12,800 | McCarthy 9,000 | Bates 5,000 | Sauls 4,600 | Giants DST 3,200
 
 Paired on new sims (seeds 905, 906), at least one entry cashes about 65-67%. Lineup 1 has about 3 duplicates against 11-16 for the Bates/Lions DST build, which makes the top 50 more often but wins outright about as often or less.
+
+**Skattebo build (Gibbs CPT, Goff, Nabers, Skattebo, T. Johnson, Manhertz, $50,000):** passed on. Seeds 907/908: top 50 0.4-0.9 per 1,000 and 28-37% cash, against 7-9 and 48-49% for the Williams/Gipson/Fidone build. The final two stand.
