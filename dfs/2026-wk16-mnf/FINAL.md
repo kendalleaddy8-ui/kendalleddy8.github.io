@@ -31,3 +31,8 @@ Paired on new sims (seeds 905, 906), at least one entry cashes about 65-67%. Lin
 ## Inactives check, Mon 4:55 PM MST
 St. Brown active; TeSlaa and Pacheco out; Sauls elevated and kicking. Giants' full inactive list not found, so Fidone was unconfirmed.
 **Lineup 1 change:** Lucky Jackson (DET WR, $200, elevated today) for Fidone ($200). TeSlaa played 37 snaps in Week 15, so receiver snaps are open. Still $50,000. Lineup 2 unchanged.
+
+## Last run, Mon 5:50 PM MST (official actives, St. Brown in, DET -7 / 50.5)
+Fidone ruled out; Jackson Meeks is on the practice squad (cannot play); Lucky Jackson is the $200 Lions WR who is up.
+With St. Brown playing, the first-place edge of the Nabers/Gipson/$200 build is gone (1.8 v 1.9 per 10,000) and the Bates/Lions DST build makes the top 50 more often in all 8 versions (14.0 v 7.7 per 1,000).
+**Recommended Lineup 1:** CPT Gibbs, Goff, J. Williams, Bates, Lions DST, Gipson ($49,200). Lineup 2 unchanged.
