@@ -1,4 +1,26 @@
-# Wk17 Saturday Jan 2 2027, two games (WAS @ JAX 4:30 ET, KC @ LAC 8:00 ET). Decided Friday 2:35 PM MST
+# Wk17 Saturday Jan 2 2027, two games (WAS @ JAX 4:30 ET, KC @ LAC 8:00 ET). CURRENT FINAL: deep rerun, Friday evening
+
+1. **$49,900 (unchanged):** Mahomes; Walker, Tuten; P. Washington, Rice, A. Williams; Strange; FLEX Kelce; Jaguars
+2. **$48,500 (changed):** Herbert; Walker, Hampton; P. Washington, McConkey, A. Williams; Kelce; FLEX Q. Johnston; Commanders
+
+Average of four unseen sets (I normal, J tilted to Tuten/Allen, K Njoku worse and popular, M final), 72,800 games, three simulators:
+
+| Lineup | top 50 per 1,000 | cash | $100+ |
+|---|---|---|---|
+| Gut as sent | 2.0 | 29.0% | 1.3% |
+| 1 (Strange for Allen) | 2.4 | 36.0% | 1.5% |
+| 2 (Herbert) | 4.0 | 28.2% | 2.3% |
+| 1 + new 2 | | 57.1% | 3.8% |
+| 1 + old 2 (Lawrence) | | 58.6% | 2.7% |
+
+- Correction: Friday afternoon's claim that Strange roughly tripled top-50 finishes did not hold once he was made more popular. The cash gain did hold in every set.
+- Tuten -> Hampton: no gain (sets I, J, K). Njoku + Hampton + McConkey: best in G, H, I, J, collapsed in K, rejected.
+- Herbert is projected 15.1 off props; ESPN 12.4 and DK Network 12.8 are lower. That was not stress-tested.
+- Own play-by-play, last 5 games: carries inside the 5 Rodriguez 4, Tuten 2; Rice 5.5 yards per target; Washington has allowed 98-1,069-11 to tight ends this season.
+- Jauan Jennings is being elevated for Washington.
+
+---
+## Earlier (Friday 2:35 PM MST), replaced by the above
 
 Prices from DraftKings (draft group 158903); contest 199291894 ($25, 56,470 entries, $250K first). Both inactives lists still to check.
 

@@ -1,6 +1,23 @@
 {
  "WAS-JAX": [
   [
+   "Strange over the middle, Washington safeties out",
+   0.12,
+   {
+    "Brenton Strange": 1.45,
+    "Trevor Lawrence": 1.06,
+    "Parker Washington": 0.95
+   }
+  ],
+  [
+   "Rodriguez takes the goal line",
+   0.09,
+   {
+    "Chris Rodriguez Jr.": 1.9,
+    "Bhayshul Tuten": 0.72
+   }
+  ],
+  [
    "Jags lead, run split",
    0.3,
    {
@@ -66,6 +83,28 @@
   ]
  ],
  "KC-LAC": [
+  [
+   "Walker breaks a big one on a soft run defense",
+   0.12,
+   {
+    "Kenneth Walker III": 1.3,
+    "Chiefs": 1.1,
+    "Patrick Mahomes": 0.93,
+    "Travis Kelce": 0.93
+   }
+  ],
+  [
+   "Herbert chases all night",
+   0.1,
+   {
+    "Justin Herbert": 1.08,
+    "Ladd McConkey": 1.2,
+    "Quentin Johnston": 1.2,
+    "Charlie Kolar": 1.1,
+    "Omarion Hampton": 0.75,
+    "Chiefs": 1.25
+   }
+  ],
   [
    "Chiefs lead, Walker closes",
    0.36,

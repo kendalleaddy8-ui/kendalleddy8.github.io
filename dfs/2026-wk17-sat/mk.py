@@ -10,10 +10,10 @@ for k in (1,2):
         for a in itertools.combinations(use,k):
             t=tuple(sorted(b+list(a)))
             if legal(t) and sat.SAL[list(t)].sum()>=47000: L[t]=1
-for o in itertools.combinations(range(9),3):
+for o in []:
     b=[x for j,x in enumerate(g) if j not in o]; pb=sat.P.Proj.values[b].sum()
     for a in itertools.combinations([i for i in use if sat.P.Proj[i]>=3.8],3):
         if pb+sat.P.Proj.values[list(a)].sum()<109: continue
         t=tuple(sorted(b+list(a)))
         if legal(t): L[t]=1
-K=np.array(list(L)); C=sat.cands(22000); A=np.unique(np.vstack([K,C]),axis=0); A=np.vstack([[sorted(g)],A[~(A==sorted(g)).all(1)]]); np.save(sat.SD+'c1.npy',A); print(len(K),len(A))
+K=np.array(list(L)); C=sat.cands(22000); A=np.unique(np.vstack([K,C]),axis=0); A=np.vstack([[sorted(g)],A[~(A==sorted(g)).all(1)]]); sat.sv(sat.SD+'c1.npy',A); print(len(K),len(A))
