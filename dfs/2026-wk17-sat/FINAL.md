@@ -19,6 +19,16 @@ Average of four unseen sets (I normal, J tilted to Tuten/Allen, K Njoku worse an
 - Own play-by-play, last 5 games: carries inside the 5 Rodriguez 4, Tuten 2; Rice 5.5 yards per target; Washington has allowed 98-1,069-11 to tight ends this season.
 - Jauan Jennings is being elevated for Washington.
 
+
+## Kendall's second gut ($50,000: Mahomes, Tuten, Walker, Downs, Meyers, P. Washington, Strange, Dobbins, Jaguars)
+| Lineup | cash (normal / Dobbins, Downs, Meyers boosted) | $100+ |
+|---|---|---|
+| As sent | 17.3% / 22.3% | 0.5% / 0.9% |
+| Kelce + Hampton for Dobbins + Tuten ($49,400) | 29.5% / 31.5% | 1.2% / 1.6% |
+| Kelce + A. Williams for Dobbins + Meyers ($49,400) | 30.2% / 29.8% | 1.3% / 1.5% |
+
+Use the Kelce + Hampton version as lineup 3. Lineups 1 and 2 stay the best pair (57.7% / 52.7% any cash).
+
 ---
 ## Earlier (Friday 2:35 PM MST), replaced by the above
 
