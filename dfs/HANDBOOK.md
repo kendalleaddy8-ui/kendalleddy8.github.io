@@ -599,3 +599,5 @@ DFS GPPs are long shots even with optimal lineups. Week 9's best 3-lineup portfo
 **Lesson 49 (Wk16 Saturday, one slate):** a cheap defense that pays for a better receiver was worth 17 points (Williams + Commanders 34.3 v Gould + Vikings 17.3). Popular cheap rushing QBs draw more ownership than we guess (Richardson 27% v 15-17%).
 
 **Lesson 50 (Wk16 MNF): pull prices from DraftKings itself.** `www.draftkings.com/lobby/getcontests?sport=NFL` gives the draft group and contests; `api.draftkings.com/draftgroups/v1/draftgroups/<id>/draftables` gives every price; `api.draftkings.com/contests/v1/contests/<id>` gives the payout table. No more guessed prices. Showdown lineups need both teams: drop one-team lineups before grading.
+
+**Lesson 51 (Wk17 Saturday): ownership targets must add up to a real salary.** Our first guesses implied $46,800 per lineup, which pushed the simulated field to 97% Walker. Check sum(own x salary) is about $49,100 before grading. `2026-wk17-sat/sat.py` does this and pays lineups from DraftKings' real prize table.

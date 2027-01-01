@@ -1,0 +1,27 @@
+46 players · 268 candidates · target 180.0 · P(>=1 hits) 5.41%
+
+LINEUP 1: $49,800 · med 113.6 · p99 200.2 · P>=180 3.08% · own~353%
+   RB  Kenneth Walker III     KC  vs LAC $7,700 proj  23.3 8:00 
+   WR  Parker Washington      JAX vs WAS $6,400 proj  15.8 4:30 
+   QB  Trevor Lawrence        JAX vs WAS $6,300 proj  17.8 4:30 
+   WR  Jakobi Meyers          JAX vs WAS $5,900 proj  11.3 4:30 
+   RB  Omarion Hampton        LAC vs KC  $5,800 proj  10.9 8:00 
+   TE  Travis Kelce           KC  vs LAC $5,700 proj  12.9 8:00 
+   WR  Antonio Williams       WAS vs JAX $4,900 proj  12.2 4:30 
+   WR  Stefon Diggs           WAS vs JAX $4,800 proj  10.6 4:30 Q
+   DST Chargers               LAC vs KC  $2,300 proj   3.9 8:00 
+
+LINEUP 2: $49,000 · med 111.6 · p99 195.7 · P>=180 2.73% · own~359%
+   RB  Kenneth Walker III     KC  vs LAC $7,700 proj  23.3 8:00 
+   RB  Bhayshul Tuten         JAX vs WAS $6,800 proj  12.6 4:30 
+   TE  Travis Kelce           KC  vs LAC $5,700 proj  12.9 8:00 
+   WR  Ladd McConkey          LAC vs KC  $5,600 proj  11.7 8:00 
+   QB  Justin Herbert         LAC vs KC  $5,300 proj  16.0 8:00 
+   WR  Rashee Rice            KC  vs LAC $5,200 proj  11.7 8:00 
+   WR  Antonio Williams       WAS vs JAX $4,900 proj  12.2 4:30 
+   WR  Quentin Johnston       LAC vs KC  $4,600 proj   8.8 8:00 
+   DST Jaguars                JAX vs WAS $3,200 proj   7.2 4:30 
+
+Angle table (best P>=target per QB): Trevor Lawrence 3.08% · Jayden Daniels 3.08% · Justin Herbert 2.79% · Patrick Mahomes 2.21%
+VALIDATOR: PASS
+Questionable in pool (have a pivot): 

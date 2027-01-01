@@ -1,0 +1,127 @@
+{
+ "WAS-JAX": [
+  [
+   "Jags lead, run split",
+   0.3,
+   {
+    "Bhayshul Tuten": 1.18,
+    "J.K. Dobbins": 1.3,
+    "Chris Rodriguez Jr.": 1.2,
+    "Jaguars": 1.3,
+    "Trevor Lawrence": 0.95,
+    "Antonio Williams": 1.06,
+    "Stefon Diggs": 1.06,
+    "Jacory Croskey-Merritt": 0.8
+   }
+  ],
+  [
+   "Lawrence throws on a bad pass defense",
+   0.26,
+   {
+    "Trevor Lawrence": 1.15,
+    "Parker Washington": 1.15,
+    "Jakobi Meyers": 1.12,
+    "Brenton Strange": 1.12,
+    "Josh Cameron": 1.15,
+    "Bhayshul Tuten": 0.93,
+    "J.K. Dobbins": 0.85,
+    "Commanders": 0.8
+   }
+  ],
+  [
+   "Both throw, shootout",
+   0.16,
+   {
+    "Trevor Lawrence": 1.12,
+    "Parker Washington": 1.1,
+    "Jakobi Meyers": 1.1,
+    "Jayden Daniels": 1.18,
+    "Antonio Williams": 1.18,
+    "Stefon Diggs": 1.15,
+    "Chig Okonkwo": 1.1,
+    "Jaguars": 0.7,
+    "Commanders": 0.7
+   }
+  ],
+  [
+   "Dobbins takes over the backfield",
+   0.12,
+   {
+    "Bhayshul Tuten": 0.68,
+    "J.K. Dobbins": 1.65
+   }
+  ],
+  [
+   "Washington ball control, upset",
+   0.16,
+   {
+    "Jacory Croskey-Merritt": 1.35,
+    "Jayden Daniels": 1.08,
+    "Commanders": 1.7,
+    "Trevor Lawrence": 0.87,
+    "Bhayshul Tuten": 0.82,
+    "J.K. Dobbins": 0.8,
+    "Jaguars": 0.65
+   }
+  ]
+ ],
+ "KC-LAC": [
+  [
+   "Chiefs lead, Walker closes",
+   0.36,
+   {
+    "Kenneth Walker III": 1.15,
+    "Emmett Johnson": 1.3,
+    "Chiefs": 1.25,
+    "Patrick Mahomes": 0.93,
+    "Omarion Hampton": 0.88,
+    "Ladd McConkey": 1.05
+   }
+  ],
+  [
+   "Mahomes short passing",
+   0.26,
+   {
+    "Patrick Mahomes": 1.15,
+    "Travis Kelce": 1.13,
+    "Rashee Rice": 1.18,
+    "Josh Downs": 1.15,
+    "Cyrus Allen": 1.15,
+    "Kenneth Walker III": 0.92
+   }
+  ],
+  [
+   "Herbert keeps it close",
+   0.2,
+   {
+    "Justin Herbert": 1.25,
+    "Ladd McConkey": 1.15,
+    "Quentin Johnston": 1.25,
+    "Charlie Kolar": 1.15,
+    "David Njoku": 1.1,
+    "Patrick Mahomes": 1.08,
+    "Chiefs": 0.6
+   }
+  ],
+  [
+   "Downs and Allen take the Worthy snaps",
+   0.08,
+   {
+    "Josh Downs": 1.25,
+    "Cyrus Allen": 1.5,
+    "Rashee Rice": 0.95
+   }
+  ],
+  [
+   "Chargers slow it down with Hampton",
+   0.1,
+   {
+    "Omarion Hampton": 1.35,
+    "Chargers": 1.6,
+    "Patrick Mahomes": 0.85,
+    "Kenneth Walker III": 0.88,
+    "Chiefs": 0.8
+   }
+  ]
+ ]
+}
