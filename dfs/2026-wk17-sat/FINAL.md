@@ -17,6 +17,14 @@ Eight fresh game sets (123,200 games: normal x3, and with Herbert/Daniels, Mahom
 Method: 16,860 lineups screened, 564 paid in every game, all 158,766 pairs ranked on two sets, 48 then 31 finalists confirmed on eight sets not used for the search.
 News checked: lines and props unchanged; no tag on anyone but Diggs; Herbert's concussion was November; Butker (KC kicker) out, personal.
 
+
+**Self-evaluation (00:20 UTC Sat): HELD, no change.** 935 lineups (every sensible 1- and 2-player swap), then 97,600 more games.
+- Lineup 2 had no better partner for lineup 1. Cash edge over the earlier pair appears in all three simulators (+7 to +9 points).
+- Herbert lineup in place of lineup 1: cash 58% v 67%, $100+ the same, $1,000+ 0.48% v 0.42%. Rejected.
+- Njoku + Jaguars for Downs + Commanders: $1,000+ 0.57% v 0.42% when Njoku is ignored by the field, but worse on cash and $100+ and no better at $1,000+ once he is 12-14% owned (sets N5, N6). Kolar out-snapped him 42-29 last week. Rejected.
+- Fading Walker in either lineup: $100+ falls from 4.3% to under 3%. Rejected.
+- Weakest script: Herbert keeps it close (any $100+ 3.7%).
+
 ---
 # Superseded
 # Wk17 Saturday Jan 2 2027, two games (WAS @ JAX 4:30 ET, KC @ LAC 8:00 ET). CURRENT FINAL: deep rerun, Friday evening
