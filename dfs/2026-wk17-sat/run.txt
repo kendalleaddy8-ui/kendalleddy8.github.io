@@ -1,16 +1,16 @@
-46 players · 56 candidates · target 180.0 · P(>=1 hits) 3.30%
+46 players · 54 candidates · target 180.0 · P(>=1 hits) 3.21%
 
-LINEUP 1: $48,700 · med 113.7 · p99 199.8 · P>=180 3.30% · own~425%
-   RB  Kenneth Walker III     KC  vs LAC $7,700 proj  23.5 8:00 
+LINEUP 1: $49,500 · med 114.3 · p99 201.0 · P>=180 3.21% · own~416%
+   RB  Kenneth Walker III     KC  vs LAC $7,700 proj  23.3 8:00 
+   RB  Bhayshul Tuten         JAX vs WAS $6,800 proj  12.6 4:30 
    WR  Parker Washington      JAX vs WAS $6,400 proj  15.8 4:30 
-   QB  Trevor Lawrence        JAX vs WAS $6,300 proj  17.8 4:30 
+   QB  Jayden Daniels         WAS vs JAX $5,900 proj  15.5 4:30 
    TE  Travis Kelce           KC  vs LAC $5,700 proj  12.9 8:00 
-   RB  Jacory Croskey-Merritt WAS vs JAX $5,600 proj  10.0 4:30 
    WR  Antonio Williams       WAS vs JAX $4,900 proj  12.2 4:30 
    WR  Stefon Diggs           WAS vs JAX $4,800 proj  10.6 4:30 Q
-   TE  Brenton Strange        JAX vs WAS $3,900 proj   8.1 4:30 
+   TE  Brenton Strange        JAX vs WAS $3,900 proj   8.2 4:30 
    DST Chiefs                 KC  vs LAC $3,400 proj   7.9 8:00 
 
-Angle table (best P>=target per QB): Trevor Lawrence 3.30% · Jayden Daniels 3.15% · Justin Herbert 2.52% · Patrick Mahomes 1.64%
+Angle table (best P>=target per QB): Jayden Daniels 3.21% · Trevor Lawrence 3.13% · Justin Herbert 2.50% · Patrick Mahomes 1.64%
 VALIDATOR: PASS
 Questionable in pool (have a pivot): 

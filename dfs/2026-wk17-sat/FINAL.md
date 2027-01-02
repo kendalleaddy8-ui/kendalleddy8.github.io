@@ -3,7 +3,7 @@
 1. **$49,700:** Mahomes 6100; Walker 7700, Hampton 5800; P. Washington 6400, McConkey 5600, Rice 5200; Kelce 5700 (TE); FLEX Downs 4700; Commanders 2500
 2. **$49,900:** Lawrence 6300; Walker 7700, Tuten 6800; P. Washington 6400, A. Williams 4900, Diggs 4800; Strange 3900; FLEX Kelce 5700; Chiefs 3400
 
-- **If Diggs (Q, illness) is out:** lineup 2 takes Quentin Johnston 4600 ($49,700).
+- **If Diggs (Q, illness) is OUT (updated Fri 8:20 PM MST):** lineup 1: A. Williams 4900 for Downs ($49,900). Lineup 2: Croskey-Merritt 5600 + Meyers 5900 for Tuten + Diggs ($49,800). Diggs-out test: cash 68.4% v 63.5%, $100+ 3.8% v 3.4% against the one-man Johnston swap.
 - **If Downs is out:** lineup 1 takes Antonio Williams 4900 ($49,900).
 
 Eight fresh game sets (123,200 games: normal x3, and with Herbert/Daniels, Mahomes/Kelce/Rice/Strange, Hampton/Downs/Commanders, or Downs marked down, and a heavier-chalk field):
@@ -24,6 +24,9 @@ News checked: lines and props unchanged; no tag on anyone but Diggs; Herbert's c
 - Njoku + Jaguars for Downs + Commanders: $1,000+ 0.57% v 0.42% when Njoku is ignored by the field, but worse on cash and $100+ and no better at $1,000+ once he is 12-14% owned (sets N5, N6). Kolar out-snapped him 42-29 last week. Rejected.
 - Fading Walker in either lineup: $100+ falls from 4.3% to under 3%. Rejected.
 - Weakest script: Herbert keeps it close (any $100+ 3.7%).
+
+
+**Rerun Friday 8 PM MST with refreshed props: HELD.** Tuten +.4, Strange +.2, Mahomes -.1, Walker -.2. No new injuries; Diggs reported likely to play. Strange + Jaguars for Downs + Commanders: even on a normal field, worse once Strange is 42% owned ($100+ 3.3% v 4.5%).
 
 ---
 # Superseded
