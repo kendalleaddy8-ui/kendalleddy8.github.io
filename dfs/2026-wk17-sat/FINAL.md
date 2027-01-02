@@ -1,3 +1,24 @@
+# CURRENT FINAL THREE (Saturday 7:45 AM MST). Use these for the inactives checks.
+
+1. **$49,700:** Mahomes; Walker, Hampton; P. Washington, McConkey, Rice; Kelce; FLEX Downs; Commanders
+2. **$49,900:** Lawrence; Walker, Tuten; P. Washington, A. Williams, Diggs; Strange; FLEX Kelce; Chiefs
+3. **$49,900 (changed):** Mahomes; Walker, Hampton; P. Washington, Meyers, Rice; Kelce; FLEX Strange; Jaguars (Kendall's gut with Rice for Downs, Jaguars for Chiefs)
+
+**If Diggs is OUT (replaces every earlier Diggs plan):** lineup 1 A. Williams for Downs ($49,900); lineup 2 Q. Johnston for Diggs ($49,700); lineup 3 unchanged. Trio cash 78.7%, $100+ 5.8%.
+
+Unseen-game final (44,160 games: one normal set, one with Hampton, McConkey, Herbert, Daniels, Croskey-Merritt, Johnston and Njoku marked down):
+| | cash at least once | $100+ | $1,000+ |
+|---|---|---|---|
+| Lineups 1+2 (ranked 1st of 300 pairs) | 67.7% | 4.5% | 0.46% |
+| + previous lineup 3 | 74.2% | 5.8% | 0.60% |
+| **+ new lineup 3** | **78.4%** | **5.9%** | 0.60% |
+| + Daniels/Tuten/Williams/Diggs/Okonkwo/Chiefs | 73.0% | 6.5% | 0.79% |
+
+148,000 games this run. Croskey-Merritt avoided: Jaguars allow the fewest points to RBs, no RB touchdown in six weeks.
+Prop note: the ESPN touchdown board lists only a few names, so Njoku/Johnston "moves" of 1.41 were a listing change, not news.
+
+---
+# Superseded
 # CURRENT FINAL (Friday night, lineups chosen as a PAIR). Use these for the inactives checks.
 
 1. **$49,700:** Mahomes 6100; Walker 7700, Hampton 5800; P. Washington 6400, McConkey 5600, Rice 5200; Kelce 5700 (TE); FLEX Downs 4700; Commanders 2500

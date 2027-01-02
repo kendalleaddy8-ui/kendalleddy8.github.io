@@ -3,7 +3,7 @@ Base = DK Sportsbook props .55 / ESPN Clay .30 / DK Network .15; ADD = receiving
 import os, csv, json
 H = os.path.dirname(os.path.abspath(__file__)); T = {"WAS": "JAX", "JAX": "WAS", "KC": "LAC", "LAC": "KC"}
 ADD = {"Patrick Mahomes": .2, "Trevor Lawrence": .6, "Jayden Daniels": 1.0, "Justin Herbert": .5, "Kenneth Walker III": 4.4, "Bhayshul Tuten": 1.3, "J.K. Dobbins": 1.2, "Jacory Croskey-Merritt": 1.6, "Omarion Hampton": 3.5,
-       "Emmett Johnson": 2.9, "Austin Ekeler": 3.1, "Keaton Mitchell": 1.8, "Chig Okonkwo": .9, "David Njoku": 1.0}
+       "Emmett Johnson": 2.9, "Austin Ekeler": 3.1, "Keaton Mitchell": 1.8, "Chig Okonkwo": .9}
 CLAY = {"Trevor Lawrence": 16.0, "Jayden Daniels": 13.1, "Patrick Mahomes": 16.8, "Justin Herbert": 12.4, "Bhayshul Tuten": 12.8, "Jacory Croskey-Merritt": 9.6, "Kenneth Walker III": 21.2, "Omarion Hampton": 11.4, "Parker Washington": 15.1,
         "Antonio Williams": 10.8, "Jakobi Meyers": 10.3, "Stefon Diggs": 9.1, "Ladd McConkey": 10.8, "Rashee Rice": 10.6, "Quentin Johnston": 7.8, "Josh Downs": 7.6, "Travis Kelce": 13.9}
 DK = {"Patrick Mahomes": 20.6, "Trevor Lawrence": 19.9, "Jayden Daniels": 15.4, "Justin Herbert": 12.8, "Kenneth Walker III": 27.1, "Bhayshul Tuten": 15.4, "Jacory Croskey-Merritt": 10.7, "Omarion Hampton": 9.9, "J.K. Dobbins": 8.1,
