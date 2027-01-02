@@ -28,6 +28,9 @@ News checked: lines and props unchanged; no tag on anyone but Diggs; Herbert's c
 
 **Rerun Friday 8 PM MST with refreshed props: HELD.** Tuten +.4, Strange +.2, Mahomes -.1, Walker -.2. No new injuries; Diggs reported likely to play. Strange + Jaguars for Downs + Commanders: even on a normal field, worse once Strange is 42% owned ($100+ 3.3% v 4.5%).
 
+
+**Kendall's Friday 8:40 PM lineup ($49,600: Mahomes, Hampton, Walker, Downs, Meyers, P. Washington, Kelce, Strange, Chiefs), 35,880 games:** cash 29%, $100+ 1.3%. With lineup 2 in place of lineup 1: 55% / 3.3% v 67% / 4.6%. Three swaps turn it into lineup 1 (McConkey for Meyers, Rice for Strange, Commanders for Chiefs). As a third entry: McConkey + A. Williams for Meyers + Downs ($49,500), cash 39%.
+
 ---
 # Superseded
 # Wk17 Saturday Jan 2 2027, two games (WAS @ JAX 4:30 ET, KC @ LAC 8:00 ET). CURRENT FINAL: deep rerun, Friday evening
