@@ -1,3 +1,24 @@
+# CURRENT FINAL (Friday night, lineups chosen as a PAIR). Use these for the inactives checks.
+
+1. **$49,700:** Mahomes 6100; Walker 7700, Hampton 5800; P. Washington 6400, McConkey 5600, Rice 5200; Kelce 5700 (TE); FLEX Downs 4700; Commanders 2500
+2. **$49,900:** Lawrence 6300; Walker 7700, Tuten 6800; P. Washington 6400, A. Williams 4900, Diggs 4800; Strange 3900; FLEX Kelce 5700; Chiefs 3400
+
+- **If Diggs (Q, illness) is out:** lineup 2 takes Quentin Johnston 4600 ($49,700).
+- **If Downs is out:** lineup 1 takes Antonio Williams 4900 ($49,900).
+
+Eight fresh game sets (123,200 games: normal x3, and with Herbert/Daniels, Mahomes/Kelce/Rice/Strange, Hampton/Downs/Commanders, or Downs marked down, and a heavier-chalk field):
+
+| | cash at least once | any $100+ | any $1,000+ |
+|---|---|---|---|
+| Earlier pair (Strange swap + Herbert) | 58.1% | 3.86% | 0.41% |
+| **New pair** | **66.3%** | **4.35%** | 0.42% |
+| Same, A. Williams for Downs in 1 | 67.7% | 4.13% | 0.35% |
+
+Method: 16,860 lineups screened, 564 paid in every game, all 158,766 pairs ranked on two sets, 48 then 31 finalists confirmed on eight sets not used for the search.
+News checked: lines and props unchanged; no tag on anyone but Diggs; Herbert's concussion was November; Butker (KC kicker) out, personal.
+
+---
+# Superseded
 # Wk17 Saturday Jan 2 2027, two games (WAS @ JAX 4:30 ET, KC @ LAC 8:00 ET). CURRENT FINAL: deep rerun, Friday evening
 
 1. **$49,900 (unchanged):** Mahomes; Walker, Tuten; P. Washington, Rice, A. Williams; Strange; FLEX Kelce; Jaguars
